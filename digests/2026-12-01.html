@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Pharma Digest — 2026-12-01</title>
+<style>
+  :root{--bg:#f0f4f8;--surface:#fff;--border:#dde3ea;--primary:#1a3a5c;
+        --accent:#1565c0;--muted:#607d8b;--green:#1a7a4a;--red:#c0392b;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+       background:var(--bg);color:#1a1a2e;line-height:1.6;}
+
+  /* Header */
+  header{background:var(--primary);color:#fff;padding:1.2rem 2rem;
+          display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;}
+  header h1{font-size:1.4rem;font-weight:700;}
+  header .meta{font-size:.82rem;opacity:.8;}
+
+  /* Tabs */
+  .tabs{background:#122740;padding:0 1rem;overflow-x:auto;display:flex;
+         scrollbar-width:none;border-top:1px solid rgba(255,255,255,.08);}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab-btn{background:none;border:none;color:rgba(255,255,255,.65);
+            padding:.65rem 1rem;font-size:.8rem;cursor:pointer;white-space:nowrap;
+            border-bottom:3px solid transparent;transition:all .18s;}
+  .tab-btn:hover{color:#fff;background:rgba(255,255,255,.06);}
+  .tab-btn.active{color:#fff;border-bottom-color:#64b5f6;font-weight:600;}
+
+  /* Layout */
+  .container{max-width:1400px;margin:0 auto;padding:1.5rem 1rem;}
+  .section{margin-bottom:2rem;}
+  h2{font-size:1.1rem;font-weight:700;color:var(--primary);
+      border-left:4px solid var(--accent);padding-left:.75rem;
+      margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+  .count{background:var(--accent);color:#fff;border-radius:99px;
+          font-size:.7rem;padding:.1rem .45rem;}
+  .note{font-size:.8rem;color:var(--muted);margin-bottom:.75rem;}
+  .legend{font-size:.78rem;font-weight:600;}
+  .green-leg{color:var(--green);}
+  .red-leg  {color:var(--red);}
+
+  /* Stock table */
+  .table-wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--border);}
+  .stock-table{width:100%;border-collapse:collapse;font-size:.82rem;}
+  .stock-table th{background:var(--primary);color:#fff;padding:.6rem .75rem;
+                   text-align:left;white-space:nowrap;font-weight:600;}
+  .stock-table td{padding:.5rem .75rem;border-bottom:1px solid var(--border);
+                   white-space:nowrap;}
+  .stock-table tbody tr:last-child td{border-bottom:none;}
+  .stock-table tbody tr:hover td{background:#f0f6ff;}
+  .stock-table tr.near-high td{background:#e8f5e9;}
+  .stock-table tr.near-low  td{background:#fdecea;}
+  .co-name{max-width:160px;overflow:hidden;text-overflow:ellipsis;}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-family:'SF Mono',Consolas,monospace;}
+
+  /* News cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.85rem;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:9px;
+         padding:.95rem;display:flex;flex-direction:column;gap:.4rem;
+         transition:box-shadow .15s;}
+  .card:hover{box-shadow:0 3px 14px rgba(0,0,0,.09);}
+  .card-title{font-weight:600;color:var(--accent);text-decoration:none;
+               font-size:.88rem;line-height:1.45;}
+  .card-title:hover{text-decoration:underline;}
+  .card-summary{font-size:.8rem;color:#444;line-height:1.5;}
+  .card-meta{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-top:.15rem;}
+  .badge{color:#fff;font-size:.7rem;padding:.12rem .45rem;border-radius:4px;font-weight:500;}
+  .date{font-size:.7rem;color:var(--muted);}
+
+  footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.78rem;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🏥 India Pharma Investor Digest</h1>
+    <div class="meta">NSE · BSE · News · Filings</div>
+  </div>
+  <div class="meta">2026-12-01 &nbsp;·&nbsp; 0 stocks &nbsp;·&nbsp; 60 news items</div>
+</header>
+<nav class="tabs" id="tabNav"><button class="tab-btn" onclick="showTab('tab_stocks')" id="btn-tab_stocks">📈 Stocks (0)</button><button class="tab-btn" onclick="showTab('tab___BSE___NSE_Filings')" id="btn-tab___BSE___NSE_Filings">📊 BSE / NSE Filings (7)</button><button class="tab-btn" onclick="showTab('tab___Results___Financials')" id="btn-tab___Results___Financials">💰 Results & Financials (10)</button><button class="tab-btn" onclick="showTab('tab___Deals__M_A___Partnerships')" id="btn-tab___Deals__M_A___Partnerships">🤝 Deals, M&A & Partnerships (10)</button><button class="tab-btn" onclick="showTab('tab___Corporate_Actions')" id="btn-tab___Corporate_Actions">💸 Corporate Actions (1)</button><button class="tab-btn" onclick="showTab('tab___Operations___Approvals')" id="btn-tab___Operations___Approvals">🏭 Operations & Approvals (5)</button><button class="tab-btn" onclick="showTab('tab___Analyst___Brokerage_Calls')" id="btn-tab___Analyst___Brokerage_Calls">📉 Analyst & Brokerage Calls (7)</button><button class="tab-btn" onclick="showTab('tab___Industry___Policy_News')" id="btn-tab___Industry___Policy_News">📰 Industry & Policy News (20)</button></nav>
+<div class="container">
+  
+    <div class="section" id="tab_stocks">
+      <h2>📈 Indian Pharma — NSE Stock Prices <span class="count">0</span></h2>
+      <p class="note">
+        Prices in ₹ (INR) &nbsp;·&nbsp; Source: Yahoo Finance / NSE &nbsp;·&nbsp; As of 2026-12-01
+        &nbsp;&nbsp;
+        <span class="legend green-leg">■ Near 52W High</span>
+        &nbsp;
+        <span class="legend red-leg">■ Near 52W Low</span>
+      </p>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Company</th>
+              <th class="num">Price (₹)</th>
+              <th class="num">Change %</th>
+              <th class="num">Change (₹)</th>
+              <th class="num">Prev Close</th>
+              <th class="num">Day High</th>
+              <th class="num">Day Low</th>
+              <th class="num">52W High</th>
+              <th class="num">52W Low</th>
+              <th class="num">Mkt Cap</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  
+        <div class="section" id="tab___BSE___NSE_Filings">
+          <h2>📊 BSE / NSE Filings <span class="count">7</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/500951c3-e7c5-46eb-85d6-cd7a2af28df1.pdf" target="_blank" rel="noopener">Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 500124</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/8c1c1323-4099-4910-93cf-85fdeeafed28.pdf" target="_blank" rel="noopener">Biocon: We wish to inform the Exchanges that Motilal Oswal Foundation, 
+Mr. Motilal Oswal and Mr. Raamdeo Agarawal have collectively sold an aggregate of 12,29,600 Equity Shares of the Company ....</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 532892</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5e7a66b-04f5-42d7-a15b-4958a9c5faf8.pdf" target="_blank" rel="noopener">Alkem Laboratories: Pursuant to Regulation 30 read with Clause 12 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015 and the SEBI Master Circular, please find enclosed the Notice of ....</a>
+              <p class='card-summary'>Category: AGM/EGM | Sub: Postal Ballot | BSE Code: 500825</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/51b5b650-bda3-4c32-8242-05ac5e293b31.pdf" target="_blank" rel="noopener">Sequent Scientific: Outcome of the AGM</a>
+              <p class='card-summary'>Category: AGM/EGM | Sub: AGM | BSE Code: 590086</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=539917" target="_blank" rel="noopener">Nagarjuna Fertilizers and Chemicals Ltd: The company shall submit the financial results for the quarter / half year ended September 30, 2026, on or before December 10, 2026.</a>
+              <p class='card-summary'>BSE Code: 539917</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=526504" target="_blank" rel="noopener">Dolphin Medical Services Ltd: Dolphin Medical Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 03/12/2026 ,inter alia, to consider and approve Dolphin Medical Services ....</a>
+              <p class='card-summary'>BSE Code: 526504</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=506642" target="_blank" rel="noopener">Sadhana Nitro Chem Ltd: Pursuant to Regulation 30 read with Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that the Board of Directors ....</a>
+              <p class='card-summary'>BSE Code: 506642</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Results___Financials">
+          <h2>💰 Results & Financials <span class="count">10</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms" target="_blank" rel="noopener">Ultratopcolux sells Urban Company shares worth Rs 122 crore</a>
+              <p class='card-summary'>In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual Fund, Invesco Mutual Fund, and Discovery Capital Management participated in thi</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/global-banks-ai-spending-insourcing-indian-it-services-firms-11796007804636.html" target="_blank" rel="noopener">Indian IT firms get smaller slice of tech spending by global banks as insourcing rises</a>
+              <p class='card-summary'>Financial-sector revenue growth at 11 Indian IT firms lagged rising technology budgets at six major global banks from September 2024 to September 2026 as lenders bring more work in-house, consolidate vendors and deploy AI coding tools.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit-11796038859763.html" target="_blank" rel="noopener">Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit</a>
+              <p class='card-summary'>Noel Tata, the patriarch who leads Tata Trusts, dissented from this board decision. The group of charities owns 66% of Tata Sons and has been steadfastly opposing this.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/mercedesbenz-reactivates-exit-scheme-offers-employees-severance-packages-of-up-to-rs-4-3-crore-11796028788996.html" target="_blank" rel="noopener">Mercedes-Benz reactivates exit scheme, offers employees severance packages of up to  ₹4.3 crore: Report</a>
+              <p class='card-summary'>Mercedes-Benz is offering more than 30,000 employees in Germany voluntary exit packages of up to €422,000 (around ₹4.3 crore) as it steps up workforce restructuring amid cost pressures and weaker earnings.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/elon-musks-spacex-rejects-report-that-iran-used-starlink-to-target-us-troops-calls-it-patently-false-seeks-apology-11796001426601.html" target="_blank" rel="noopener">Elon Musk's SpaceX rejects report that Iran used Starlink to target US troops, calls it ‘patently false’; seeks apology</a>
+              <p class='card-summary'>SpaceX has pushed back against a Washington Post report alleging Iran's use of Starlink in operations against US troops, demanding a retraction and apology. The claims have also drawn responses from the Pentagon and US President Donald Trump.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZFlKb2phejZZbmk3R2xCNWhRaElsUXJZQnJkTC1sTEp0SVF4WmZIR1B6Y0Q3akdnYTZmS3NFc3VHODdEUnlaelZCNV9kTmFDZGg1YW8zQkQwX2tkMFVEaURlNDR5WjZVektZcWdTLWxqenZiTU4yUy1oMWVWc1Fsd0pzSDdmTFg4YWJkdjdCd0pVNmxUVzBCcS1mUWtFcjhBd1NNcmNfb2NCVkdIa1VHV2EyLVNpalJzZUt5eGpwMlc?oc=5" target="_blank" rel="noopener">India Nippon Electricals Q2FY27 Results: Net profit falls 6% YoY to ₹218 crore - scanx.trade</a>
+              <p class='card-summary'>India Nippon Electricals Q2FY27 Results: Net profit falls 6% YoY to ₹218 crore &amp;nbsp;&amp;nbsp; scanx.trade</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWlESmlINGtmX1EtRVJRTlpiMkUydXhBSENFOWdPQkhjbjZ4Q3FpRlBaVjFHMWg4YkpKNTc3TWRIbUNNRUhvVDBtMFM1M0V6WUhoclFyQXI3aWJiQWE3NGxiVENoUUFVQ0kyeE44VV9oY0NwQ0QzTXVka2t0c3JncEZnYTB0bXppU2hHWUhPZVFBMnBBVEpEcmFwT3V3Mmg2ZktNd1RZOU5ENko3Mm1mM2NyNlVfOTZzTHN6d2Y4NUxCRWZsa2RObzJfTk1SX252bUtOLTZOSQ?oc=5" target="_blank" rel="noopener">Innocan Pharma Reports Strong Third Quarter 2026 Results, with Revenue Growth of 13.9% - PR Newswire</a>
+              <p class='card-summary'>Innocan Pharma Reports Strong Third Quarter 2026 Results, with Revenue Growth of 13.9% &amp;nbsp;&amp;nbsp; PR Newswire</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/entertainment/om-box-office-collection-day-11-dhanush-mammootty-starrer-continues-steady-run-check-earnings-12398556#publisher=newsstand" target="_blank" rel="noopener">OM Box Office Collection Day 11: Dhanush-Mammootty Starrer Continues Steady Run; Check Earnings</a>
+              <p class='card-summary'>O.M - Operation Mole</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXZsTnNybzBmSWdEbC03SVZ0MFlFWThhZDZEV3E2WFBGczRDV1N0b0FPRGZEd18yWmstcjV4bVpGcU1DM3ZSTms0cUw5bVhEY0Y0OU5nQTJZT2h3RTE3RkFJdzdmYnVUX0JSdmdqUktXM2VHU0g0cEtiNEYzN0RRTVZJWGctOHBQSHl2WGFuc0dCclBSdU92TjlQdVFwVGxtc3VTZEhFZ1doUGI2ZVl5X1J5NTNYdUR6ekM0cWln?oc=5" target="_blank" rel="noopener">SPARQ Releases Financial and Operating Results for Q3 2026 - TradingView</a>
+              <p class='card-summary'>SPARQ Releases Financial and Operating Results for Q3 2026 &amp;nbsp;&amp;nbsp; TradingView</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnhKbU9rcngtZFNncnM0QWRiTGprNEc3MVZxWllfaFl6blVfMXptQ0IwbjVCWGFUQ2dURjdkUDVZSjNZVWtSeEdjWUl2T3ZQeTcyU2JWNW1DRXd1MHBsbEZxMFdhS1lfc0NyTUdxOHFNRUpWZEZEdDVFQnJBQUhuXzExX29hVFNIMTBwNXVKUm5PQ2VKZHB5eHVGbGFVQURORU1BSER4Rk9vd2d0eDYzRlowTFlTREJvSlE?oc=5" target="_blank" rel="noopener">Innocan Pharma Q3FY26 Results: Operating loss narrows 64.2% YoY - scanx.trade</a>
+              <p class='card-summary'>Innocan Pharma Q3FY26 Results: Operating loss narrows 64.2% YoY &amp;nbsp;&amp;nbsp; scanx.trade</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Deals__M_A___Partnerships">
+          <h2>🤝 Deals, M&A & Partnerships <span class="count">10</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/coal-india-blupine-energy-actis-blackstone-renewable-energy-acquisitions-solar-power-battery-energy-storage-11796009928427.html" target="_blank" rel="noopener">Coal India enters the race for Actis-owned BluPine Energy in $1.8 billion deal</a>
+              <p class='card-summary'>Coal India is vying for Actis-owned BluPine Energy alongside Blackstone, Brookfield and others, as the state-run miner accelerates its renewable energy expansion through acquisitions.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/british-american-tobacco-sells-remaining-6-3-stake-in-itc-hotels-through-block-deal-11796040787478.html" target="_blank" rel="noopener">British American Tobacco sells remaining 6.3% stake in ITC Hotels through block deal</a>
+              <p class='card-summary'>British American Tobacco said its subsidiary Tobacco Manufacturers (India) Ltd completed the transaction through an accelerated book-building process involving institutional investors</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/encube-ethicals-bets-on-acquisitions-r-d-to-drive-next-phase-of-growth-11796026906382.html" target="_blank" rel="noopener">IPO-bound Encube Ethicals bets on acquisitions, R&amp;amp;D to drive growth</a>
+              <p class='card-summary'>The Soframycin maker’s IPO is expected to open for subscription on Thursday and close next Monday. At a price band of ₹625-657 per share, the company seeks a valuation of ₹20,033.7 crore.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms" target="_blank" rel="noopener">Retail traders chase APL Apollo-Tata Steel swings with leverage</a>
+              <p class='card-summary'>Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 550 crore, while Tata Steel’s rose 55% to Rs 1,160 crore. The episode highlights the growing role of </p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/jensen-huang-alice-huang-affair-what-gigabyte-says-about-claims-it-introduced-nvidia-ceo-to-chinese-businesswoman-11796058688307.html" target="_blank" rel="noopener">Jensen Huang-Alice Huang affair: What Gigabyte says about claims it introduced Nvidia CEO to Chinese businesswoman</a>
+              <p class='card-summary'>Gigabyte added that it would halt shipments if it found the Malaysian customer had breached its agreement and said it required customers to provide written assurances against server diversion.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/no-conflict-say-tata-sons-independent-directors-on-chandrasekaran-familys-tvs-deal-11796054684038.html" target="_blank" rel="noopener">No conflict, say Tata Sons' independent directors on Chandrasekaran family's TVS deal</a>
+              <p class='card-summary'>Tata Sons independent directors said disclosures on Hanno One were made and its TVS Motor warehouse project did not breach the company’s code. The arrangement, involving a company run by N Chandrasekaran’s wife and son, had prompted scrutiny from Noel Tata as Chandrasekaran seeks a third term.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/people/meesho-board-members-rohit-bhagat-and-mohit-bhatnagar-resign-who-are-they-and-why-did-they-step-down-11796052486972.html" target="_blank" rel="noopener">Meesho board members Rohit Bhagat and Mohit Bhatnagar resign: Who are they and why did they step down?</a>
+              <p class='card-summary'>Meesho board members Rohit Bhagat and Mohit Bhatnagar resigned, effective November 30. Bhagat, who joined in 2023, cited a conflict of interest, while Bhatnagar, a Peak XV Partners nominee who joined in 2018, cited pre-existing commitments. Both ruled out disagreements with the company's management.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/general-atlantic-backed-ujala-cygnus-acquires-majority-stake-in-deep-hospital-11796031316009.html" target="_blank" rel="noopener">General Atlantic-backed Ujala Cygnus acquires majority stake in Deep Hospital</a>
+              <p class='card-summary'>The partnership combines Deep Hospital's clinical legacy and understanding of the region's healthcare needs with Ujala Cygnus' experience in building and running hospitals.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/zydus-to-acquire-sintetica-for-chf-190-million/" target="_blank" rel="noopener">Zydus to acquire Sintetica for CHF 190 million</a>
+              <p class='card-summary'>Zydus Lifesciences's subsidiary, Zydus Pharmaceuticals UK Limited has signed a definitive agreement with French private equity firm Ardian &amp;#038; other shareholders to acquire 100% of equity and control of Sintetica SA (“Sintetica”) for CHF 190 million. The post Zydus to acquire Sintetica for CH</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/itc-hotels-shares-in-focus-as-bat-dumps-its-last-13-crore-shares-in-block-deal-12398565#publisher=newsstand" target="_blank" rel="noopener">ITC Hotels Shares In Focus As BAT Dumps Its Last 13 Crore Shares In Block Deal</a>
+              <p class='card-summary'>British American Tobacco exits ITC Hotels after selling its remaining 6.3% stake for Rs 2,340 crore.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Corporate_Actions">
+          <h2>💸 Corporate Actions <span class="count">1</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html" target="_blank" rel="noopener">SP Group asks Tata Sons for  ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter</a>
+              <p class='card-summary'>While the company stated that a buyback by Tata Sons was its preferred mechanism, it said, according to a report, that the Board could also consider a direct sale to one or more purchasers acceptable to it as an alternative.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Operations___Approvals">
+          <h2>🏭 Operations & Approvals <span class="count">5</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tata-sons-board-meet-noel-tata-withholds-approval-of-minutes-over-chandrasekaran-s-reappointment-record-11796024706052.html" target="_blank" rel="noopener">Tata Sons board meet: Noel Tata withholds approval of minutes over Chandrasekaran’s reappointment record</a>
+              <p class='card-summary'>Tata Trusts Chairman Noel Tata has reportedly withheld his approval of the minutes of a September 17 Tata Sons board meeting, seeking changes to the record of N Chandrasekaran’s reappointment for another five-year term.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/indian-vibe-coding-startup-rocket-to-shut-down-on-december-31-after-funding-plans-collapse-what-happened-11796008669475.html" target="_blank" rel="noopener">Indian vibe coding startup Rocket to shut down on December 31 after funding plans collapse: What happened?</a>
+              <p class='card-summary'>Indian AI vibe-coding startup Rocket will shut down its platform on 31 December after a proposed funding round fell through. Users have until then to export projects and data, while build features will be disabled from 6 December.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/lupin-launches-sitagliptin-tablets-in-the-us/" target="_blank" rel="noopener">Lupin launches Sitagliptin Tablets in the US</a>
+              <p class='card-summary'>The tablets are bioequivalent to Merck’s Januvia and are indicated for adults with type 2 diabetes mellitus The post Lupin launches Sitagliptin Tablets in the US appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/the-transition-from-volume-to-value-creation-is-required/" target="_blank" rel="noopener">The transition from volume to value creation is required</a>
+              <p class='card-summary'>Dr Praveen Khullar, Executive Director, VerGo Pharma Research Laboratories, discusses Goa’s CDMO landscape, export market opportunities, complex manufacturing and the need for technology transfers to strengthen the state’s pharma industry, in an exclusive interview with Neha Aathavale The post The t</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/adani-realty-deepens-hospitality-bet-partners-with-accor-to-launch-four-luxury-hotels-12398491#publisher=newsstand" target="_blank" rel="noopener">Adani Realty Deepens Hospitality Bet, Partners With Accor To Launch Four Luxury Hotels</a>
+              <p class='card-summary'>All four properties are now available for reservations through all.com.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Analyst___Brokerage_Calls">
+          <h2>📉 Analyst & Brokerage Calls <span class="count">7</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/bajaj-holdings-and-investments-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-24-in-a-month/slideshow/136296341.cms" target="_blank" rel="noopener">Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month</a>
+              <p class='card-summary'>Six BSE 100 stocks, including Bajaj Holdings, Divi's Laboratories and ICICI Bank, hit fresh 52-week highs as the Sensex rallied 1,682 points, with monthly gains reaching 24%.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/amazon-gears-up-to-sell-own-ai-chips-but-must-persuade-companies-its-silicon-is-good-enough-report-11796004538820.html" target="_blank" rel="noopener">Amazon gears up to sell own AI chips but must persuade companies its silicon is good enough: Report</a>
+              <p class='card-summary'>In recent months, Amazon has made strides with the software that enables customers to tailor the chips to specific uses — a key hurdle that had been holding the effort ba, a report claimed.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms" target="_blank" rel="noopener">British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore</a>
+              <p class='card-summary'>British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximat</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms" target="_blank" rel="noopener">Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday</a>
+              <p class='card-summary'>Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee. Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel, with specified entry levels, stop losses and upside targets.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms" target="_blank" rel="noopener">Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term</a>
+              <p class='card-summary'>Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html" target="_blank" rel="noopener">Casting vote makes a comeback, Tata Sons votes for IPO plan</a>
+              <p class='card-summary'>Five of six Tata Sons directors backed a plan to list the company and rejected Tata Trusts’ alternative restructuring proposal. The Trusts, which hold about 66% of the company, may be able to block the listing at an extraordinary general meeting, though voting rights for some trusts are uncertain.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/buy-sell-or-hold-l-t-itc-biocon-ola-electric-swiggy-and-bel-ask-profit-12398302#publisher=newsstand" target="_blank" rel="noopener">Buy, Sell Or Hold: L&amp;T, ITC, Biocon, Ola Electric, Swiggy And BEL — Ask Profit</a>
+              <p class='card-summary'>Market experts shared their insights on fundamentals and technical levels for key stocks.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-01</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Industry___Policy_News">
+          <h2>📰 Industry & Policy News <span class="count">20</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-stock-price-live-updates-30-nov-2026/liveblog/136282012.cms" target="_blank" rel="noopener">Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-30-nov-2026/liveblog/136281971.cms" target="_blank" rel="noopener">Cipla Share Price Highlights: Cipla Stock Price History</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-30-nov-2026/liveblog/136281959.cms" target="_blank" rel="noopener">Sun Pharma Share Price Highlights: Sun Pharma Stock Price History</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-share-price-today-live-30-nov-2026/liveblog/136281898.cms" target="_blank" rel="noopener">Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tvs-family-succession-row-who-is-mallika-srinivasan-and-why-is-she-challenging-venus-claim-of-a-fair-asset-division-11796018814665.html" target="_blank" rel="noopener">TVS family succession row: Who is Mallika Srinivasan and why is she challenging Venu's claim of a fair asset division</a>
+              <p class='card-summary'>Mallika Srinivasan has challenged husband Venu Srinivasan's claim of a fair asset division, alleging she was kept out of succession decisions that favoured their son Sudarshan over daughter Lakshmi.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms" target="_blank" rel="noopener">AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks</a>
+              <p class='card-summary'>CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms" target="_blank" rel="noopener">Smallcap mutual funds score big with old-economy stock bets</a>
+              <p class='card-summary'>Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/omniactive-health-picks-bankers-for-300-mn-ipo-11796034503237.html" target="_blank" rel="noopener">OmniActive Health picks bankers for $300 mn IPO</a>
+              <p class='card-summary'>Nutraceutical ingredients maker OmniActive Health, backed by TA Associates, is exploring a listing after earlier attempts to raise private capital were hindered by weak market sentiment.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/marriott-sees-long-term-india-opportunity-but-refuses-to-chase-scale-11796021818069.html" target="_blank" rel="noopener">Marriott sees long-term India opportunity but refuses to chase scale</a>
+              <p class='card-summary'>The hotel chain has 242 properties open and over 200 in the pipeline; rising room rates and domestic travel are driving demand, but supply is also catching up</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/astrotalk-app-phone-scanning-user-data-privacy-11796019197221.html" target="_blank" rel="noopener">Mint Explainer: Why Astrotalk’s app-scanning practice has sparked privacy concerns</a>
+              <p class='card-summary'>Astrotalk is facing scrutiny after researchers and digital rights advocates alleged its Android app scans users’ phones for hundreds of installed apps and sends the results to its servers. The controversy has raised questions around transparency, consent and data minimisation.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html" target="_blank" rel="noopener">Astrobase raises $75 million in Series A to scale rocket manufacturing; Peak XV leads round</a>
+              <p class='card-summary'>The fundraise makes Astrobase the second-largest funding recipient among space-tech startups so far this year. In September, Pixxel raised $100 million in a Series C</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/exclusive-interview-with-mr-anirban-roy-chowdhury-associate-vice-president-sun-pharma/" target="_blank" rel="noopener">Exclusive Interview with Mr. Anirban Roy Chowdhury, Associate Vice President, Sun Pharma</a>
+              <p class='card-summary'>In this conversation with Lakshmipriya Nair, Assistant Editor, Express Pharma, Mr. Anirban Roy Chowdhury, Associate Vice President, Sun Pharma, shares his perspective on strengthening India's clinical research ecosystem. The post Exclusive Interview with Mr. Anirban Roy Chowdhury, Associate Vice Pre</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/cn-water-showcases-pharma-water-technology-portfolio-at-pmec-india-2026/" target="_blank" rel="noopener">CN Water showcases pharma water technology portfolio at PMEC India 2026</a>
+              <p class='card-summary'>The company presented its Source-to-Product approach, CNtinel digital assurance platform and AQU@Sense MB microbiological monitoring solution at the event. The post CN Water showcases pharma water technology portfolio at PMEC India 2026 appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/pci-calls-for-industry-ready-pharmacists-and-stronger-academia-industry-collaboration/" target="_blank" rel="noopener">PCI calls for industry-ready pharmacists and stronger academia-industry collaboration</a>
+              <p class='card-summary'>Around 2,500 participants from over 100 pharmacy institutions attended World Pharmacists Day and National Pharmacy Week 2026 celebrations at HRIT University, Ghaziabad, with a focus on combating antimicrobial resistance The post PCI calls for industry-ready pharmacists and stronger academia-industry</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/stocks-to-watch-today-hdfc-bank-power-grid-mcx-jsw-infrastructure-alkem-laboratories-more-12398612#publisher=newsstand" target="_blank" rel="noopener">Stocks To Watch Today: HDFC Bank, Power Grid, MCX, JSW Infrastructure, Alkem Laboratories &amp; More</a>
+              <p class='card-summary'>Here's a look at stocks that are likely to be in focus during the trading session on Tuesday.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/world/california-earthquake-wine-shop-loses-rs-41-lakh-worth-of-bottles-after-mag-5-quake-aftershocks-12398572#publisher=newsstand" target="_blank" rel="noopener">'Double Blow': Wine Shop Loses Rs 41 Lakh Worth Of Wine After LA Earthquake</a>
+              <p class='card-summary'>Hundreds of wine bottles were shattered at Boccato's Groceries in Hermosa Beach after a magnitude 5.0 earthquake and a subsequent aftershock struck California.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlRPZW9UWnNOMEY2M0J6WkQwOFJDMmtMc2RGT2t3RzN6b3hSVDBXNTNUVFZHazVhQlQxcFZpblZrOXRyY25CY0dkbnlsYzFtOGFXTTNwZGlKR0J5OHZGaFk4QUt1Znk0MEM4bzMzbWRMNi1WS1hNWWlwcjQ5RzVaTHRqbjFuWVNXdm1iVGdJNzYxVERmNFpIeUVKNEZmX280amE2ZmI3VEhfYkhpMkIwVXJ3SnBVUmFyYXfSAcIBQVVfeXFMTmZPaXJkYnJYSE9JT3UwNjhYMmYtSWttVTlGV1U4RllnNEo1UW1VRDB3SGFPV0E1ZFlRbUFWZEdtTzhSM0F0UktPMkNUN3pDU1NURHZKWnpIdjRmTXhIM3R6MDdnMnJyTzdoQjl2M0xYOExPZWtLMWNHWDE0QjFEVTNOdWtxbTBnaVN2LU5DbVY3elFqcWJ2NXBpMFhTMHdqWWM4bkVPVkp6Y2NyVUlqWE1CQmd1cjVqNTRVLWp2YnpfaHc?oc=5" target="_blank" rel="noopener">Beyond Beverages: Coca-Cola Enters India's Men's Wellness Market With Mankind Pharma: Report - NDTV Profit</a>
+              <p class='card-summary'>Beyond Beverages: Coca-Cola Enters India's Men's Wellness Market With Mankind Pharma: Report &amp;nbsp;&amp;nbsp; NDTV Profit</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-1-12398620#publisher=newsstand" target="_blank" rel="noopener">Stock Market Today: All You Need To Know Going Into Trade On Dec 1</a>
+              <p class='card-summary'>Indian benchmark indices, the Sensex and Nifty 50, ended higher on Monday.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/entertainment/star-wars-starfighter-teaser-trailer-ryan-gosling-leads-new-adventure-check-release-date-12398642#publisher=newsstand" target="_blank" rel="noopener">Star Wars: Starfighter Teaser Trailer: Ryan Gosling Leads New Adventure; Check Release Date</a>
+              <p class='card-summary'>Apart from Gosling, the film features an ensemble cast comprising Flynn Gray, Matt Smith, Mia Goth, Aaron Pierre, Jamael Westman, Daniel Ings and Amy Adams.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHNMbFRDd3BkRDlWZGR6T0dvZmxxMWt1ajAtdGpRTjJTV2FQV3U4QlRVYVhEeDBZM19NaWZNaC0takU5bUxxNUFSb0E0SFFtN2JHUWVHRl9aRFIxTmJKRjlfemo3NVVXaUxrNHhYLWdNZWpQUmRqbTZfVXl2X0JhZHJxaE9ESXZjNC02ZWxNbkQ2eUlGVWpySkUya1VNQm0z?oc=5" target="_blank" rel="noopener">Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain - Kotak Neo</a>
+              <p class='card-summary'>Pharma Stocks Rally Nearly 37% From April Lows as Nifty Pharma Rebounds, 18 of 20 Stocks Gain &amp;nbsp;&amp;nbsp; Kotak Neo</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Pharma Q Results</span>
+                <span class='date'>2026-11-30</span>
+              </div>
+            </div></div>
+        </div>
+</div>
+<footer>
+  Auto-generated by india-pharma-digest &nbsp;·&nbsp;
+  2026-12-01 01:02 UTC &nbsp;·&nbsp;
+  Data: Yahoo Finance, BSE, NSE, Economic Times, Moneycontrol
+</footer>
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    var el  = document.getElementById(id);
+    var btn = document.getElementById('btn-' + id);
+    if (el)  el.style.display  = 'block';
+    if (btn) btn.classList.add('active');
+    // Scroll tab button into view
+    if (btn) btn.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  }
+  document.addEventListener('DOMContentLoaded', function() { showTab('tab_stocks'); });
+</script>
+</body>
+</html>
