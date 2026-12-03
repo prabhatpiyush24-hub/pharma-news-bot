@@ -1,57 +1,37 @@
-# 🏥 India Pharma Investor Digest — 2026-12-02
+# 🏥 India Pharma Investor Digest — 2026-12-03
 
-> 48 items · 2026-12-02 10:07 UTC
+> 54 items · 2026-12-03 03:26 UTC
 
-## 📊 BSE / NSE Filings (8)
+## 📊 BSE / NSE Filings (5)
+
+### [Sun Pharma: Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2148c33-4e37-4c13-9cd3-98aa3aff6b7d.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 524715
+
+**Source:** BSE Filing  **Date:** 2026-12-02
 
 ### [Jubilant Pharmova: The Exchange has received the disclosure under Regulation 29(1) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for ICICI Prudential Mutual Fund](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4117198b-ee89-4831-ae76-37dfca3c0af7.pdf)
 Category: Insider Trading / SAST | Sub: Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011 | BSE Code: 532523
 
 **Source:** BSE Filing  **Date:** 2026-12-02
 
-### [Sukhjit Starch & Chemicals Ltd-$: The Board of Directors at its meeting held today i.e. Wednesday, December 02, 2026 has inter-alia approved the proposal for buyback of up to 18,00,000 (Eighteen Lakhs) fully paid-up equity ....](https://www.bseindia.com/corporates/ann.html?scrip=524542)
-BSE Code: 524542
+### [Asston Pharmaceuticals Ltd: Outcome of the Board Meeting scheduled to be held on 02nd December, 2026.](https://www.bseindia.com/corporates/ann.html?scrip=544445)
+BSE Code: 544445
 
 **Source:** BSE Filing  **Date:** 2026-12-02
 
-### [Sun Pharma: Resignation of Senior Management Personnel](https://www.bseindia.com/xml-data/corpfiling/AttachLive/975fea96-b005-478e-a94a-80ead482e8bb.pdf)
-Category: Company Update | Sub: Change in Management | BSE Code: 524715
+### [Abbott India: Newspaper Advertisement for transfer and dematerialization of physical securities.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/03d0928a-7adf-43e2-8868-5e17ae1f7066.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 500680
 
-**Source:** BSE Filing  **Date:** 2026-12-01
-
-### [Abbott India: Intimation of change in corporate office address of Registrar and Share Transfer Agent of the Company, KFin Technologies Limited.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b56def9c-6baa-4b77-bf91-4ce06146a65a.pdf)
-Category: Company Update | Sub: General | BSE Code: 500680
-
-**Source:** BSE Filing  **Date:** 2026-12-01
-
-### [Alkem Laboratories: Newspaper Advertisement confirming the Completion of dispatch of Postal Ballot Notice.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a8e93b8-ec39-4069-a00d-64144242764e.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 500825
-
-**Source:** BSE Filing  **Date:** 2026-12-01
+**Source:** BSE Filing  **Date:** 2026-12-02
 
 ### [Ajanta Pharma: Submission of Newspaper Clippings.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/27ec8edc-b2a8-4c9c-854f-a9e3c0488500.pdf)
 Category: Company Update | Sub: Newspaper Publication | BSE Code: 532955
 
 **Source:** BSE Filing  **Date:** 2026-12-02
 
-### [Ajanta Pharma: Intimation of incorporation of subsidiary company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/5fcaf7fe-5305-4d1a-8158-0b7fec2914be.pdf)
-Category: Company Update | Sub: General | BSE Code: 532955
-
-**Source:** BSE Filing  **Date:** 2026-12-01
-
-### [Citurgia Biochemicals Ltd: Citurgia Biochemicals Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 05/12/2026 ,inter alia, to consider and approve THE ANNUAL GENERAL MEETING ....](https://www.bseindia.com/corporates/ann.html?scrip=506373)
-BSE Code: 506373
-
-**Source:** BSE Filing  **Date:** 2026-12-02
-
 ---
 
-## 💰 Results & Financials (5)
-
-### [4 Nifty200 stocks show White Marubozu pattern](https://economictimes.indiatimes.com/markets/stocks/news/4-nifty200-stocks-show-white-marubozu-pattern/slideshow/136357457.cms)
-Four Nifty200 stocks, including Kalyan Jewellers India, JSW Energy, Glenmark Pharmaceuticals and Page Industries, featured in StockEdge's White Marubozu bullish scanner on December 2. The candlestick pattern indicates strong buying momentum, with stocks opening at their session lows and closing at their highs, reflecting sustained upward price movement.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-02
+## 💰 Results & Financials (4)
 
 ### [HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?](https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms)
 The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.
@@ -68,68 +48,83 @@ The proposed amendment seeks to extend the existing Schedule K exemption to lice
 
 **Source:** Express Pharma  **Date:** 2026-12-02
 
-### [Small-Cap Stocks To Buy: Minda Corporation, Kalpataru Projects, City Union Bank Among Top Picks](https://www.ndtvprofit.com/markets/small-cap-stocks-to-buy-minda-corporation-kalpataru-projects-city-union-bank-among-top-picks-12406260#publisher=newsstand)
-Axis Securities prefers largecap stocks equity portfolios and advises considering selective opportunities within the midcap segment.
+### [AI Trade Unwind, El Nino Pose Risks To India's Stock Rally, Says Inquant's Saurabh Saraswat | Profit Exclusive](https://www.ndtvprofit.com/markets/ai-trade-unwind-el-nino-pose-risks-to-indias-stock-rally-says-inquants-saurabh-saraswat-profit-exclusive-12409897#publisher=newsstand)
+Indian equities have entered a long-term bull run, but investors should prepare for more moderate returns as earnings growth, rather than valuation expansion, drives the market, says Saraswat.
 
-**Source:** NDTV Profit  **Date:** 2026-12-02
+**Source:** NDTV Profit  **Date:** 2026-12-03
 
 ---
 
 ## 🤝 Deals, M&A & Partnerships (9)
-
-### [Tata Steel reworks APL Apollo deal after investor pushback](https://www.livemint.com/companies/tata-steel-scraps-28-000-crore-asset-sale-to-apl-apollo-cuts-stake-purchase-11796127204778.html)
-Following investor and proxy adviser concerns, Tata Steel scrapped agreements to sell its tubes business and Tata Steel Colors to APL Apollo. It also reduced its planned stake acquisition in APL Apollo to 16.47%.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
 
 ### [CVC, Temasek circle Cronus Pharma in $200-250 mn deal](https://www.livemint.com/companies/news/cronus-pharma-stake-sale-temasek-cvc-capital-11796179827577.html)
 A successful deal would allow the Cronus Pharma promoter to partially monetize their stake while raising capital to fund the company’s growth plans.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### [Tatas raise Air India bet by  ₹11,500 crore. Can the airline fly high?](https://www.livemint.com/companies/news/tatas-raise-air-india-bet-by-11-500-crore-can-the-airline-fly-high-11796119381277.html)
-Tata Sons has approved its largest post-acquisition fund infusion into Air India.
+### [Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal](https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html)
+The revised deal marks a rare instance of a large company changing the structure of a transaction in response to concerns raised by another company’s minority shareholders.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-01
+**Source:** Mint - Pharma  **Date:** 2026-12-03
 
-### [Tata Steel scraps  ₹28,000 crore APL Apollo deal after stakeholder feedback, scales down share purchase](https://www.livemint.com/companies/news/tata-steel-scraps-28-000-crore-apl-apollo-deal-after-stakeholder-feedback-scales-down-share-purchase-11796128597686.html)
-Tata Steel has scrapped its proposed ₹28,000 crore deal with APL Apollo Tubes following stakeholder feedback but will retain a smaller share investment.
+### [NTPC ties up with South Africa's Eskom Holdings for energy cooperation](https://www.livemint.com/companies/news/ntpc-ties-up-with-south-africas-eskom-holdings-for-energy-cooperation-11796228803921.html)
+The agreement gives India's largest power generator an opening to expand its technical services business in a country heavily dependent on ageing coal-fired plants.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-01
+**Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### [Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh](https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms)
-Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information about terminated Share Purchase Agreements and regulatory notices. The company sought closure without acknowledging any wrongdoing, leading to the formal conclusion of the adjudication process once payment was made.
+### [Jio takes first step towards global expansion with $480 mn Accenture venture](https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html)
+The equal partnership will develop AI-powered enterprise products, using Reliance's businesses to test them before taking the technology to customers in the US and Europe.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-01
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Varun Beverages settles SEBI case for  ₹21.94 lakh over disclosure violations: What were the lapses?](https://www.livemint.com/companies/news/varun-beverages-settles-sebi-case-for-21-94-lakh-over-disclosure-violations-what-were-the-lapses-11796216019165.html)
+Varun Beverages has settled a case with SEBI by paying ₹21.94 lakh over alleged disclosure violations under listing regulations. The case involved delayed disclosures about the termination of share purchase agreements with SBC Beverages Tanzania and Ghana.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail &amp; energy](https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html)
+Jio Platforms and Accenture will invest $480 million in an AI venture to build autonomous products for businesses across telecom, retail and energy.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Pernod Ricard sues India over Scotch shipments and bank guarantees despite India-UK trade deal: Here's why](https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html)
+Pernod Ricard has moved the Allahabad High Court against India's hefty bank guarantee demands for releasing bulk Scotch shipments, calling the conditions arbitrary and burdensome. The dispute centres on India's refusal to extend India-UK trade pact tariff cuts to bulk Scotch imports.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Nvidia Blackwell’s $3.6 billion deals: How Megaspeed linked China’s Alibaba unit to AI chips amid US curbs](https://www.livemint.com/companies/news/nvidia-blackwell-s-3-6-billion-deals-how-megaspeed-linked-china-s-alibaba-unit-to-ai-chips-amid-us-curbs-11796206539892.html)
+Singapore's Megaspeed recorded $13.3 billion in Nvidia AI chip contracts, including $3.6 billion in Blackwell deals involving Alibaba's subsidiary, as US export restrictions tighten.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
 
 ### [Warren Buffett-Charlie Munger partnership: How a dinner brought two visionaries of Berkshire Hathaway close](https://www.livemint.com/companies/news/warren-buffett-charlie-munger-partnership-how-a-dinner-brought-two-visionaries-of-berkshire-hathaway-close-11796186682149.html)
 Warren Buffett often credited longtime friend and business partner Charlie Munger for shaping Berkshire Hathaway's success and influencing his investment philosophy. Their six-decade-long partnership was built on trust, mutual respect and a shared approach to business.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### [Air India fundraising: Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure](https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html)
-Singapore Airlines approved an investment of about ₹8,654 crore in Air India to maintain its 25.1% stake, saying the funding supports the airline’s business plan. Tata Sons has also approved ₹11,500 crore as Air India seeks fresh equity amid mounting losses and a focus on profitability.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Wipro rents out Bengaluru's Electronic City campus space to InterviewBit](https://www.livemint.com/companies/wipro-rents-out-bengalurus-electronic-city-campus-space-to-interviewbit-11796096632169.html)
-Wipro has leased about 1 million sq. ft of its Electronic City campus to InterviewBit in a 30-year deal worth roughly ₹1,680 crore in rental income. The agreement signals how IT firms are increasingly monetizing older campuses while educational institutions seek ready-made large-format facilities.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Elon Musk’s SpaceX-Bloom Energy deal: What’s the India connection that led to MTAR Technologies’ 20% rally?](https://www.livemint.com/companies/news/elon-musk-s-spacex-bloom-energy-deal-what-s-the-india-connection-that-led-to-mtar-technologies-20-rally-11796124945267.html)
-SpaceX plans to use Bloom Energy fuel cells to provide 4.3 gigawatts of power for an AI data centre at its Starbase site in Texas, according to a permit filing. MTAR Technologies, a Bloom supplier, said it was not involved in the deal, despite a rise in its shares.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
 ---
 
-## 🏭 Operations & Approvals (5)
+## 🏭 Operations & Approvals (8)
 
 ### [Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high](https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-sun-life-amc-and-apollo-tyres-among-15-smallcap-stocks-down-over-20-from-their-52-week-high/slideshow/136360937.cms)
 Fifteen Nifty Smallcap 250 companies with market caps above Rs 25,000 crore are trading over 20% below their 52-week highs. Cholamandalam Financial Holdings leads the decline.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don](https://www.livemint.com/companies/news/cocacola-partners-with-mankind-pharma-to-enter-indias-mens-wellness-drinks-market-with-nyte-don-11796218162467.html)
+Coca-Cola is partnering with Mankind Pharma to launch men's wellness and vitality drinks under the Nyte Don brand in India. The move marks Coca-Cola's first entry into the category globally, as companies look to tap demand for premium and functional beverages.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Who is Sachin Gupta? Groq appoints former Google Cloud executive as CEO](https://www.livemint.com/companies/people/who-is-sachin-gupta-groq-appoints-former-google-cloud-executive-as-ceo-11796228131194.html)
+Sachin Gupta is Groq’s new CEO, taking charge as the AI cloud provider seeks to expand its infrastructure and maintain reliability amid growing demand. Groq operates about 54 megawatts of computing capacity across 13 data centres and plans to add Nvidia systems in 2027.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [China’s AI race: Why Tencent may shift half of its $4.2 billion Nvidia budget and what's its Alibaba, TikTok connection](https://www.livemint.com/companies/news/chinas-ai-race-why-tencent-may-shift-half-of-its-4-2-billion-nvidia-budget-and-whats-its-alibaba-tiktok-connection-11796211701786.html)
+China's AI giants are shifting spending towards domestic chips as US restrictions threaten Nvidia access. Tencent, Alibaba and ByteDance face growing pressure over AI costs and computing capacity.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
 
 ### ['We were offered eminent domain, declined to use it': Musk responds to SpaceX offering buyouts to Boca Chica residents](https://www.livemint.com/companies/news/we-were-offered-eminent-domain-declined-to-use-it-musk-responds-to-spacex-offering-buyouts-to-boca-chica-residents-11796195977190.html)
 Elon Musk says SpaceX declined to use eminent domain or pressure homeowners to sell their properties in Boca Chica, Texas, as it built its Starship launch base. Here's how the company approached residents, the buyout offers it made and what happened to those who refused.
@@ -141,24 +136,34 @@ The Canadian fried-chicken chain’s India master franchise owner has invested �
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### ['Huang's national security credibility has taken a hit': US lawmakers criticise Nvidia CEO after marathon questioning](https://www.livemint.com/companies/news/huangs-national-security-credibility-has-taken-a-hit-us-lawmakers-criticise-nvidia-ceo-after-marathon-questioning-11796180164020.html)
-Nvidia CEO Jensen Huang faced nearly 12 hours of questioning by US lawmakers over China chip exports and his ties to a woman suspected of spying for Beijing. Lawmakers said his answers raised serious national security concerns, which Huang disputed.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-02
-
 ### [Concord Biotech receives USFDA EIR for Valthera formulation facility](https://www.expresspharma.in/concord-biotech-receives-usfda-eir-for-valthera-formulation-facility/)
 The USFDA has closed the inspection of Unit II after the company submitted its response to one minor procedural observation The post Concord Biotech receives USFDA EIR for Valthera formulation facility appeared first on Express Pharma .
 
 **Source:** Express Pharma  **Date:** 2026-12-02
 
+### [Senores Pharmaceuticals USFDA EIR: Apnar Pharma Clears Inspection - Kalkine India](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYW1IYmVLY3FYaHJSOFF2NzkyT3hYT3UwbHNYVWI5dVZlTENoUmdYRUlVQVNweDFVU1dQS2NHWHpDSUI2d21DTS1sMVY0Z0tNblFxaFNyLXcyZEFuSzBnMzV0bGRSREVnXzlEbHpCZWZVcVBIUHg1OWZUbkJVck5VQ241QlVaMEFyNDZZZXpQaWNjSGtlV3p5NENUbTR6M1RLRWRxd3Z4Vm5aa29jbWY2MnhvYUxSS0FnVjI0dUQ5cGNXa2xxblhLdEd3?oc=5)
+Senores Pharmaceuticals USFDA EIR: Apnar Pharma Clears Inspection &nbsp;&nbsp; Kalkine India
+
+**Source:** GNews - India Pharma Export  **Date:** 2026-12-02
+
 ---
 
-## 📉 Analyst & Brokerage Calls (4)
+## 📉 Analyst & Brokerage Calls (8)
 
-### [Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms)
-Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.
+### [Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms)
+Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks—Ipca Laboratories, Trent and V-Mart—with technical breakouts indicating potential upside.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-01
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Read Our Warren Buffett Coverage: The Legacy, Quips and Reaction](https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html)
+Warren Buffett gained legendary status in his six decades at the helm of the company he built into a sprawling conglomerate, bolstering a more than 6,000,000% gain for shareholders with folksy wisdom, investing insight and self-deprecating humor.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [SpaceX could have forced homeowners to sell land near its Texas rocket base. Why did Elon Musk refuse?](https://www.livemint.com/companies/news/spacex-could-have-forced-homeowners-to-sell-land-near-its-texas-rocket-base-why-did-elon-musk-refuse-11796221678788.html)
+Elon Musk says SpaceX rejected eminent domain to acquire homes near Starbase. The company is also pursuing 1,200 acres of land in Texas.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
 
 ### [Why this 57-year-old said yes to Microsoft’s buyout: He wanted a break, and the vacation policy didn’t help](https://www.livemint.com/companies/news/why-this-57-year-old-said-yes-to-microsoft-s-buyout-he-wanted-a-break-and-the-vacation-policy-didn-t-help-11796202600086.html)
 A former Microsoft employee in New Jersey said he wouldn't have left if the voluntary retirement program hadn't been offered to him. But the more he thought about the offer, the more he felt like he had a chance to take the break he'd never had.
@@ -170,34 +175,77 @@ The investors have acquired a majority stake in the chocolate maker, while found
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### [Amazon Kindle users alert: Ebook purchases move to Amazon.com, UPI, other local payment options discontinued](https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html)
-From 27 February 2027, customers in India will need to use Amazon.com to buy Kindle eBooks; the Amazon.in Kindle Store will close after 26 February. Existing purchases remain accessible, and customers can continue using their current accounts and Kindle devices.
+### [Canada Immigration Fee Hike: How Will New Charges Impact Indian Students, Work Permit Holders And PR Aspirants?](https://www.ndtvprofit.com/education/canada-immigration-fee-hike-how-will-new-charges-impact-indian-students-work-permit-holders-and-pr-aspirants-12409932#publisher=newsstand)
+For Indian students and workers, the revision primarily affects those who have lost their temporary resident status.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-01
+**Source:** NDTV Profit  **Date:** 2026-12-03
+
+### [Stocks To Buy Or Sell: Three Top Picks By Jay Thakkar of ICICI Securities](https://www.ndtvprofit.com/markets/stocks-to-buy-or-sell-three-top-picks-by-jay-thakkar-of-icici-securities-12409939#publisher=newsstand)
+Nifty 50 faces strong resistance at 26,000, where the call open interest base has increased to 1.16 crore shares for the current weekly expiry.
+
+**Source:** NDTV Profit  **Date:** 2026-12-03
+
+### [Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar](https://www.ndtvprofit.com/markets/stock-picks-today-nse-physicswallah-thermax-adani-ports-ltm-eternal-piramal-pharma-bse-global-health-and-more-on-brokerages-radar-12409853#publisher=newsstand)
+Check out top stocks under brokerages' radar heading into trade today.
+
+**Source:** NDTV Profit  **Date:** 2026-12-03
 
 ---
 
-## 📰 Industry & Policy News (17)
+## 📰 Industry & Policy News (20)
 
-### [December opens with a market correction, some lock in November gains](https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms)
-On Tuesday, Indian stock markets took a dip, with both the NSE Nifty 50 and BSE Sensex ending lower. Investors reacted by reducing their stakes in interest-sensitive sectors such as auto, banking, and real estate. The Nifty Auto index saw a decline of 2%, influenced by November sales figures indicating sluggish growth.
+### [Sun Pharma Share Price Live Updates: Sun Pharma Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-02-dec-2026/liveblog/136358894.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Divis Labs Share Price Live Updates: Divis Labs Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358869.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358864.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358814.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Cipla Share Price Highlights: Cipla Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358811.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
+
+### [Warren Buffett: The investing genius who built a $1 trillion empire](https://economictimes.indiatimes.com/markets/stocks/news/warren-buffett-legendary-investor-and-oracle-of-omaha-goes-quiet/articleshow/136397375.cms)
+Warren Buffett, a legendary investor and CEO of Berkshire Hathaway, has died at the age of 96. He led Berkshire Hathaway for over six decades, transforming it into a trillion-dollar conglomerate. Buffett was known for his disciplined investment strategies and commitment to philanthropy, particularly through the Giving Pledge. He recently stepped down from his role, becoming chairman emeritus while his son took over.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-03
+
+### [Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-03
+
+### [Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness](https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms)
+Anand Mahindra honored Warren Buffett, emphasizing his wisdom that extended beyond financial markets and investments. He highlighted Buffett's choice to pledge his fortune towards charitable causes, showcasing his philanthropic spirit. Mahindra remarked on the importance of kindness, comparing it to financial returns in Buffett's messages. Buffett, known for his investment strategies, transformed Berkshire Hathaway into a massive success. His commitment to philanthropy and human values defined h
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-02
 
-### [Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,600; all sectors in red](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms)
+### [Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month](https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms)
+Five BSE 1000 stocks, including Kaynes Technology, KEC International and Navneet Education, hit fresh 52-week lows on Wednesday as the Sensex slumped 852 points amid broad-based market weakness.
+
 **Source:** Economic Times - Markets  **Date:** 2026-12-02
 
-### [Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman](https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms)
-Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.
+### [Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-live-updates-02-dec-2026/liveblog/136358855.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-02
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-01
+### ['Chinese spy' asked Jensen Huang for job: What Nvidia's Tim Teter told US lawmakers during testimony — Rep Meeks reveals](https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html)
+Nvidia general counsel Tim Teter was testifying during a daylong closed-door interview with House committees probing the potential national security risks posed by Jensen Huang's affair with the businesswoman.
 
-### [HEG among 3 stocks hitting 52-week low; slipped up to 13% in a month](https://economictimes.indiatimes.com/markets/stocks/news/eg-among-3-stocks-hitting-52-week-low-slipped-up-to-13-in-a-month/slideshow/136330665.cms)
-Three stocks from the BSE Total Market Index hit fresh 52-week lows as Sensex fell 538 points. HEG, Piccadily Agro Industries and VST Tillers Tractors declined up to 13% in a month.
+**Source:** Mint - Pharma  **Date:** 2026-12-03
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-01
+### [Neo Alt Asset Managers closes maiden secondaries fund at  ₹2,100 crore](https://www.livemint.com/companies/neo-alternative-asset-managers-close-maiden-secondaries-fund-naam-hemant-daga-11796205624765.html)
+The fundraise reflects investor confidence in Neo Group's differentiated secondaries strategy and its ability to access companies with strong corporate governance and attractive entry valuations.
 
-### [Sunil Kant Munjal-backed Lifelong explores  ₹6,000 crore IPO](https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html)
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### ['I don't recall': What Nvidia CEO Jensen Huang couldn't answer in over 11 hours of questioning](https://www.livemint.com/companies/news/i-dont-recall-what-nvidia-ceo-jensen-huang-couldnt-answer-in-over-11-hours-of-questioning-11796208057887.html)
+In the marathon closed-door questioning session, Huang also agreed under oath that some Nvidia chips had been diverted to China. However, there were several questions when Huang couldn't recall key details.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-02
+
+### [Sunil Kant Munjal-backed Lifelong explores IPO at  ₹6,000 crore valuation](https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html)
 The planned offering is expected to comprise an offer for sale alongside a fresh issue of shares.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
@@ -212,54 +260,24 @@ CopperTech Metals has lost its CEO and the head of its key Zambian asset in quic
 
 **Source:** Mint - Pharma  **Date:** 2026-12-02
 
-### [What is RSA-2048 encryption? Cybersecurity firms panic as Anthropic says it can crack encryption protecting the internet](https://www.livemint.com/companies/news/what-is-rsa-2048-encryption-cybersecurity-firms-panic-as-anthropic-says-it-can-crack-encryption-protecting-the-internet-11796148880717.html)
-Speculation that Anthropic had cracked RSA-2048 prompted concern among cybersecurity experts and regulators, but the encryption remains intact. Anthropic says its research does not threaten current security systems.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Nvidia CEO Jensen Huang denies China chip sales violations, says US never warned him about Alice Huang](https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html)
-Ahead of congressional questioning, Jensen Huang addresses his links to Alice Huang and denies knowingly allowing Nvidia AI chips to reach China in violation of US rules.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Sorin Investments sharpens focus on AI infrastructure, deeptech](https://www.livemint.com/companies/sanjay-nayars-sorin-sharpens-focus-on-ai-infrastructure-deeptech-rdi-fund-gpu-11796102238124.html)
-The investment firm, which set aside 60% of the fund it closed in 2024 for portfolio construction, has already invested in 13 companies, and is still left with capital to back 4-5 more startups.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Govt clears sale of three MTNL properties in Delhi worth over  ₹1,162 crore](https://www.livemint.com/companies/govt-clears-sale-of-three-mtnl-properties-in-delhi-worth-over-rs-1-162-crore-11796119549161.html)
-The cleared properties sit in Hauz Khas, Vasant Vihar and Chanakyapuri. NLMC has also extended the bid deadline for a 5.12-acre land parcel owned by Hindustan Insecticides Ltd to 10 December.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
-### [Who is Anil Chakravarthy? Meet Adobe’s new MIT alumnus CEO as Shantanu Narayen steps aside](https://www.livemint.com/companies/people/who-is-anil-chakravarthy-meet-adobe-s-new-mit-alumnus-ceo-as-shantanu-narayen-steps-aside-11796122413843.html)
-Adobe has appointed Anil Chakravarthy as president and CEO, effective December 1. He will lead the company’s next phase of AI-driven growth and join its board, while longtime CEO Shantanu Narayen becomes executive chair.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-01
-
 ### [Addressing the gaps in India’s generic medicines market](https://www.expresspharma.in/addressing-the-gaps-in-indias-generic-medicines-market/)
 Rajesh Kumar, CEO, Generic Remedy in an interview with Kalyani Sharma, discusses the challenges of building trust in generic medicines, strengthening pharmacy networks and maintaining quality while keeping medicines affordable The post Addressing the gaps in India’s generic medicines market appeared first on Express Pharma .
 
 **Source:** Express Pharma  **Date:** 2026-12-02
 
-### [Huang Says Nvidia Chips Were Diverted to China, Reversing Denials](https://www.ndtvprofit.com/business/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials-12406520#publisher=newsstand)
-Jensen Huang, CEO of Nvidia Corp., arrives for a closed-door interview on Capitol Hill.
+### [Encube Ethicals IPO Opens Today: 10 Key Things To Know Before You Subscribe](https://www.ndtvprofit.com/markets/encube-ethicals-ipo-opens-today-10-key-things-to-know-before-you-subscribe-read-anand-rathis-report-12409968#publisher=newsstand)
+The IPO of Encube Ethicals opens for subscription today, Dec. 3, 2026 and closes on Dec. 7, 2026.
 
-**Source:** NDTV Profit  **Date:** 2026-12-02
+**Source:** NDTV Profit  **Date:** 2026-12-03
 
-### [Retiring At 45 With Rs 2 Crore: Will Your Money Last Until Age 85?](https://www.ndtvprofit.com/personal-finance/retiring-at-45-with-rs-2-crore-will-your-money-last-until-age-85-12406249#publisher=newsstand)
-Investment returns, inflation and unexpected expenses can all influence how quickly the corpus gets depleted.
+### [41% Upside? Axis Capital Initiates Coverage On NSE With 'Add'; Three Growth Engines To Watch](https://www.ndtvprofit.com/markets/nse-stock-41-percent-upside-axis-capital-initiates-coverage-with-add-3-growth-engines-to-watch-nse-share-price-today-bse-nifty-50-capital-markets-stoc-12409959#publisher=newsstand)
+Axis Capital Initiates Coverage On NSE
 
-**Source:** NDTV Profit  **Date:** 2026-12-02
+**Source:** NDTV Profit  **Date:** 2026-12-03
 
-### [Stock Market Today: Sensex Tanks Nearly 1,100 Points, Nifty Falls Below 25,600; TCS Top Laggard](https://www.ndtvprofit.com/markets/stock-market-live-today-nifty-sensex-stocks-f-o-updates-12405029#publisher=newsstand)
-Stock Market Today, December 2
+### [Stock Market Today: Gift Nifty To Crude Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 3](https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-to-crude-oil-prices-five-key-factors-that-may-drive-sensex-nifty-50-on-december-3-12409907#publisher=newsstand)
+Gift Nifty signals a positive start for the Indian stock market today.
 
-**Source:** NDTV Profit  **Date:** 2026-12-02
-
-### [Over 1,000% Return In Five Years: This Apparel Maker Hits Fresh 52-Week High; Here's Why](https://www.ndtvprofit.com/markets/over-1-000-percent-return-in-five-years-this-apparel-maker-hits-fresh-52-week-high-heres-why-thomas-scott-india-share-price-multibagger-today-apparel-12406240#publisher=newsstand)
-Thomas Scott (India) Shares Hit 52-week High
-
-**Source:** NDTV Profit  **Date:** 2026-12-02
+**Source:** NDTV Profit  **Date:** 2026-12-03
 
 ---
