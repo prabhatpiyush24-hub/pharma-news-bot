@@ -1,18 +1,8 @@
-# 🏥 India Pharma Investor Digest — 2026-12-03
+# 🏥 India Pharma Investor Digest — 2026-12-04
 
-> 65 items · 2026-12-03 14:29 UTC
+> 64 items · 2026-12-04 05:00 UTC
 
-## 📊 BSE / NSE Filings (9)
-
-### [Sun Pharma: Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2148c33-4e37-4c13-9cd3-98aa3aff6b7d.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 524715
-
-**Source:** BSE Filing  **Date:** 2026-12-02
-
-### [Jubilant Pharmova: The Exchange has received the disclosure under Regulation 29(1) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for ICICI Prudential Mutual Fund](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4117198b-ee89-4831-ae76-37dfca3c0af7.pdf)
-Category: Insider Trading / SAST | Sub: Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011 | BSE Code: 532523
-
-**Source:** BSE Filing  **Date:** 2026-12-02
+## 📊 BSE / NSE Filings (6)
 
 ### [Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb4831c0-aaa2-4b30-9ea7-73d14d84ea62.pdf)
 Category: Company Update | Sub: Change in Management | BSE Code: 500124
@@ -34,15 +24,10 @@ Category: Company Update | Sub: General | BSE Code: 524494
 
 **Source:** BSE Filing  **Date:** 2026-12-03
 
-### [Abbott India: Newspaper Advertisement for transfer and dematerialization of physical securities.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/03d0928a-7adf-43e2-8868-5e17ae1f7066.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 500680
+### [Alkem Laboratories: With reference to the above cited subject and further to our intimation dated 16 October 2026, this is to inform you that the Company has received a revised ESG Rating Report dated 30 November ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/8d31803e-368d-41b8-81a1-38c06a269870.pdf)
+Category: Company Update | Sub: General | BSE Code: 500825
 
-**Source:** BSE Filing  **Date:** 2026-12-02
-
-### [Ajanta Pharma: Submission of Newspaper Clippings.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/27ec8edc-b2a8-4c9c-854f-a9e3c0488500.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 532955
-
-**Source:** BSE Filing  **Date:** 2026-12-02
+**Source:** BSE Filing  **Date:** 2026-12-03
 
 ### [Marksans Pharma: Please find attached NSE ESG Rating](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4603c80-e7cb-4c5a-ad04-be815897ac61.pdf)
 Category: Company Update | Sub: General | BSE Code: 524208
@@ -51,39 +36,59 @@ Category: Company Update | Sub: General | BSE Code: 524208
 
 ---
 
-## 💰 Results & Financials (4)
+## 💰 Results & Financials (7)
+
+### [Anthropic’s blockbuster IPO delivers tax jackpot: $1 billion for California, $60 million for New York City](https://www.livemint.com/companies/news/anthropics-blockbuster-ipo-delivers-tax-jackpot-1-billion-for-california-60-million-for-new-york-city-11796354932157.html)
+Anthropic’s November IPO generated $1 billion in California income tax revenue, equal to half the state’s projected $2 billion budget shortfall but less than 0.5% of its annual budget.&amp;nbsp;
+
+**Source:** Mint - Pharma  **Date:** 2026-12-04
+
+### [Max Healthcare among 6 stocks showing White Marubozu Pattern](https://economictimes.indiatimes.com/markets/stocks/news/max-healthcare-among-6-stocks-showing-white-marubozu-pattern/slideshow/136439828.cms)
+A White Marubozu is a bullish candlestick pattern in technical analysis that occurs when the opening price is the lowest for a given period and the closing price is the highest.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-04
+
+### [Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2](https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms)
+RIL topped the list with retail shareholding worth Rs 1,14,418 crore.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-04
+
+### [Brainbees Solutions among 5 stocks showing RSI Trending Up](https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms)
+Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Triveni Turbine recorded RSI readings above 50, signalling improving price momentum. Here's a look at their RSI levels and share prices.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-04
+
+### [India’s growth-stock trade roars back after a bruising 2025](https://economictimes.indiatimes.com/markets/stocks/news/indias-growth-stock-trade-roars-back-after-a-bruising-2025/articleshow/136438958.cms)
+India’s growth-stock strategy has bounced back in 2026 after a difficult 2025, with a long-short portfolio of high-growth stocks returning 12%. Strong earnings from consumer internet companies have driven the recovery, while investors remain cautious about valuations and interest rates.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-04
 
 ### [Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates](https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms)
 Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785, citing a faster-than-expected recovery in trading activity following the second-quarter slowdown and an improvement in the exchange's index options market share.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-03
 
-### [Time to bet on pharma? Jefferies picks 5 turnaround plays for next 6 months](https://economictimes.indiatimes.com/markets/stocks/news/time-to-bet-on-pharma-jefferies-picks-5-turnaround-plays-for-next-6-months/slideshow/136401325.cms)
-Global brokerage Jefferies has identified 5 Indian pharmaceutical and contract development and manufacturing organisation (CDMO) stocks that could see an improvement in earnings over the next six months.
+### [Auxly Cannabis Group Inc. Is Trending Today: Third-quarter results and brand momentum are keeping Auxly in focus, with investors watching revenue growth, margins, cash generation and Canadian cannabis demand. | TSX:XLY | Small Cap Growth Stock - kalkine.ca](https://news.google.com/rss/articles/CBMigANBVV95cUxOT1dPQ0ZSYlk1SmJZUW90elNwc1FrOU9PaV9uRU9Fbm1mbE54eXA2dW5LSV9vdnZPaXdzRHoydWtUTFhtbXpTWmhaSi14RlBXa1BOdVY4U1g1MGlRN3k5VWxfT2dNRkpUX3JNZ2t6T0dsZGg1RjF5WjUyeDh4aFRhRDVTSG5WZlNYSFZUZ1Q2UjNnMUVMYlEzNzZ0d1JDVjJmWWgtWWdpUmZpQjBDakZNMFBvSEZ0MDU0S1dGVVZ3WVVWdDB4cDQwZ3lJM2NiTlkwUlRNLVBkandZQUNaakg0ek95aDNOMzVHak4tNE0xTXVNem1wTkZ6aFpxelFwaFZRbjR5OHFuM2hSUnF5THI0cjZPZGdwdlZlUEpQYlFtdUtMbmJiOHJpSmoySzY3RThWT1gweDBQVkFIbUVMOTktNTFJLXBvS3BVUzhxdzNwcjBOYTlWU1ZiZnZkVmpFU3p0V0ZiZ21TTXNPYU1vaHlURVZzc2FPRm5CRVdWdnM3dDc?oc=5)
+Auxly Cannabis Group Inc. Is Trending Today: Third-quarter results and brand momentum are keeping Auxly in focus, with investors watching revenue growth, margins, cash generation and Canadian cannabis demand. | TSX:XLY | Small Cap Growth Stock &nbsp;&nbsp; kalkine.ca
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
-
-### [VinFast posts record revenue as deliveries double, annual loss widens - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWTZYT1htRmhuN2FlOHNqMndXb1pIRnhyOGJFbWtXQWhsaXBxTDBNdjRVQnVtd2taSjVGY21GMjZ2eUhGbDVFYkFhdVh3SFpjVU50X0tGd0Nka1QxXzFNeUlqRUxUYmJNMmNkcVg3aVFSZWxNcWg0aUNBdDE5MEtfeks0a1RHU2JHcEhLdDJSdkg3YjJTQkE4a1loZmxFdUVJUEdCZ2dOTVlDZHFPTEY4QVlEcHJQM3oyVTFMMXJ2akQxOU0?oc=5)
-VinFast posts record revenue as deliveries double, annual loss widens &nbsp;&nbsp; Reuters
-
-**Source:** GNews - Pharma Q Results  **Date:** 2026-12-02
-
-### [Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap? - The Financial Express](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWxzVTNOMHV0MkIyRFVfSjZ5MWduQnV1LWxSbFdSdU1IYXFnT2I3WVhVQTkzT0dSaG5DT2g2bjVCWTRSMzFaSktrREhDaF9kdkpsbFppSmtSUmJMeU52Tk5RZDV1LUgtLVJ1MkVxR2c0cjFXRHpQbUR2NXFndjRsX3AxYy12VkZ2WVpuV0lxWERwbXJtX0lMZmtINFNoNUxTYnB1NzNIamFxclF4R0ViUHh1ekdaYjc3QUlxdFduNE93SHg1dXA5MmJoOUdfbHVEcDBYYlQtYm13NDhobkHSAeQBQVVfeXFMUENIWDNjMGhYeENGczNZM2JvcVFqaFZRN0dRQ0JOQmw1Si1PV2FmdExUT281ek9ibDlUbjRuZFNQR3JlSFpSTUpPbEhpVFdYam1ZZ2N4cHcyMy1GWDRXZEJ3eERrQVJDU0l0UVJCeE02N0RVSFZXbUVWUHgwZ0dmNU85ekpMSGFnazBSZHJNV19QV29EcTFBQ1A2dDF6YTV0YzZmS1VrYVpFd2MzcE1aanNCbGt1T1lvOEpWSFBfMEJaajZOZXhsR0gwVXcwUVBIUnpZS3RoZFRUMW11cnNuaUZ1a3p5?oc=5)
-Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap? &nbsp;&nbsp; The Financial Express
-
-**Source:** GNews - Cipla  **Date:** 2026-12-02
+**Source:** GNews - Pharma Q Results  **Date:** 2026-12-03
 
 ---
 
-## 🤝 Deals, M&A & Partnerships (10)
+## 🤝 Deals, M&A & Partnerships (9)
+
+### [Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI](https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html)
+The tie-up between SpaceX and Tesla would be the largest corporate merger in history. If completed, the deal would bring tech billionaire Elon Musk’s largest businesses under one roof for the artificial-intelligence era.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-04
 
 ### [Edtech deals: Physicswallah to acquire stakes in College Vidya, TeamLease Edtech for over  ₹134 crore](https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html)
 The acquisitions are part of Physicswallah’s broader strategy to expand its presence in the higher education and online skilling segments
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
 
-### [Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal](https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html)
-The revised deal marks a rare instance of a large company changing the structure of a transaction in response to concerns raised by another company’s minority shareholders.
+### [Who will replace Jensen Huang? ‘Wrong person today’, Why Nvidia CEO refuses to name a successor](https://www.livemint.com/companies/people/who-will-replace-jensen-huang-wrong-person-today-why-nvidia-ceo-refuses-to-name-a-successor-11796317031561.html)
+Nvidia CEO Jensen Huang explains why he won't name a successor, saying today's ideal replacement could be the wrong choice tomorrow.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
 
@@ -107,25 +112,15 @@ Flipkart named Rohit Bhagat its next executive chair and CEO, with both roles be
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
 
-### [NTPC ties up with South Africa's Eskom Holdings for energy cooperation](https://www.livemint.com/companies/news/ntpc-ties-up-with-south-africas-eskom-holdings-for-energy-cooperation-11796228803921.html)
-The agreement gives India's largest power generator an opening to expand its technical services business in a country heavily dependent on ageing coal-fired plants.
+### [EPL Limited Gets NCLT Order for Merger Stakeholder Meetings - Multibagg AI](https://news.google.com/rss/articles/CBMipgFBVV95cUxObWY4eGVWcUJhU0FsZTdTYjRjdlZVVTFTQ29wOEZTSldOZ1kwdDl0cElMSmZWblBvSzdTLWJTXzVNdlBtSWI1R0MzeHJ4MHQ5aXlNRk9nQ21rNUdNMkx6ZW9RWHFmZ3RBMEtfZUFIR0lOaEg1QUphVG1sak1jSE9xc1JUNUd5bXRMaWY5Wk51SUt6TnRlNW96XzBYT0wtdDhSdUtzcHNn?oc=5)
+EPL Limited Gets NCLT Order for Merger Stakeholder Meetings &nbsp;&nbsp; Multibagg AI
 
-**Source:** Mint - Pharma  **Date:** 2026-12-02
+**Source:** GNews - India Pharma  **Date:** 2026-12-03
 
-### [Ipca Laboratories Files NCLT Petitions for Krebs Merger - Multibagg AI](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1NKOW1sS2ZxNUlDbEplSi1GdmYxVVl3TkV2NlpuNk1EeWtBd0pES29STTFiajBfUmxGWHNCVUp2Z2l6ZFAxRzZSSWpqY2ZubmFjUnRrd0o3LVdaVDZnY08zd2VUdEt2SnA5bEVOMlBGY3J4enhFTmpSR2Fhci1GZzNWXzN0VURCTEhRWlVXM0lNSGQ2TW9Dd3V0dTVjTmRCSVlFVFRPUzFEdw?oc=5)
-Ipca Laboratories Files NCLT Petitions for Krebs Merger &nbsp;&nbsp; Multibagg AI
+### [Eris Lifesciences takes $30.2M term loan from HDFC Bank to cut costs - Dealroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXd3VmRMa21CV0RaeGU0VjRsN09OU2E3UFpwbFBfU3BhT29FQWZRNkUwT0pqVE1Hb0FfUkp4X3UwamFnekpyREZSenFMaXRfQ3BkdE9IUm9fVFpPeFZiNGpMUEtBRGtXLS00T19lREJDWjN2Wmx4NnM4MENhV09yZlpfNVdEQm92RndyWXFBNGVVU25NUjB1dFJXbDk0OVZEY1dZ?oc=5)
+Eris Lifesciences takes $30.2M term loan from HDFC Bank to cut costs &nbsp;&nbsp; Dealroom
 
-**Source:** GNews - IPCA Labs  **Date:** 2026-12-03
-
-### [Taylor Swift Steps Out In Pink Valentino Dress; Sparks Pregnancy Rumours](https://www.ndtvprofit.com/entertainment/taylor-swift-steps-out-in-pink-valentino-dress-sparks-pregnancy-rumours-12412668#publisher=newsstand)
-Taylor Swift in a pink Valentino tweed minidress with a rhinestone choker at The Hollywood Reporter gala
-
-**Source:** NDTV Profit  **Date:** 2026-12-03
-
-### [Milk, Eggs, Dal Could Get Costlier: Why Summer 2027 Is The Big Food Inflation Risk](https://www.ndtvprofit.com/economy/milk-eggs-dal-could-get-costlier-why-summer-2027-is-the-big-food-inflation-risk-12412906#publisher=newsstand)
-Poultry producers, meanwhile, face mounting cost pressures as supplies of maize and soybean, key ingredients in animal feed, are expected to shrink.
-
-**Source:** NDTV Profit  **Date:** 2026-12-03
+**Source:** GNews - India Pharma  **Date:** 2026-12-03
 
 ---
 
@@ -151,10 +146,10 @@ Jio Platforms and Accenture will invest $480 million to launch an AI products co
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
 
-### [Who is Sachin Gupta? Groq appoints former Google Cloud executive as CEO](https://www.livemint.com/companies/people/who-is-sachin-gupta-groq-appoints-former-google-cloud-executive-as-ceo-11796228131194.html)
-Sachin Gupta is Groq’s new CEO, taking charge as the AI cloud provider seeks to expand its infrastructure and maintain reliability amid growing demand. Groq operates about 54 megawatts of computing capacity across 13 data centres and plans to add Nvidia systems in 2027.
+### [CDSCO issues guidelines for vaccine batch consistency evaluation and independent testing](https://www.expresspharma.in/cdsco-issues-guidelines-for-vaccine-batch-consistency-evaluation-and-independent-testing/)
+The guidelines require manufacturers to submit at least three consecutive commercial-scale batches to the Central Drugs Laboratory, Kasauli, for consistency evaluation and specify independent testing requirements for imported vaccines. The post CDSCO issues guidelines for vaccine batch consistency evaluation and independent testing appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-02
+**Source:** Express Pharma  **Date:** 2026-12-04
 
 ### [Piramal Pharma shares end 2% higher after US drug regulator classifies UK facility as VAI - CNBC TV18](https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1o4YUFpM0pRVThPTkljTHN3SUxJeXV1bnUxTUVCMEJtUlZuMFQyZnJRNmRBbGY3a0ttZ1FXam1DNXlWcDRvbng2RUZFNW9xam9KYnVzcGRoMElqbHI4Qjhya2VzUHdTTGx2QVdpS1NybnFUME94Sjk2MHJlQmJMUWprLWRjMTVCeDVLbkJKSGVfcmJwR185VDVFcUViajBaMWdvVEtwQ1pZRldkcVpJSWVpUzFCdEHSAbwBQVVfeXFMTlBMT3Q3SnZiS2ZUNEpUVlNOZEdFMXlkbGdfRkxrU2JwQUxuRmZic3dDcHNsckQ2eDVjdmN2RTRyMDJCY3d6Ym9CNk8zeXdESWJOOXp6M0w3WU53cVRXQndmbFJEQ09lMkNGYU9sdTlUR3A5b1QyN3FQRmljalBaN0lzZC1acnJYRGItVkQ0NTVkTTcwdDRtNWh1eTUtU29DckR1YnVZNFBKdHlYMUplaERwbkNaZUlkU0trMUk?oc=5)
 Piramal Pharma shares end 2% higher after US drug regulator classifies UK facility as VAI &nbsp;&nbsp; CNBC TV18
@@ -163,7 +158,7 @@ Piramal Pharma shares end 2% higher after US drug regulator classifies UK facili
 
 ---
 
-## 📉 Analyst & Brokerage Calls (8)
+## 📉 Analyst & Brokerage Calls (11)
 
 ### [Madras HC proposes mediation in Lakshmi Venu's bid to split TVS assets](https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html)
 The row concerns the division of assets within the Venu Srinivasan branch of TVS Group. Lakshmi Venu has sought partition of assets covered by the 2020 family arrangement, including interests in listed firms TVS Motor, TVS Holdings, and Sundaram-Clayton and the privately held TVS Credit Services.&amp;nbsp;
@@ -175,39 +170,54 @@ Bitcoin has plunged 32% in a month, with institutional selling, ETF outflows, ri
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-03
 
-### [Razorpay files updated papers for IPO, Tiger Global, Ribbit, Mastercard among selling shareholders](https://www.livemint.com/companies/razorpay-files-updated-papers-for-ipo-tiger-global-ribbit-mastercard-among-selling-shareholders-11796272504856.html)
-The Bengaluru-based payments company plans a ₹2,700 crore fresh issue, while Tiger Global, Ribbit Capital and other investors will sell shares in the offering.
+### [JSW flags off dream drive, aims 1 mn annual car sales by 2030](https://www.livemint.com/companies/jsw-group-sajjan-jindal-interview-1-million-annual-car-sales-jsw-motors-mg-11796303584407.html)
+Having built one of India’s largest steel businesses, Sajjan Jindal is now betting big on automobiles. With the rollout of JSW Motors' first passenger vehicle, the conglomerate's chairman unveils his audacious target of selling a million cars annually across its brands within four years.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-04
+
+### [2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world’s best for inflight entertainment](https://www.livemint.com/companies/news/2027-apex-awards-emirates-with-starlink-powered-live-tv-service-named-world-s-best-for-inflight-entertainment-11796311655480.html)
+Emirates won three 2027 APEX Awards, including Best Global Entertainment and an innovation award for integrating Starlink-powered live TV into seatback screens. Its ice system offers up to 6,500 channels, while Starlink is installed on 84 aircraft.&amp;nbsp;
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
-
-### [Read Our Warren Buffett Coverage: The Legacy, Quips and Reaction](https://www.livemint.com/companies/read-our-warren-buffett-coverage-the-legacy-quips-and-reaction-11796237134934.html)
-Warren Buffett gained legendary status in his six decades at the helm of the company he built into a sprawling conglomerate, bolstering a more than 6,000,000% gain for shareholders with folksy wisdom, investing insight and self-deprecating humor.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-02
-
-### [SpaceX could have forced homeowners to sell land near its Texas rocket base. Why did Elon Musk refuse?](https://www.livemint.com/companies/news/spacex-could-have-forced-homeowners-to-sell-land-near-its-texas-rocket-base-why-did-elon-musk-refuse-11796221678788.html)
-Elon Musk says SpaceX rejected eminent domain to acquire homes near Starbase. The company is also pursuing 1,200 acres of land in Texas.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-02
 
 ### [Lupin secures CDP’s ‘A’ rating for climate change and water security for second consecutive year](https://www.expresspharma.in/lupin-secures-cdps-a-rating-for-climate-change-and-water-security-for-second-consecutive-year/)
 The company has progressed from ‘B’ and ‘C’ ratings in 2023 to ‘A’ ratings in both categories in 2025 and 2026. The post Lupin secures CDP’s ‘A’ rating for climate change and water security for second consecutive year appeared first on Express Pharma .
 
 **Source:** Express Pharma  **Date:** 2026-12-03
 
-### [Budget 2027: Will The Tax-Free Income Threshold Change?](https://www.ndtvprofit.com/business/budget-2027-will-the-tax-free-income-threshold-change-12412540#publisher=newsstand)
-Currently, income up to Rs 12.75 lakh is effectively tax-free in the new regime.
+### [Four Stocks To Buy Today, December 4: Uno Minda, Narayana Hrudayalaya, Aurobindo Pharma And Apollo Hospitals](https://www.ndtvprofit.com/markets/four-stocks-to-buy-today-december-4-uno-minda-narayana-hrudayalaya-aurobindo-pharma-and-apollo-hospitals-12415187#publisher=newsstand)
+Stocks To Buy Today
 
-**Source:** NDTV Profit  **Date:** 2026-12-03
+**Source:** NDTV Profit  **Date:** 2026-12-04
 
-### [Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar - NDTV Profit](https://news.google.com/rss/articles/CBMigwJBVV95cUxPUG05SnlxcE5UdXNDMUNmMmw0TDRRZUV6NjBlWHhGZnFiSVI4NVd1bnJ5M2NDRENyenlDdkhiQndtUFVVaTc4NWo2YmFiWmxZRGpqN1laMi13VjlybmlqTklzMmZpQ1lJcDA4LUlCRE5nT0w3Z3FDeGdVOTMtOHpCS0FMMFBkQ2pYaWxNakJVS1drYWd6YlI0Q1FBX3pmckVDZWE1ZnJaU0MxN0RwTTVNVjN6MkQyaFlyN2ZVNVhoWThvbzJYai1NdktCQmxQNFQwWnRmVjlGR3ROMUMxWjQ4X0l4Q01iYlFSbXhoa2RzQzAwcEN4cEh1Mm9UcGtnbWswSlU40gGLAkFVX3lxTE90c3o3R2IzbnF3RkF6N0NlYV8yeUhaXzJPcGprdG1IdEFXckxZYVR2ZW5XUUUzMlBfOG5iMHhfQWlFQ2pQTEhmcTY4RXRUUXg2R193V3JvVC0xU1JNRFFUMlNkLXRGNkpRbFlQZEVndndOZC1mUlo4Sm1xMWdDd21GNUtEREVURjZKU0RJWnQxb0Jud3Y3Q2JzaFlyVThKMEpTTTdVYi1uZ2pNRmx0WmJ5YkE5dE4zWDNiTW5oYzdOc1h1dXlPS3VqWTAtaTBNTTFyUVpRYThYVnA2aUcwSzBWLU9LcnFCR1dtQnNtTk5KRmpDaFA1c1VkSUdqalJJODdzemtVMklDLU9qaw?oc=5)
-Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar &nbsp;&nbsp; NDTV Profit
+### [RBI MPC Meeting LIVE Updates: Sensex, Nifty Flat Ahead Of Repo Rate Decision; Banks Fall](https://www.ndtvprofit.com/economy/rbi-mpc-meeting-live-updates-rbi-governor-sanjay-malhotra-rbi-policy-repo-rate-hike-monetary-policy-gdp-inflation-4-december-2026-12415056#publisher=newsstand)
+Analysts expect the RBI to maintain a hawkish tone to anchor inflation expectations.
+
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### [Reliance Industries Faces Three Target Price Cuts In Two Days As Retail Competition Intensifies](https://www.ndtvprofit.com/markets/reliance-industries-faces-three-target-price-cuts-in-two-days-as-retail-competition-intensifies-ril-quick-commerce-ril-target-price-12415181#publisher=newsstand)
+Brokerages On RIL
+
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### [Jio Platforms Stock: Seven Of Eight Brokerages Initiate Coverage With 'Buy'. But Why Is UBS Sitting Out Despite Growth Prospects?](https://www.ndtvprofit.com/markets/jio-platforms-stock-seven-of-eight-brokerages-initiate-coverage-with-buy-but-why-is-ubs-sitting-out-despite-growth-prospects-bse-sensex-today-12415098#publisher=newsstand)
+Brokerages On Jio Platforms
+
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### [Diljit Dosanjh’s Lucknow Concert: Date, Price Of Tickets And Where To Buy](https://www.ndtvprofit.com/entertainment/diljit-dosanjh-s-lucknow-concert-date-price-of-tickets-and-where-to-buy-12415129#publisher=newsstand)
+Diljit Dosanjh Aura India Tour 2026, Lucknow
+
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### [5 ‘Buy’ recommendations by Jefferies with 7% to 48% upside potential - The Financial Express](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTFYemlsVjdtYTB4VkRFLWFTUFZTREFKVk5sSFFnMTJUMlVCUUlBMnk4b3JaWUoxVDJaYlFueWw2ZGlmMGF5R0RsV3JNeGlPSnJwc0hHR3ROZ3RDX2ZEMURjcXNhZEZTZnhsR3lHaE1oY21DYUh5U081QTRhckxybm8tX0ZkanNBR0ZPTERmaExsaGRfTFQtQ2ljTExkMnB3WVRRdm1fYTZNUkRBQWJyLUxBZ9IBugFBVV95cUxORm9GYUhiMkhfMWRzVHJzLXFHSXJKR1BIWElrejg0aWdQdTk1SWdnbGpKcVdqbmU1MEhkdndTemlWZDNhbGpObzI5UVdJQXdkQnZZVWdpNWl2eGdiRkV6amEyNjREUHJqM2J6WjloMGNJclF3LUw5ekxLa21ZdHlkczFuZ2JpaFRPWHhSeDRoQ3NsTlN2dWhtOGdmZkhxNUtGc0Q4OVN1enZUT0JZZ2VNaWdXS0xzeWVBVGc?oc=5)
+5 ‘Buy’ recommendations by Jefferies with 7% to 48% upside potential &nbsp;&nbsp; The Financial Express
 
 **Source:** GNews - Pharma Q Results  **Date:** 2026-12-03
 
 ---
 
-## 📰 Industry & Policy News (28)
+## 📰 Industry & Policy News (25)
 
 ### [IEX incorporates wholly-owned subsidiary for mineral trading](https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms)
 The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.
@@ -219,20 +229,8 @@ The RBI has shifted between monetary easing and tightening since 2020, taking th
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-03
 
-### [Cipla Share Price Highlights: Cipla Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-today-live-03-dec-2026/liveblog/136401241.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
-
-### [Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-share-price-live-03-dec-2026/liveblog/136401190.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
-
-### [Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-share-price-today-live-03-dec-2026/liveblog/136401173.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
-
-### [Divis Labs Share Price Highlights: Divis Labs Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-stock-price-live-updates-03-dec-2026/liveblog/136401157.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
-
-### [Sun Pharma Share Price Highlights: Sun Pharma Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-stock-price-today-live-03-dec-2026/liveblog/136401156.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
+### [Stock Market Live Updates: Sensex rebounds over 600 pts from day’s low, Nifty tops 25,700 as D-St digests 50 bps RBI rate hike](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-04
 
 ### [V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities](https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms)
 The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing multiple funds through multiple entities.
@@ -249,8 +247,30 @@ Seven Nifty Midcap 150 stocks with market capitalisations above Rs 70,000 crore 
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-03
 
-### [Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History](https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-share-price-today-live-updates-03-dec-2026/liveblog/136401095.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-03
+### [‘You sold out your country’: Jensen Huang grilled at Senate hearing; lawmakers refuse to trust Nvidia CEO | Takeaways](https://www.livemint.com/companies/people/you-sold-out-your-country-jensen-huang-grilled-at-senate-hearing-lawmakers-refuse-to-trust-nvidia-ceo-takeaways-11796350084076.html)
+Nvidia CEO Jensen Huang faced sharp questioning at a Senate hearing over his affair with an executive linked to a Singapore-based cloud company under investigation for possible chip smuggling to China.&amp;nbsp;
+
+**Source:** Mint - Pharma  **Date:** 2026-12-04
+
+### [Jensen Huang admits he hid affair with Alice Huang as Nvidia’s October statement comes under scrutiny](https://www.livemint.com/companies/jensen-huang-admits-he-hid-affair-with-alice-huang-as-nvidia-s-october-statement-comes-under-scrutiny-11796315184108.html)
+Nvidia CEO Jensen Huang told a US Senate hearing that he did not disclose his sexual relationship with former Megaspeed executive Alice Huang when the company described their interactions as normal in October.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-03
+
+### [Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators](https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html)
+Nvidia CEO Jensen Huang tells US lawmakers its chips are being smuggled into China, while facing questions over Megaspeed and Elizabeth Warren's allegations.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-03
+
+### [SpiceJet operates no scheduled flights on Thursday as financial crisis deepens - Report](https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html)
+The airline’s board previously approved plans to raise up to ₹5,500 crore, but fresh capital has not yet resolved the immediate liquidity strain.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-03
+
+### [Who is the mystery trader Kenobi? How he turned Jensen Huang’s Nvidia return prediction into a $928,000 payday](https://www.livemint.com/companies/news/who-is-the-mystery-trader-kenobi-how-he-turned-jensen-huang-s-nvidia-return-prediction-into-a-928-000-payday-11796306247935.html)
+Who is Kenobi? Meet Edwin Dorsey, the 28-year-old Kalshi trader who made $928,000 betting on Jensen Huang's return to Nvidia.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-03
 
 ### [Anthropic's AI research rattles encryption debate: Why Amazon, Google and OpenAI are backing US warning](https://www.livemint.com/companies/anthropics-ai-research-rattles-encryption-debate-why-amazon-google-and-openai-are-backing-us-warning-11796299619072.html)
 Could AI threaten the encryption protecting online banking and private data? Anthropic's research has prompted eight tech giants to back a US cybersecurity push.
@@ -267,25 +287,10 @@ Apple and Microsoft’s Indian subsidiaries are increasingly taking on software 
 
 **Source:** Mint - Pharma  **Date:** 2026-12-03
 
-### [After Astrobase, Peak XV looks to deepen its deep-tech bets](https://www.livemint.com/companies/start-ups/after-astrobase-peak-xv-looks-to-deepen-its-deep-tech-bets-11796125555509.html)
-A more mature ecosystem, with stronger support infrastructure than a decade ago, is prompting Peak XV to step up investments in deep-tech startups, says G.V. Ravishankar, a managing director at the global venture capital firm.
+### [RARI Nagpur marks CCRAS Foundation Day with Open Day programme](https://www.expresspharma.in/rari-nagpur-marks-ccras-foundation-day-with-open-day-programme/)
+The event featured a scientists’ symposium, research presentations and institute visits, with around 680 participants and representatives from institutions across Nagpur. The post RARI Nagpur marks CCRAS Foundation Day with Open Day programme appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-03
-
-### [‘I missed Nvidia…’: Jensen Huang stuns GTC crowd with surprise appearance, jokes about being away for 2 weeks](https://www.livemint.com/companies/people/i-missed-nvidia-jensen-huang-stuns-gtc-crowd-with-surprise-appearance-jokes-about-being-away-for-2-weeks-11796269267451.html)
-Nvidia CEO Jensen Huang made a surprise appearance at the company’s GTC conference in Washington, briefly taking over a cybersecurity panel and discussing new products.&amp;nbsp;
-
-**Source:** Mint - Pharma  **Date:** 2026-12-03
-
-### ['Chinese spy' asked Jensen Huang for job: What Nvidia's Tim Teter told US lawmakers during testimony — Rep Meeks reveals](https://www.livemint.com/companies/news/chinese-spy-asked-jensen-huang-for-job-what-nvidias-tim-teter-told-us-lawmakers-during-testimony-rep-meeks-reveals-11796265184602.html)
-Nvidia general counsel Tim Teter was testifying during a daylong closed-door interview with House committees probing the potential national security risks posed by Jensen Huang's affair with the businesswoman.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-03
-
-### [Neo Alt Asset Managers closes maiden secondaries fund at  ₹2,100 crore](https://www.livemint.com/companies/neo-alternative-asset-managers-close-maiden-secondaries-fund-naam-hemant-daga-11796205624765.html)
-The fundraise reflects investor confidence in Neo Group's differentiated secondaries strategy and its ability to access companies with strong corporate governance and attractive entry valuations.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-02
+**Source:** Express Pharma  **Date:** 2026-12-04
 
 ### [Exclusive Interview with Ms. Suneela Thatte, Vice President and Head – R&D India, Merck KgaA](https://www.expresspharma.in/exclusive-interview-with-ms-suneela-thatte-vice-president-and-head-rd-india-merck-kgaa/)
 Drawing on over 30 years in biopharma R&#038;D and clinical research, Suneela Thatte, Vice President and Head – R&#038;D India, Merck KGaA, discusses what it takes to nurture bold ideas, overcome funding hurdles and build a resilient innovation ecosystem, in a conversation with Lakshmipriya Nair, Assistant Editor, Express Pharma. The post Exclusive Interview with Ms. Suneela Thatte, Vice President and Head &#8211; R&#038;D India, Merck KgaA appeared first on Express Pharma .
@@ -297,21 +302,6 @@ Jaynil Doshi, Director - Techno Commercial, PIOMA Chemicals, discusses the compa
 
 **Source:** Express Pharma  **Date:** 2026-12-03
 
-### [The next competitive advantage for Indian CRDMOs will be speed, intelligence and scientific depth](https://www.expresspharma.in/the-next-competitive-advantage-for-indian-crdmos-will-be-speed-intelligence-and-scientific-depth/)
-The global pharmaceutical industry is entering a phase where discovery programs and modalities are becoming more complex, use of next-gen technologies including automation and AI/ML tools are leading to higher [&#8230;] The post The next competitive advantage for Indian CRDMOs will be speed, intelligence and scientific depth appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-03
-
-### [Supplement Crackdown: Maharashtra FDA Seizes Rs 108 Crore Stock. Nearly 90% Of It Was Herbalife's](https://www.ndtvprofit.com/india/supplement-crackdown-maharashtra-fda-seizes-rs-108-crore-stock-nearly-90-of-it-was-herbalifes-12413376#publisher=newsstand)
-The special enforcement drive was conducted simultaneously across all seven divisions of the state on November 27 and 28.
-
-**Source:** NDTV Profit  **Date:** 2026-12-03
-
-### [A Homecoming At Dr Reddy’s: Ex-Sun Pharma Executive Returns To Lead API Business](https://www.ndtvprofit.com/business/a-homecoming-at-dr-reddy-s-ex-sun-pharma-executive-returns-to-lead-api-business-12412903#publisher=newsstand)
-File photo of Mr. S. Damodharan.
-
-**Source:** NDTV Profit  **Date:** 2026-12-03
-
 ### [Dr. Reddy's Laboratories Names S. Damodharan API CEO - Multibagg AI](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDlUdEpJTGl0QVFpYWpPdVdESFNEWWp0d3U0bmRxNnR4eDJjMkRneHBad1dYWUhxWmlHV0ZCbW1oX1RMOWFQVkVlQmJTd3ozME4zcy1sbEdncVpwNHVvcG1QZTRvRVRSTTBMNWdZS25WMkd4V3Z3ajZYVnNrSnVxOVphX0p6WXBaNVEzRGU1OGd0Q0Z6VVhhZ0dsQXEwQnJWaWtn?oc=5)
 Dr. Reddy's Laboratories Names S. Damodharan API CEO &nbsp;&nbsp; Multibagg AI
 
@@ -322,19 +312,34 @@ CDMO to Semaglutide: What’s driving recovery for Biocon, Cipla & 3 pharma stoc
 
 **Source:** GNews - Pharma Q Results  **Date:** 2026-12-03
 
-### [Shabana Azmi Fractures Foot During Dehradun Visit, Shares Hospital Update](https://www.ndtvprofit.com/entertainment/shabana-azmi-fractures-foot-during-dehradun-visit-shares-hospital-update-12412755#publisher=newsstand)
-Shabana posed with Aparna Sen and a copy of the filmmaker’s book My Gaze.
+### [Stock Market Today Live: Sensex, Nifty Flat; HCLTech, IndiGo Shares Rise; RBI MPC Outcome In Focus](https://www.ndtvprofit.com/markets/stock-market-live-blog-sensex-today-nifty50-gift-nifty-live-updates-today-rbi-mpc-policy-rate-hike-inflation-projections-stocks-sectors-to-watch-gdp-d-12415042#publisher=newsstand)
+Stock Market Live Blog, December 4, 2026
 
-**Source:** NDTV Profit  **Date:** 2026-12-03
+**Source:** NDTV Profit  **Date:** 2026-12-04
 
-### [What If NSE Or BSE Goes Down? SEBI Wants Exchanges Ready To Switch To Backup Sites Intraday](https://www.ndtvprofit.com/markets/what-if-nse-or-bse-goes-down-sebi-wants-exchanges-ready-to-switch-to-backup-sites-intraday-12413172#publisher=newsstand)
-SEBI tightens disaster recovery norms, asking stock exchanges to prepare for intraday backup switches.
+### [BSE Or MCX? Which Exchange Does Bernstein Prefer As Derivatives Volumes Surge](https://www.ndtvprofit.com/markets/bse-or-mcx-which-exchange-does-bernstein-prefer-as-derivatives-volumes-surge-12415294#publisher=newsstand)
+MCX continues to outperform expectations, primarily driven by a sharp acceleration in bullion options trading.
 
-**Source:** NDTV Profit  **Date:** 2026-12-03
+**Source:** NDTV Profit  **Date:** 2026-12-04
 
-### [Single Bed, One Desk And A Million-Dollar View: Inside An IIT Bombay Girls' Hostel Room](https://www.ndtvprofit.com/trending/single-bed-one-desk-and-a-million-dollar-view-inside-an-iit-bombay-girls-hostel-room-12412987#publisher=newsstand)
-An IIT Bombay research scholar shared a video of her hostel room, but viewers were drawn to the sunset and Powai Lake visible from her window.
+### [RBI MPC Decision: How Will Bank Nifty React To Repo Rate Hike?](https://www.ndtvprofit.com/markets/rbi-mpc-decision-how-will-bank-nifty-react-to-repo-rate-hike-12415148#publisher=newsstand)
+RBI's repo rate decision and its future policy guidance could influence banking stocks, with Bank Nifty facing resistance at 63,500–63,900 and support around 63,000–62,800.
 
-**Source:** NDTV Profit  **Date:** 2026-12-03
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### ['20 Years Your Junior': The Moment The Senate Grilling Turned To Jensen Huang's Sex Life](https://www.ndtvprofit.com/business/20-years-your-junior-the-moment-the-senate-grilling-turned-to-jensen-huangs-sex-life-at-nvidia-12415084#publisher=newsstand)
+Jensen Huang
+
+**Source:** NDTV Profit  **Date:** 2026-12-04
+
+### [NSE Nifty 50 closes at 25,613 after gap-up reversal - Multibagg AI](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0k5ZHJuekF2bHV4UDdBTTRlRnBOeEtFd1B0b1JOaURLQ1Rlb0l4MmpVVzJwZ05DRVdkLW00ckJqdS1YNXl6WGM3OTc0ajA0SU5DQkh1M1lpU09jblh2VHNqY2RQVDRVa0o1RkxqV0JrVTFwNDVzWFFQRl9CNUNRdlY4eGl6cTF5c0o4dW9Wb3NQXzhLRmlOUG9GeDJtcksyR2c?oc=5)
+NSE Nifty 50 closes at 25,613 after gap-up reversal &nbsp;&nbsp; Multibagg AI
+
+**Source:** GNews - India Pharma  **Date:** 2026-12-03
+
+### [Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine - theopenpress.in](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzZHaGRNemNwUjAteTdIcG5jZXVLZmFrUDJ6TzRNQU9HNmZWVUZKc3M2eEdYckxTNFRBamVFdFRSMkUwU2pNVXpUTTdnUFRmTFpGRjlDWk8yWUFzdVY4NHF1S0VuVVJSSFdaTHRKSTNISXJOV0xXU2V1WW85eS1NNGN2Yk1RN0Z1?oc=5)
+Stock Market Today: Sensex Falls 263 Points, Nifty Closes at 25,648; Healthcare Stocks Shine &nbsp;&nbsp; theopenpress.in
+
+**Source:** GNews - India Pharma  **Date:** 2026-12-04
 
 ---
