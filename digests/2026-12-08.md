@@ -1,6 +1,6 @@
 # 🏥 India Pharma Investor Digest — 2026-12-08
 
-> 46 items · 2026-12-08 15:11 UTC
+> 52 items · 2026-12-08 23:08 UTC
 
 ## 📊 BSE / NSE Filings (10)
 
@@ -57,37 +57,22 @@ BSE Code: 541299
 
 ---
 
-## 💰 Results & Financials (9)
+## 💰 Results & Financials (7)
 
 ### [These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion](https://www.livemint.com/companies/news/these-three-indian-defence-firms-enter-world-s-top-100-arms-producers-as-global-revenues-hit-record-766-billion-11796707364084.html)
 Hindustan Aeronautics, Bharat Electronics and Mazagon Dock Shipbuilders featured in the global ranking released by SIPRI. Their combined arms revenues rose 7.7% to $8 billion in 2025, while the world's top 100 arms producers recorded a historic high of $766 billion.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [Empty chairs at SpiceJet: auditor exit puts governance lapses in focus](https://www.livemint.com/companies/news/spicejet-crisis-cfo-auditor-missing-financials-11796633992465.html)
-SpiceJet's finances are equally strained. Its long-delayed FY26 results, released on Sunday, showed a net loss of ₹1,805.5 crore, equal to 38 paise lost for every rupee of revenue.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Encube Ethicals IPO: Radhakishan Damani-backed issue to list on 10 December - check FY26 revenue, profit and key details](https://www.livemint.com/companies/news/encube-ethicals-ipo-radhakishan-damani-backed-issue-to-list-on-december-10-check-fy26-revenue-profit-and-key-details-11796663152935.html)
-Encube Ethicals’ ₹2,830.79-crore IPO is scheduled to list on the BSE and NSE on 10 December. The issue runs from 3 to 7 December, with allotment expected on 8 December. The company reported strong revenue and profit growth in FY26.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
-
-### [SoftBank's credit risk hits 16-year high as OpenAI growth slows and concerns mount over massive AI investments](https://www.livemint.com/companies/news/softbanks-credit-risk-hits-16-year-high-as-openai-growth-slows-and-concerns-mount-over-massive-ai-investments-11796660880379.html)
-SoftBank's credit risk has reached a 16-year high as slowing OpenAI revenue growth raises concerns over its massive AI investments.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
-
-### [Bajaj Finance raises FY27 growth outlook, targets  ₹16 trillion AUM by FY31](https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html)
-The lender expects net profit to rise over 30% this fiscal, but warns of a sharper squeeze on margins
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
-
 ### [Coforge among 9 stocks showing White Marubozu pattern](https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms)
 Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-08
+
+### [Godrej Consumer Products Taps Unilever, Jubilant Veteran Suman Hegde as CFO](https://www.livemint.com/companies/godrej-consumer-products-taps-unilever-jubilant-veteran-suman-hegde-cfo-gcpl-sudhir-sitapati-vishal-kedia-11796737544612.html)
+Hegde, who recently resigned as CFO of Jubilant FoodWorks, will take over from interim CFO Vishal Kedia as GCPL navigates a broader leadership transition following the exit of former chief executive Sudhir Sitapati.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
 
 ### [Delhi HC allows intervenors to participate in ANI-OpenAI copyright matter](https://www.livemint.com/companies/news/delhi-hc-ani-openai-copyright-matter-digital-news-content-11796716483019.html)
 A division bench allowed the intervention application in the dispute involving the use of published news content by ANI to train ChatGPT's artificial intelligence models.
@@ -104,24 +89,29 @@ FII holdings stood at Rs 71.34 lakh crore, marking a 3.75% decline from the prev
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-08
 
+### [What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing](https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html)
+Relsym Solutions, an IIT Bombay professor’s startup, has raised undisclosed seed funding led by Ideaspring Capital, with participation from Y-Point Venture Capital Fund. The startup develops physics-based software to model chip ageing.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
 ---
 
-## 🤝 Deals, M&A & Partnerships (7)
+## 🤝 Deals, M&A & Partnerships (5)
+
+### [Richemont is reviewing its involvement in De Beers acquisition, source says](https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html)
+DE BEERS-M
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
 
 ### [$168 billion market wealth eroded in just single trading session: What’s next for Tesla as SpaceX merger talks collapse?](https://www.livemint.com/companies/news/168-billion-market-value-wiped-out-in-a-day-what-is-next-for-tesla-as-spacex-merger-talks-end-over-valuation-deadlock-11796701110870.html)
 Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation. The proposed all-stock deal was estimated at $3.2 trillion to $3.4 trillion. Tesla shares fell 10% Monday, erasing about $168 billion in market value.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [Nvidia agreed to 'non-public’ deal with China for $6.9 billion acquisition of Israeli firm Mellanox in 2020](https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html)
-Nvidia’s top lawyer told Congress that the company agreed not to move Mellanox technology from Israel to the United States to secure China’s 2020 approval of its acquisition. Beijing also imposed undisclosed conditions, which remain binding unless formally lifted.
+### [Nuvama, Cushman &amp; Wakefield real estate platform eyes larger deals with new  ₹5,000 crore fund](https://www.livemint.com/companies/news/nuvama-cushman-wakefield-real-estate-platform-eyes-larger-deals-with-new-5-000-crore-fund-11796732826388.html)
+Nuvama Asset Management and Cushman &amp;amp; Wakefield's real estate platform is launching a ₹5,000-crore second fund to invest in premium office assets across six major cities, building on strong investor demand for its first fund.&amp;nbsp;
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [EQB Targets a Million New Customers After PC Financial Takeover](https://www.livemint.com/companies/eqb-targets-a-million-new-customers-after-pc-financial-takeover-11796668282143.html)
-Digital-first bank EQB Inc. laid out plans to add a million additional customers five months after closing its acquisition of PC Financial, the mass-market banking arm of Canada’s largest grocer, Loblaw Cos.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
 
 ### [Who is Balagopal Kunduvara, aviation veteran named Air India’s new Group Chief Financial Officer-designate?](https://www.livemint.com/companies/people/who-is-balagopal-kunduvara-aviation-veteran-named-air-india-s-new-group-chief-financial-officerdesignate-11796716233001.html)
 Air India has named former Singapore Airlines and Garuda Indonesia finance executive Balagopal Kunduvara Group CFO-designate. He will succeed Sanjay Sharma as the carrier pursues cost cuts and operational improvements amid mounting losses and a ₹6,000 crore savings target.
@@ -133,16 +123,6 @@ Mercedes-Benz and German labour unions agreed to a €7 billion investment in do
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [New rules for tax treaty benefits: Foreign investors must submit TRC, disclose ownership; experts explain compliance](https://www.livemint.com/companies/news/new-cbdt-rules-for-tax-treaty-benefit-foreign-investors-must-submit-trc-disclose-ownership-experts-explain-compliance-11796665777712.html)
-The amended Rule 75 of the Income Tax Rules, 2026 sets out the additional information and certifications required to claim relief under India’s Double Taxation Avoidance Agreements
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
-
-### [Explained | From Kingfisher to Go First: Inside India’s aviation graveyard of 11 defunct airlines amid SpiceJet struggle](https://www.livemint.com/companies/news/explained-from-kingfisher-to-go-first-inside-india-s-aviation-graveyard-of-11-defunct-airlines-amid-spicejet-struggle-11796655620813.html)
-SpiceJet's mounting losses, cash-flow constraints and operational disruptions revived concerns about its future, highlighting the challenges facing India's aviation sector. At least 11 airlines, including Jet Airways and Go First, have exited the market over the past decade despite rising demand.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-07
-
 ---
 
 ## 💸 Corporate Actions (2)
@@ -152,14 +132,29 @@ Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Co
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-08
 
-### [AU Small Finance Bank launches QIP to raise up to  ₹6,000 crore](https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html)
-The lender is offering equity shares via a qualified institutional placement at an indicative floor price of ₹950 apiece, representing a 2.24% discount to Monday's closing price of ₹971.80 on the NSE.
+### [Meet Ulrich Siegmund, The 36-Year-Old Far-Right Leader Who Broke A Post-WWII Taboo In Germany](https://www.ndtvprofit.com/world/meet-ulrich-siegmund-the-36-year-old-far-right-leader-who-broke-a-post-wwii-taboo-in-germany-12436452#publisher=newsstand)
+Ulrich Siegmund secured 44 votes in Saxony-Anhalt's state parliament, marking a major breakthrough for the AfD in German politics.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-07
+**Source:** NDTV Profit  **Date:** 2026-12-08
 
 ---
 
-## 🏭 Operations & Approvals (2)
+## 🏭 Operations & Approvals (5)
+
+### [Adani Green doubles down on battery storage at Khavda, takes capacity to 10.14 GWh: What it means for India](https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html)
+Adani Green said its Khavda's battery system can store 1 crore units of electricity, equivalent to the battery capacity of 2.5 lakh mid-sized electric cars.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
+### [Vedanta faces bauxite shortage as OMC cuts Odisha supplies, leaving plant with a day's inventory](https://www.livemint.com/companies/vedanta-faces-bauxite-shortage-as-omc-cuts-odisha-supplies-leaving-plant-with-a-days-inventory-11796735429966.html)
+The supply disruption follows a ₹5,600 crore demand raised by OMC after the Orissa High Court rejected Vedanta's plea to continue under an earlier bauxite pricing arrangement. Vedanta challenged the High Court ruling in the Supreme Court on 5 October.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
+### [Adani Group's big AI infrastructure bet:  ₹1 lakh cr investment planned in Telangana over 5 years: What Jeet Adani said](https://www.livemint.com/companies/news/adani-groups-big-ai-infrastructure-bet-1-lakh-cr-investment-planned-in-telangana-over-5-years-what-jeet-adani-said-11796741300655.html)
+Adani Group plans to invest nearly ₹1 lakh crore in Telangana’s data centre sector over five years, developing infrastructure with about 1.5 GW of capacity through AdaniConneX. Renewable energy will be central to expansion, though project-level investment details &amp;amp; timelines have not been disclosed.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
 
 ### [Atomberg bets beyond fans as it heads into  ₹1,330-crore IPO](https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html)
 Atomberg is entering the public markets with a ₹1,330-crore IPO, betting on water purifiers, regional expansion and its growing B2B business to reduce dependence on fans and mixer-grinders.&amp;nbsp;
@@ -173,7 +168,12 @@ Datverzo is a 100 mg powder for concentrate for solution for infusion The post A
 
 ---
 
-## 📉 Analyst & Brokerage Calls (6)
+## 📉 Analyst & Brokerage Calls (8)
+
+### [Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms)
+Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-08
 
 ### [Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms)
 Nomura expects the Nifty to reach 28,000 by the end of 2027, implying around 9% upside from current levels. The brokerage is bullish on 10 sectors, including banks, telecom, power, pharmaceuticals and IT services. Here is a look at its preferred sectors and top stock picks.
@@ -195,19 +195,24 @@ In its December 4, 2026 order, IRDAI said Generali Central operated without an A
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [Scripbox engages IIFL, Nuvama to raise  ₹700-800 crore via IPO](https://www.livemint.com/companies/scripbox-iifl-nuvama-ipo-700-800-crore-ipo-11796651211978.html)
-The proposed IPO, expected next financial year, will comprise a fresh issue and an offer for sale by existing shareholders; the wealth management platform manages over ₹20,000 crore in assets and reported a profit of ₹12.77 crore in FY25.
+### [Trade Setup For Dec 9: Nifty Faces 26,100 Hurdle; Can Bulls Defend Key Support For Next Rally?](https://www.ndtvprofit.com/markets/trade-setup-for-dec-9-nifty-faces-26-100-hurdle-can-bulls-defend-key-support-for-next-rally-12436488#publisher=newsstand)
+Analysts suggest buy-on-dips approach as long as Nifty holds its immediate support zone of 25,75025,800
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** NDTV Profit  **Date:** 2026-12-08
 
-### ['It Has Been So Liberating': Mindy Kaling Opens Up About Using GLP-1 Drugs For Weight Loss](https://www.ndtvprofit.com/lifestyle/mindy-kaling-on-her-weight-loss-journey-using-glp-1-really-vulnerable-and-nervous-talking-about-it-12434821#publisher=newsstand)
-Mindy Kaling started the treatment in 2022
+### [BBL 2026-27 Match In Chennai: How To Buy Tickets Online and Prices For Melbourne Renegades vs Perth Scorchers](https://www.ndtvprofit.com/sports/bbl-2026-27-match-in-chennai-how-to-buy-tickets-online-and-prices-for-melbourne-renegades-vs-perth-scorchers-12436287#publisher=newsstand)
+The match will begin at 2:40 PM IST
+
+**Source:** NDTV Profit  **Date:** 2026-12-08
+
+### [InCred Holdings Raises Rs 445 Crore From Anchor Investors Ahead Of IPO](https://www.ndtvprofit.com/markets/incred-holdings-raises-rs-445-crore-from-anchor-investors-ahead-of-ipo-12436308#publisher=newsstand)
+The company's IPO will be open for public subscription on December 9 and conclude on December 11. The price band has been fixed at Rs 123-130 per share, valuing it at around Rs 9,005 crore to Rs 9,475 crore at the lower and upper ends of the price band.
 
 **Source:** NDTV Profit  **Date:** 2026-12-08
 
 ---
 
-## 📰 Industry & Policy News (10)
+## 📰 Industry & Policy News (15)
 
 ### [Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters](https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms)
 Nineteen Nifty Smallcap 250 stocks have reported rising profits for four consecutive quarters. Six companies with market capitalisations above Rs 30,000 crore lead the list.
@@ -221,6 +226,26 @@ Adani Enterprises is set to open its fourth public issue of non-convertible debe
 
 ### [Stock Market Live Updates: Nifty gains over 100 points on expiry day, but Sensex tanks 600 points in CAS](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms)
 **Source:** Economic Times - Markets  **Date:** 2026-12-08
+
+### [Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report](https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html)
+Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&amp;nbsp;according to the report
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
+### [Lululemon to Phase Out Footwear in New CEO’s First Major Shift](https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html)
+Lululemon Athletica Inc. is pulling out of footwear, marking the yogawear maker’s first strategic shift under new Chief Executive Officer Heidi O’Neill.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
+### [₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility](https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html)
+The company said that if it makes an offer, it will make every reasonable effort to secure a visa for the selected candidate. It also retains an immigration lawyer to assist with the process.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
+
+### [Navi raises $100 million led by Elevation and Prosus as IPO plans gather pace](https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html)
+The latest fundraise values Navi at $1.5 billion and comes ahead of its planned FY27 IPO, as the fintech firm expands its lending and payments businesses.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-08
 
 ### [From Jensen Huang to John Walsh: These are the top company execs embroiled in workplace relationship controversies](https://www.livemint.com/companies/news/from-jensen-huang-to-john-walsh-these-are-the-top-company-execs-embroiled-in-workplace-relationship-controversies-11796718697085.html)
 From Accenture's John Walsh to Nestlé's Laurent Freixe and Astronomer's Andy Byron, several high-profile corporate leaders have faced investigations, resignations or dismissals over undisclosed workplace relationships and alleged violations of company policies.
@@ -247,8 +272,13 @@ The API is intended to be used to manufacture Velempex, PDL’s investigational 
 
 **Source:** Express Pharma  **Date:** 2026-12-08
 
-### [Can Your Landlord Help You Build A Credit Score? Role Of Rental Payments](https://www.ndtvprofit.com/personal-finance/can-your-landlord-help-you-build-a-credit-score-role-of-rental-payments-12434514#publisher=newsstand)
-Credit scores are largely determined by an individual's track record of using and repaying borrowed money.
+### [Manchester United Shares Jump 15% As Saudi Investors Circle The Club: Report](https://www.ndtvprofit.com/markets/manchester-united-shares-jump-15-as-saudi-investors-circle-the-club-report-12436344#publisher=newsstand)
+Manchester United shares advanced 15.26% to $24.55.
+
+**Source:** NDTV Profit  **Date:** 2026-12-08
+
+### [Got A Gold Loan? Why Falling Prices Could Mean An SMS Asking You To Pay Up](https://www.ndtvprofit.com/markets/got-a-gold-loan-why-falling-prices-could-mean-an-sms-asking-you-to-pay-up-12436545#publisher=newsstand)
+Gold price correction raises LTV ratios, putting borrowers with pledged jewellery under pressure.
 
 **Source:** NDTV Profit  **Date:** 2026-12-08
 
