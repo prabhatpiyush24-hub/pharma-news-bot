@@ -1,13 +1,8 @@
-# 🏥 India Pharma Investor Digest — 2026-12-08
+# 🏥 India Pharma Investor Digest — 2026-12-09
 
-> 52 items · 2026-12-08 23:08 UTC
+> 47 items · 2026-12-09 17:38 UTC
 
 ## 📊 BSE / NSE Filings (10)
-
-### [Divis Lab: Newspaper Clippings - notice to the shareholders regarding transfer of unclaimed dividend(s) and equity shares to IEPF.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/97718705-d7d0-44f4-8562-9e373eca558e.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 532488
-
-**Source:** BSE Filing  **Date:** 2026-12-07
 
 ### [Alkem Laboratories: Pursuant to Regulation 30 read with Clause 1 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform that Britannia Industries Limited, as a part of ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6de3143f-5c0e-4491-a0a9-e82521ff64d7.pdf)
 Category: Company Update | Sub: Acquisition | BSE Code: 500825
@@ -24,6 +19,16 @@ Category: Company Update | Sub: Allotment of ESOP / ESPS | BSE Code: 500124
 
 **Source:** BSE Filing  **Date:** 2026-12-08
 
+### [Lupin: Intimation of allotment of 49,657 Equity shares under ESOP.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/531f07b3-dcdf-4b75-b0b2-e129c01e1afd.pdf)
+Category: Company Update | Sub: Allotment of ESOP / ESPS | BSE Code: 500257
+
+**Source:** BSE Filing  **Date:** 2026-12-09
+
+### [Aurobindo Pharma: Submission of copy of notice published in newspapers.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/61e45c94-96db-4808-89b2-0fbc13487f1d.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 524804
+
+**Source:** BSE Filing  **Date:** 2026-12-09
+
 ### [Biocon: We wish to inform the Exchanges that the matter with M/s. Dhanera Diamonds has been amicably settled by filing an application before the Hon''ble Bombay High Court in relation to the Deed ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1541d921-dfbb-43fd-b901-1af9af10b0d2.pdf)
 Category: Company Update | Sub: General | BSE Code: 532892
 
@@ -34,198 +39,196 @@ Category: Company Update | Sub: Newspaper Publication | BSE Code: 500825
 
 **Source:** BSE Filing  **Date:** 2026-12-08
 
-### [Alkem Laboratories: With reference to the subject cited above and pursuant to Regulation 30 read with Clause 8 of Para A of Part A of Schedule III of the SEBI Listing Regulation, 2015, this is to inform you ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6b83016a-4f5a-41a7-bd76-a4c2a023006d.pdf)
-Category: Company Update | Sub: Allotment of Warrants | BSE Code: 500825
+### [Gland Pharma: This is with reference to the National Stock Exchange of India Limited''s Letter no. NSE/CM/Surveillance/17886, dated December 09, 2026 received through email on December 09, 2026, seeking ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/52601ddb-b6e7-4f94-9305-5b3a47232fed.pdf)
+Category: Company Update | Sub: General | BSE Code: 543213
 
-**Source:** BSE Filing  **Date:** 2026-12-07
+**Source:** BSE Filing  **Date:** 2026-12-09
 
-### [Jubilant Pharmova: Schedule of meetings with Analyst(s) / Institutional Investor(s)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/5f8e6145-57fd-4409-86bb-389f15cc1278.pdf)
-Category: Company Update | Sub: Analyst / Investor Meet | BSE Code: 532523
+### [Jubilant Pharmova: Intimation regarding Credit Rating](https://www.bseindia.com/xml-data/corpfiling/AttachLive/3aaf5e9a-bec3-422c-b0e2-620c77640ee9.pdf)
+Category: Company Update | Sub: Credit Rating | BSE Code: 532523
 
-**Source:** BSE Filing  **Date:** 2026-12-07
+**Source:** BSE Filing  **Date:** 2026-12-09
 
-### [Sudarshan Pharma Industries Ltd: Sudarshan Pharma Industries Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 11/12/2026 ,inter alia, to consider and approve 
-1) consider and ....](https://www.bseindia.com/corporates/ann.html?scrip=543828)
-BSE Code: 543828
+### [Indoco Remedies: Credit Rating](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6aa8ac27-18cf-41e5-b78a-8d175c8e68ba.pdf)
+Category: Company Update | Sub: Credit Rating | BSE Code: 524570
 
-**Source:** BSE Filing  **Date:** 2026-12-08
-
-### [Dr Lalchandani Labs Ltd: Dr Lalchandani Labs Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 11/12/2026 ,inter alia, to consider and approve Un-audited Financial Results ....](https://www.bseindia.com/corporates/ann.html?scrip=541299)
-BSE Code: 541299
-
-**Source:** BSE Filing  **Date:** 2026-12-08
+**Source:** BSE Filing  **Date:** 2026-12-09
 
 ---
 
-## 💰 Results & Financials (7)
+## 💰 Results & Financials (4)
 
-### [These three Indian defence firms enter world’s top 100 arms producers as global revenues hit record $766 billion](https://www.livemint.com/companies/news/these-three-indian-defence-firms-enter-world-s-top-100-arms-producers-as-global-revenues-hit-record-766-billion-11796707364084.html)
-Hindustan Aeronautics, Bharat Electronics and Mazagon Dock Shipbuilders featured in the global ranking released by SIPRI. Their combined arms revenues rose 7.7% to $8 billion in 2025, while the world's top 100 arms producers recorded a historic high of $766 billion.
+### [PhonePe's changing business mix offers investors a new IPO story](https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html)
+The fintech turned profitable in H1 FY27 as lending and merchant services gained ground, reducing payments' share of revenue ahead of its proposed public listing.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [Coforge among 9 stocks showing White Marubozu pattern](https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms)
-Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.
+### [Waaree Energies among 3 stocks showing White Marubozu Pattern](https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-3-stocks-showing-white-marubozu-pattern/slideshow/136579635.cms)
+Three Nifty 200 stocks, including Polycab India, Waaree Energies and Voltas, featured on StockEdge's White Marubozu bullish scanner on December 9, indicating strong buying momentum during the trading session.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
-
-### [Godrej Consumer Products Taps Unilever, Jubilant Veteran Suman Hegde as CFO](https://www.livemint.com/companies/godrej-consumer-products-taps-unilever-jubilant-veteran-suman-hegde-cfo-gcpl-sudhir-sitapati-vishal-kedia-11796737544612.html)
-Hegde, who recently resigned as CFO of Jubilant FoodWorks, will take over from interim CFO Vishal Kedia as GCPL navigates a broader leadership transition following the exit of former chief executive Sudhir Sitapati.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Delhi HC allows intervenors to participate in ANI-OpenAI copyright matter](https://www.livemint.com/companies/news/delhi-hc-ani-openai-copyright-matter-digital-news-content-11796716483019.html)
-A division bench allowed the intervention application in the dispute involving the use of published news content by ANI to train ChatGPT's artificial intelligence models.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report](https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms)
-In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 2023. Notably, twelve analysts still advocate for purchasing the stock, envisioning a rebound boosted by the anticipated rise in electricity tariffs, which could enhance Adani Power's profitability.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
-
-### [Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list](https://economictimes.indiatimes.com/markets/stocks/news/swiggy-ixigo-and-8-other-stocks-saw-sharpest-decline-in-fii-holdings-in-q2-check-full-list/slideshow/136548303.cms)
-FII holdings stood at Rs 71.34 lakh crore, marking a 3.75% decline from the previous quarter.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
 ### [What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing](https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html)
 Relsym Solutions, an IIT Bombay professor’s startup, has raised undisclosed seed funding led by Ideaspring Capital, with participation from Y-Point Venture Capital Fund. The startup develops physics-based software to model chip ageing.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
+### [Cipla vs Sun Pharma Share: P/E, ROE, Growth and Q2 FY27 Compared - Univest](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUmV0bWJ1Nkd3TFFWclFPSkdrcW1DRVluQ1JqaXFZcEdJQWo3N04zYjhTVnpRY1hZUVlGZUNsSk9EQmllWHUzeFU3OHZtSGpMbnR5aWUwUXZDYXdFRTZv?oc=5)
+Cipla vs Sun Pharma Share: P/E, ROE, Growth and Q2 FY27 Compared &nbsp;&nbsp; Univest
+
+**Source:** GNews - Sun Pharma  **Date:** 2026-12-09
+
 ---
 
-## 🤝 Deals, M&A & Partnerships (5)
+## 🤝 Deals, M&A & Partnerships (3)
 
 ### [Richemont is reviewing its involvement in De Beers acquisition, source says](https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html)
 DE BEERS-M
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [$168 billion market wealth eroded in just single trading session: What’s next for Tesla as SpaceX merger talks collapse?](https://www.livemint.com/companies/news/168-billion-market-value-wiped-out-in-a-day-what-is-next-for-tesla-as-spacex-merger-talks-end-over-valuation-deadlock-11796701110870.html)
-Tesla and SpaceX have ended merger talks after failing to agree on terms, including valuation. The proposed all-stock deal was estimated at $3.2 trillion to $3.4 trillion. Tesla shares fell 10% Monday, erasing about $168 billion in market value.
+### [Healthcare industry reports 117 deals worth $54.5 bn in Nov 2026: Globaldata](https://www.expresspharma.in/healthcare-industry-reports-117-deals-worth-54-5-bn-in-nov-2026-globaldata/)
+Deal value increased by 37.8% in November 2026, compared to November 2025 The post Healthcare industry reports 117 deals worth $54.5 bn in Nov 2026: Globaldata appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Express Pharma  **Date:** 2026-12-09
 
-### [Nuvama, Cushman &amp; Wakefield real estate platform eyes larger deals with new  ₹5,000 crore fund](https://www.livemint.com/companies/news/nuvama-cushman-wakefield-real-estate-platform-eyes-larger-deals-with-new-5-000-crore-fund-11796732826388.html)
-Nuvama Asset Management and Cushman &amp;amp; Wakefield's real estate platform is launching a ₹5,000-crore second fund to invest in premium office assets across six major cities, building on strong investor demand for its first fund.&amp;nbsp;
+### [iPhone 16 Below Rs 60,000? Check Apple Phone's Deal On Amazon And How To Avail](https://www.ndtvprofit.com/technology/iphone-16-below-rs-60-000-check-apple-phone-s-deal-on-amazon-and-how-to-avail-12441127#publisher=newsstand)
+The 128GB iPhone 16 is listed at Rs 76,990 on Amazon, against a listed price of Rs 89,900.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Who is Balagopal Kunduvara, aviation veteran named Air India’s new Group Chief Financial Officer-designate?](https://www.livemint.com/companies/people/who-is-balagopal-kunduvara-aviation-veteran-named-air-india-s-new-group-chief-financial-officerdesignate-11796716233001.html)
-Air India has named former Singapore Airlines and Garuda Indonesia finance executive Balagopal Kunduvara Group CFO-designate. He will succeed Sanjay Sharma as the carrier pursues cost cuts and operational improvements amid mounting losses and a ₹6,000 crore savings target.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Mercedes-Benz workers in Germany agree to work 2.5 extra hours a week without additional pay to prevent factory closures](https://www.livemint.com/companies/news/mercedesbenz-employees-in-germany-agree-to-work-2-5-extra-hours-without-additional-pay-to-prevent-factory-closures-11796713880580.html)
-Mercedes-Benz and German labour unions agreed to a €7 billion investment in domestic plants and an extra 2.5 hours of weekly work without additional pay. The deal, lasting through 2031, prevents factory closures as the automaker faces rising competition and cost pressures.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
----
-
-## 💸 Corporate Actions (2)
-
-### [Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell up to 20% in a month](https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms)
-Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting continued weakness across several market segments.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
-
-### [Meet Ulrich Siegmund, The 36-Year-Old Far-Right Leader Who Broke A Post-WWII Taboo In Germany](https://www.ndtvprofit.com/world/meet-ulrich-siegmund-the-36-year-old-far-right-leader-who-broke-a-post-wwii-taboo-in-germany-12436452#publisher=newsstand)
-Ulrich Siegmund secured 44 votes in Saxony-Anhalt's state parliament, marking a major breakthrough for the AfD in German politics.
-
-**Source:** NDTV Profit  **Date:** 2026-12-08
+**Source:** NDTV Profit  **Date:** 2026-12-09
 
 ---
 
 ## 🏭 Operations & Approvals (5)
 
-### [Adani Green doubles down on battery storage at Khavda, takes capacity to 10.14 GWh: What it means for India](https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html)
-Adani Green said its Khavda's battery system can store 1 crore units of electricity, equivalent to the battery capacity of 2.5 lakh mid-sized electric cars.
+### [SAT orders Sebi to share additional documents with Jane Street](https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms)
+SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested crucial documents for its defense through India's Securities Appellate Tribunal. The firm asserts that these documents play a significant role in resolving the case.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Vedanta faces bauxite shortage as OMC cuts Odisha supplies, leaving plant with a day's inventory](https://www.livemint.com/companies/vedanta-faces-bauxite-shortage-as-omc-cuts-odisha-supplies-leaving-plant-with-a-days-inventory-11796735429966.html)
-The supply disruption follows a ₹5,600 crore demand raised by OMC after the Orissa High Court rejected Vedanta's plea to continue under an earlier bauxite pricing arrangement. Vedanta challenged the High Court ruling in the Supreme Court on 5 October.
+### [Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report](https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html)
+Tata Sons plans to list its shares within six months of shareholder approval, Reuters reported. The move follows the RBI's rejection of its deregistration request.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [Adani Group's big AI infrastructure bet:  ₹1 lakh cr investment planned in Telangana over 5 years: What Jeet Adani said](https://www.livemint.com/companies/news/adani-groups-big-ai-infrastructure-bet-1-lakh-cr-investment-planned-in-telangana-over-5-years-what-jeet-adani-said-11796741300655.html)
-Adani Group plans to invest nearly ₹1 lakh crore in Telangana’s data centre sector over five years, developing infrastructure with about 1.5 GW of capacity through AdaniConneX. Renewable energy will be central to expansion, though project-level investment details &amp;amp; timelines have not been disclosed.
+### [Who is Laxmi Prasad Palaypu? Meet the US investor eyeing a  ₹30,143 crore SpiceJet turnaround](https://www.livemint.com/companies/news/who-is-laxmi-prasad-palaypu-meet-the-us-investor-eyeing-a-30-143-crore-spicejet-turnaround-11796812780557.html)
+US-based investor Laxmi Prasad Palaypu is exploring a €3-billion ( ₹30,143 crore) investment in SpiceJet through Cow Group's Vision 180 turnaround plan, which envisages a substantial stake, debt restructuring and fleet expansion to 180 aircraft.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [Atomberg bets beyond fans as it heads into  ₹1,330-crore IPO](https://www.livemint.com/companies/news/atomberg-bets-beyond-fans-as-it-heads-into-1-330-crore-ipo-11796728101372.html)
-Atomberg is entering the public markets with a ₹1,330-crore IPO, betting on water purifiers, regional expansion and its growing B2B business to reduce dependence on fans and mixer-grinders.&amp;nbsp;
+### [JSW seeks up to $300 million for electric fleet business](https://www.livemint.com/companies/news/jsw-eco-mobility-electric-bus-business-funding-11796726491337.html)
+JSW Eco Mobility plans its first external funding round, targeting $250-300 million to finance fleet expansion. The company has contracts to deploy 1,200 electric buses in Karnataka and Haryana and may partner with manufacturers beyond JSW Greentech.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [AstraZeneca Pharma India gets CDSCO nod for Datverzo in advanced triple-negative breast cancer](https://www.expresspharma.in/astrazeneca-pharma-india-gets-cdsco-nod-for-datverzo-in-advanced-triple-negative-breast-cancer/)
-Datverzo is a 100 mg powder for concentrate for solution for infusion The post AstraZeneca Pharma India gets CDSCO nod for Datverzo in advanced triple-negative breast cancer appeared first on Express Pharma .
+### [Strides receives USFDA EIR for Alathur formulations unit](https://www.expresspharma.in/strides-receives-usfda-eir-for-alathur-formulations-unit/)
+This confirms closure of the cGMP inspection conducted at the facility from September 2-11, 2026 The post Strides receives USFDA EIR for Alathur formulations unit appeared first on Express Pharma .
 
-**Source:** Express Pharma  **Date:** 2026-12-08
+**Source:** Express Pharma  **Date:** 2026-12-09
 
 ---
 
 ## 📉 Analyst & Brokerage Calls (8)
 
-### [Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms)
-Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.
+### [Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms)
+​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bullish breakouts and strengthening momentum.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms)
-Nomura expects the Nifty to reach 28,000 by the end of 2027, implying around 9% upside from current levels. The brokerage is bullish on 10 sectors, including banks, telecom, power, pharmaceuticals and IT services. Here is a look at its preferred sectors and top stock picks.
+### [SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming](https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms)
+In addition, Elevation Capital, through its arm Elevation Capital FII Holdings Ltd, sold a little over 8.01 lakh shares, representing a 0.12 per cent stake in the fintech company, as per the data.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?](https://economictimes.indiatimes.com/markets/stocks/news/nomura-goldman-sachs-jpmorgan-set-nifty-targets-for-2027-how-much-upside-do-they-see/slideshow/136549030.cms)
-Global brokerages see further gains for Indian equities in 2027, with Nifty targets ranging from 28,000 to 29,000. Here's what Nomura, Goldman Sachs, JPMorgan and others expect.
+### [Govt to sell SAIL stake worth up to $462 million via OFS: Report](https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms)
+The Indian government is planning to sell a stake worth up to 42.79 billion rupees ($462.44 million) in state-run Steel Authority of India, via an offer for sale, with the floor price set at 148 rupees per share, CNBC-TV18 reported on Wednesday.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Delhi HC reserves order on Sunbird’s $8 mn claim against cash-strapped SpiceJet](https://www.livemint.com/companies/news/delhi-hc-reserves-order-on-sunbird-s-8-mn-claim-against-cash-strapped-spicejet-11796732957208.html)
-Sunbird told the court that SpiceJet was on the verge of insolvency, pointing to the airline's deteriorating financial position as it sought to recover nearly $8 million in outstanding dues.
+### [Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms)
+Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Generali Central Insurance penalised  ₹1.89 crore for operating without appointed actuary; compliance lapse flagged again](https://www.livemint.com/companies/news/generali-central-insurance-penalised-1-89-crore-for-operating-without-appointed-actuary-compliance-lapse-flagged-again-11796724002545.html)
-In its December 4, 2026 order, IRDAI said Generali Central operated without an Appointed Actuary from October 17, 2025, to May 5, 2026, citing delays and inadequate efforts to fill the vacancy despite sufficient time and opportunities.
+### [Govt to sell up to 7% stake in SAIL through offer for sale at  ₹148 per share](https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html)
+The sale could fetch up to ₹4,279 crore, with the government retaining a majority stake in the steelmaker even if the full 7% offer is subscribed.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [Trade Setup For Dec 9: Nifty Faces 26,100 Hurdle; Can Bulls Defend Key Support For Next Rally?](https://www.ndtvprofit.com/markets/trade-setup-for-dec-9-nifty-faces-26-100-hurdle-can-bulls-defend-key-support-for-next-rally-12436488#publisher=newsstand)
-Analysts suggest buy-on-dips approach as long as Nifty holds its immediate support zone of 25,75025,800
+### [Tata Sons IPO listing: Who are Saurabh Agrawal and Ankur Verma? Meet key men leading the highly-awaited issue process](https://www.livemint.com/companies/people/tata-sons-ipo-listing-who-are-saurabh-agrawal-and-ankur-verma-meet-key-men-leading-the-highly-awaited-issue-process-11796801921502.html)
+Tata Sons Group CFO Saurabh Agrawal and Chief Strategy Officer Ankur Verma are in focus as the holding company prepares for its proposed IPO. Both bring around two decades of experience in investment banking, capital markets and corporate strategy.
 
-**Source:** NDTV Profit  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [BBL 2026-27 Match In Chennai: How To Buy Tickets Online and Prices For Melbourne Renegades vs Perth Scorchers](https://www.ndtvprofit.com/sports/bbl-2026-27-match-in-chennai-how-to-buy-tickets-online-and-prices-for-melbourne-renegades-vs-perth-scorchers-12436287#publisher=newsstand)
-The match will begin at 2:40 PM IST
+### [Suryakumar Yadav buys stake in The Sweet Change as startup raises  ₹7.5 crore: ‘I felt an immediate connection’](https://www.livemint.com/companies/suryakumar-yadav-buys-stake-in-the-sweet-change-as-startup-raises-7-5-crore-i-felt-an-immediate-connection-11796797703444.html)
+Suryakumar Yadav has invested in The Sweet Change, which raised ₹7.5 crore in a pre-Series A round to expand online and in-store sales and marketing.
 
-**Source:** NDTV Profit  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [InCred Holdings Raises Rs 445 Crore From Anchor Investors Ahead Of IPO](https://www.ndtvprofit.com/markets/incred-holdings-raises-rs-445-crore-from-anchor-investors-ahead-of-ipo-12436308#publisher=newsstand)
-The company's IPO will be open for public subscription on December 9 and conclude on December 11. The price band has been fixed at Rs 123-130 per share, valuing it at around Rs 9,005 crore to Rs 9,475 crore at the lower and upper ends of the price band.
+### [Buy, Sell Or Hold: Raymond, Bharti Airtel, Eternal, Titan, RVNL And Dixon Tech — Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-raymond-bharti-airtel-eternal-titan-rvnl-and-dixon-tech-ask-profit-12441284#publisher=newsstand)
+Market experts shared buy, sell and hold recommendations for an array of stocks.
 
-**Source:** NDTV Profit  **Date:** 2026-12-08
+**Source:** NDTV Profit  **Date:** 2026-12-09
 
 ---
 
-## 📰 Industry & Policy News (15)
+## 📰 Industry & Policy News (17)
 
-### [Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters](https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms)
-Nineteen Nifty Smallcap 250 stocks have reported rising profits for four consecutive quarters. Six companies with market capitalisations above Rs 30,000 crore lead the list.
+### [NSE to introduce F&amp;O contracts on seven individual securities from December 30](https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms)
+The National Stock Exchange (NSE) will introduce futures and options (F&amp;O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield](https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms)
-Adani Enterprises is set to open its fourth public issue of non-convertible debentures on December 9. The company aims to raise ₹1,000 crore with effective annual yields up to 9.25%. This issue features a base size of ₹500 crore and an option for additional ₹500 crore in oversubscription. The NCDs will offer six series with various maturities and interest-payment options.
+### [Deepinder Goyal, Radhakishan Damani among Hurun’s top 10 self-made entrepreneurs. Who else made it to the list?](https://economictimes.indiatimes.com/markets/stocks/news/deepinder-goyal-radhakishan-damani-among-huruns-top-10-self-made-entrepreneurs-who-else-made-it-to-the-list/slideshow/136595070.cms)
+Deepinder Goyal tops Hurun India's self-made 500 rankings for the second consecutive year. Lenskart, Groww, PhonePe, Laurus Labs and Meesho feature among the top 10, with Meesho recording the highest year-on-year market capitalisation growth.​
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Stock Market Live Updates: Nifty gains over 100 points on expiry day, but Sensex tanks 600 points in CAS](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-08
+### [Investors pile into Adani’s latest retail bond sale on first day](https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms)
+Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap individual investors and diversify its funding sources, while adding momentum to India’s public corporate bond market.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Delhi HC rejects Novo Nordisk's plea to stop Torrent from manufacturing oral semaglutide](https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html)
+Novo has also filed a separate case against Dr Reddy's Laboratories over its oral semaglutide formulation.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-09
+
+### [NSE Social Stock Exchange raises Rs 50 crore for 19 projects](https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms)
+The National Stock Exchange (NSE) has raised Rs 50 crore through its Social Stock Exchange (NSE-SSE) to support 19 projects, marking a milestone in fundraising for social impact initiatives.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month](https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms)
+Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore](https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/these-17-stocks-turned-multibaggers-in-2026-with-gains-of-up-to-516-do-you-own-any/slideshow/136583561.cms)
+​A select 17 Nifty 500 stocks delivered multibagger returns in 2026, led by Sterlite Technologies with 516% gains. Cupid and Sansera Engineering followed, significantly outperforming the benchmark’s 1% rise.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026](https://economictimes.indiatimes.com/markets/stocks/news/double-the-riches-13-stocks-that-delivered-multibagger-like-returns-in-2025-gain-up-to-463-in-2026/slideshow/136583343.cms)
+Investors who held on to some of 2025's biggest stock market winners continued to reap rewards in 2026. Thirteen stocks that delivered multibagger or near-multibagger returns last year remained in positive territory as of December 7. Sigma Advanced Systems led the pack with a 463% gain, followed by Cupid.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%](https://economictimes.indiatimes.com/markets/stocks/news/smallcap-multibaggers-of-2026-10-stocks-clock-gains-of-up-to-220/slideshow/136579456.cms)
+Despite the recent recovery, the benchmark index remains down about 2% this year.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Payments banks eye bigger role in India's digital banking space](https://www.livemint.com/companies/news/payments-banks-digital-banks-india-airtel-payments-bank-ceo-biswas-11796749218349.html)
+Airtel Payments Bank's Anubrata Biswas has called for greater deposit flexibility and a sustainable UPI merchant discount rate to unlock the sector's next phase of growth.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
 ### [Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report](https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html)
 Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&amp;nbsp;according to the report
@@ -242,49 +245,14 @@ The company said that if it makes an offer, it will make every reasonable effort
 
 **Source:** Mint - Pharma  **Date:** 2026-12-08
 
-### [Navi raises $100 million led by Elevation and Prosus as IPO plans gather pace](https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html)
-The latest fundraise values Navi at $1.5 billion and comes ahead of its planned FY27 IPO, as the fintech firm expands its lending and payments businesses.
+### [GST authorities impose Rs 2.05 cr penalty on Mankind Pharma, company to appeal](https://www.expresspharma.in/gst-authorities-impose-rs-2-05-cr-penalty-on-mankind-pharma-company-to-appeal/)
+Penalty relates to short reversal of input tax credit and reconciliation differences for FY 2020-21; company says there will be no material impact on its financials or operations. The post GST authorities impose Rs 2.05 cr penalty on Mankind Pharma, company to appeal appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Express Pharma  **Date:** 2026-12-09
 
-### [From Jensen Huang to John Walsh: These are the top company execs embroiled in workplace relationship controversies](https://www.livemint.com/companies/news/from-jensen-huang-to-john-walsh-these-are-the-top-company-execs-embroiled-in-workplace-relationship-controversies-11796718697085.html)
-From Accenture's John Walsh to Nestlé's Laurent Freixe and Astronomer's Andy Byron, several high-profile corporate leaders have faced investigations, resignations or dismissals over undisclosed workplace relationships and alleged violations of company policies.
+### [Mimi Chakraborty Shares Images: Champagne-Gold Glam And Loved-Up Moments](https://www.ndtvprofit.com/entertainment/mimi-chakraborty-shares-images-champagne-gold-glam-and-loved-up-moments-12441121#publisher=newsstand)
+Mimi Chakraborty shares images on Instagram featuring loved-up moments with husband Siddhartha Dutta.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [FirstClub explores $100 million fundraise at $700 million valuation](https://www.livemint.com/companies/start-ups/firstclub-in-early-talks-to-raise-100-mn-at-700-mn-valuation-appoints-avendus-11796714253515.html)
-The quick-commerce startup has appointed Avendus Capital to advise on the proposed round, which would mark a nearly threefold jump from its June valuation as it expands beyond premium groceries.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [SpiceJet seeks  ₹250 crore lifeline to revive grounded operations amid financial crisis: Report](https://www.livemint.com/companies/news/spicejet-seeks-rs-250-crore-lifeline-to-revive-grounded-operations-amid-financial-crisis-report-11796699252073.html)
-SpiceJet is seeking ₹250 crore in fresh capital and is in talks with a potential investor as it tries to resume flights. The airline's auditor has resigned, citing unverifiable transactions and uncertainty over funding for its turnaround plans.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets; to boost IAF’s AMCA programme | Details](https://www.livemint.com/companies/news/bharat-forge-led-consortium-wins-bid-to-develop-fifth-gen-fighter-jets-to-boost-iaf-s-amca-programme-details-11796692678291.html)
-The Bharat Forge-led consortium has won the ₹15,000-crore bid to develop India's fifth-generation fighter jet under the AMCA programme. It will build five aircraft prototypes in collaboration with DRDO's Aeronautical Development Agency (ADA).
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Aurigene signs pact with Peptide Development Labs to develop and manufacture BPC-157 Acetate API](https://www.expresspharma.in/aurigene-signs-pact-with-peptide-development-labs-to-develop-and-manufacture-bpc-157-acetate-api/)
-The API is intended to be used to manufacture Velempex, PDL’s investigational subcutaneous BPC-157 drug candidate The post Aurigene signs pact with Peptide Development Labs to develop and manufacture BPC-157 Acetate API appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-08
-
-### [Manchester United Shares Jump 15% As Saudi Investors Circle The Club: Report](https://www.ndtvprofit.com/markets/manchester-united-shares-jump-15-as-saudi-investors-circle-the-club-report-12436344#publisher=newsstand)
-Manchester United shares advanced 15.26% to $24.55.
-
-**Source:** NDTV Profit  **Date:** 2026-12-08
-
-### [Got A Gold Loan? Why Falling Prices Could Mean An SMS Asking You To Pay Up](https://www.ndtvprofit.com/markets/got-a-gold-loan-why-falling-prices-could-mean-an-sms-asking-you-to-pay-up-12436545#publisher=newsstand)
-Gold price correction raises LTV ratios, putting borrowers with pledged jewellery under pressure.
-
-**Source:** NDTV Profit  **Date:** 2026-12-08
-
-### [Encube Ethicals IPO allotment today; check status on BSE, NSE and registrar - Moneycontrol.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOa1pZRUNaeEY4YXVuX3YzanVLSmR5SkJYWkFKV1djZmR4N1BwMTQzU3g0MzFfRFpZNHZoYm9aZUhsU3hTMW5CUkYzZ0ViT0EtTVBETS01ZG8wbkZRclc5Xy1uOGl2c2dYb2FFMWxnOUNCR2xKVFFDZl9QcVJwOEI5azlXZ3o3UGk2aGV6V2hGOFJRaUtjZnJzeGJJLUpyektweEZuNk1oNTRWU3pORElxRDg1OHdHazNmREcyV3c5QUlLUlY0N0RiOWF6Q0lMNFXSAdQBQVVfeXFMTjVsV1Z6X0EycXRXZFI5a0ZqYTZZcU8zaXdGVFdhNW52RkhBT3Z4d3Y0NTVrTUduRVlFUkZFMlFSYkhycTkxTHQ2SWlpcFRJUlJobkI5UTNvNHBXeEFCd09aWk1EWGRLbXFhMWNqdDdoclhqVS0wRl9telh5TGNNc2U0QVBPMVcxOHRQY1FDa2hua2l2WHV4N09HSUJFbllPbkNZVUV2V2d4U29lTE5SMTBxV0RmOE9LeVdPWnNjQXJEVzlMWTZ2VFBPUDh2TGR2dl9KeVU?oc=5)
-Encube Ethicals IPO allotment today; check status on BSE, NSE and registrar &nbsp;&nbsp; Moneycontrol.com
-
-**Source:** GNews - India Pharma  **Date:** 2026-12-08
+**Source:** NDTV Profit  **Date:** 2026-12-09
 
 ---
