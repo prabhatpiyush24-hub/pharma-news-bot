@@ -1,23 +1,8 @@
-# 🏥 India Pharma Investor Digest — 2026-12-09
+# 🏥 India Pharma Investor Digest — 2026-12-10
 
-> 47 items · 2026-12-09 17:38 UTC
+> 45 items · 2026-12-10 02:25 UTC
 
-## 📊 BSE / NSE Filings (10)
-
-### [Alkem Laboratories: Pursuant to Regulation 30 read with Clause 1 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform that Britannia Industries Limited, as a part of ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6de3143f-5c0e-4491-a0a9-e82521ff64d7.pdf)
-Category: Company Update | Sub: Acquisition | BSE Code: 500825
-
-**Source:** BSE Filing  **Date:** 2026-12-08
-
-### [Sanofi India: The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 08, 2026 for Sattva Holding and ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0802bea5-176c-4c03-a2c8-50ff44fb3ca7.pdf)
-Category: Insider Trading / SAST | Sub: Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011 | BSE Code: 500820
-
-**Source:** BSE Filing  **Date:** 2026-12-08
-
-### [Dr. Reddy's Laboratories: Allotment of Employee Stock options](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e1a5d29f-85e8-481c-a180-a274725ee514.pdf)
-Category: Company Update | Sub: Allotment of ESOP / ESPS | BSE Code: 500124
-
-**Source:** BSE Filing  **Date:** 2026-12-08
+## 📊 BSE / NSE Filings (5)
 
 ### [Lupin: Intimation of allotment of 49,657 Equity shares under ESOP.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/531f07b3-dcdf-4b75-b0b2-e129c01e1afd.pdf)
 Category: Company Update | Sub: Allotment of ESOP / ESPS | BSE Code: 500257
@@ -28,16 +13,6 @@ Category: Company Update | Sub: Allotment of ESOP / ESPS | BSE Code: 500257
 Category: Company Update | Sub: Newspaper Publication | BSE Code: 524804
 
 **Source:** BSE Filing  **Date:** 2026-12-09
-
-### [Biocon: We wish to inform the Exchanges that the matter with M/s. Dhanera Diamonds has been amicably settled by filing an application before the Hon''ble Bombay High Court in relation to the Deed ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1541d921-dfbb-43fd-b901-1af9af10b0d2.pdf)
-Category: Company Update | Sub: General | BSE Code: 532892
-
-**Source:** BSE Filing  **Date:** 2026-12-08
-
-### [Alkem Laboratories: Newspaper Advertisement for Change of Registrar to an Issue and Share Transfer Agent of the Company](https://www.bseindia.com/xml-data/corpfiling/AttachLive/49e9f317-c957-4c3b-ab0a-801146632c4d.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 500825
-
-**Source:** BSE Filing  **Date:** 2026-12-08
 
 ### [Gland Pharma: This is with reference to the National Stock Exchange of India Limited''s Letter no. NSE/CM/Surveillance/17886, dated December 09, 2026 received through email on December 09, 2026, seeking ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/52601ddb-b6e7-4f94-9305-5b3a47232fed.pdf)
 Category: Company Update | Sub: General | BSE Code: 543213
@@ -56,7 +31,12 @@ Category: Company Update | Sub: Credit Rating | BSE Code: 524570
 
 ---
 
-## 💰 Results & Financials (4)
+## 💰 Results & Financials (6)
+
+### [Wipro turns to outside talent as growth remains elusive](https://www.livemint.com/companies/news/wipro-leadership-team-changes-ceo-srini-pallia-11796808686385.html)
+Eight of Wipro’s 10 global leadership appointments over the past eight months have been external hires, four of them from Accenture. The hiring marks a departure from CEO Pallia’s earlier reliance on homegrown talent as he looks to reverse a 3-year revenue fall and reposition the firm for the AI era
+
+**Source:** Mint - Pharma  **Date:** 2026-12-10
 
 ### [PhonePe's changing business mix offers investors a new IPO story](https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html)
 The fintech turned profitable in H1 FY27 as lending and merchant services gained ground, reducing payments' share of revenue ahead of its proposed public listing.
@@ -68,34 +48,44 @@ Three Nifty 200 stocks, including Polycab India, Waaree Energies and Voltas, fea
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing](https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html)
-Relsym Solutions, an IIT Bombay professor’s startup, has raised undisclosed seed funding led by Ideaspring Capital, with participation from Y-Point Venture Capital Fund. The startup develops physics-based software to model chip ageing.
+### [Ramayana Box Office Collection Day 35: With 29% Drop In Earnings, Ranbir's Film Slows Down; Mints This Amount](https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-35-with-29-drop-in-earnings-ranbirs-film-slows-down-mints-this-amount-12442465#publisher=newsstand)
+Ramayana Box Office Collection
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** NDTV Profit  **Date:** 2026-12-10
 
-### [Cipla vs Sun Pharma Share: P/E, ROE, Growth and Q2 FY27 Compared - Univest](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUmV0bWJ1Nkd3TFFWclFPSkdrcW1DRVluQ1JqaXFZcEdJQWo3N04zYjhTVnpRY1hZUVlGZUNsSk9EQmllWHUzeFU3OHZtSGpMbnR5aWUwUXZDYXdFRTZv?oc=5)
-Cipla vs Sun Pharma Share: P/E, ROE, Growth and Q2 FY27 Compared &nbsp;&nbsp; Univest
+### [Eetha Box Office Collection Day 6: Shraddha Kapoor's Film Maintains Momentum, Earnings Remain Steady; Check Details](https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-6-shraddha-kapoors-film-maintains-momentum-earnings-remain-steady-check-details-12442426#publisher=newsstand)
+'Eetha' earned Rs 6 crore net on Day 6.
 
-**Source:** GNews - Sun Pharma  **Date:** 2026-12-09
+**Source:** NDTV Profit  **Date:** 2026-12-10
+
+### [Maatrubhumi Box Office Collection Day 6: Salman Khan's Film Mints Just Rs 1.75 Crore; Check Day-Wise Earnings](https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-6-salman-khans-film-mints-just-rs-1-75-crore-check-day-wise-earnings-12442400#publisher=newsstand)
+'Maatrubhumi' has grossed Rs 44 crore worldwide on Day 6.
+
+**Source:** NDTV Profit  **Date:** 2026-12-10
 
 ---
 
-## 🤝 Deals, M&A & Partnerships (3)
+## 🤝 Deals, M&A & Partnerships (4)
 
-### [Richemont is reviewing its involvement in De Beers acquisition, source says](https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html)
-DE BEERS-M
+### [Zero returns after  ₹28.65 crore investment: NRI investors demand cancellation of Jatayu Earth’s Center deal](https://www.livemint.com/companies/news/zero-returns-after-28-65-crore-investment-nri-investors-demand-cancellation-of-jatayu-earth-s-center-deal-11796836461950.html)
+Investors flagged several operational and financial grievances, according to the report, including missed deadlines, closed attractions, and low promoter capital and state losses
 
-**Source:** Mint - Pharma  **Date:** 2026-12-08
+**Source:** Mint - Pharma  **Date:** 2026-12-09
+
+### [Oolka raises $45 million led by Bessemer Venture and Prosus to expand AI-led financial services](https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html)
+The funding will help the startup scale its AI agent Dhruva, which aims to guide users across credit and personal finance, while expanding its reach and institutional partnerships in India.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-10
 
 ### [Healthcare industry reports 117 deals worth $54.5 bn in Nov 2026: Globaldata](https://www.expresspharma.in/healthcare-industry-reports-117-deals-worth-54-5-bn-in-nov-2026-globaldata/)
 Deal value increased by 37.8% in November 2026, compared to November 2025 The post Healthcare industry reports 117 deals worth $54.5 bn in Nov 2026: Globaldata appeared first on Express Pharma .
 
 **Source:** Express Pharma  **Date:** 2026-12-09
 
-### [iPhone 16 Below Rs 60,000? Check Apple Phone's Deal On Amazon And How To Avail](https://www.ndtvprofit.com/technology/iphone-16-below-rs-60-000-check-apple-phone-s-deal-on-amazon-and-how-to-avail-12441127#publisher=newsstand)
-The 128GB iPhone 16 is listed at Rs 76,990 on Amazon, against a listed price of Rs 89,900.
+### [India-EU Trade Deal: EU Council Authorises Signing Of FTA, Deal To Be Formalised On Dec 16](https://www.ndtvprofit.com/economy/india-eu-trade-deal-eu-council-authorises-signing-of-fta-deal-to-be-formalised-on-dec-16-12442421#publisher=newsstand)
+The EU Council has authorised the signing of the India-EU free trade agreement, with the two sides expected to sign the pact on Dec. 16.
 
-**Source:** NDTV Profit  **Date:** 2026-12-09
+**Source:** NDTV Profit  **Date:** 2026-12-10
 
 ---
 
@@ -105,6 +95,11 @@ The 128GB iPhone 16 is listed at Rs 76,990 on Amazon, against a listed price of 
 SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested crucial documents for its defense through India's Securities Appellate Tribunal. The firm asserts that these documents play a significant role in resolving the case.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [US to Loan Hawaiian Electric $3 Billion for Grid Upgrades](https://www.livemint.com/companies/us-to-loan-hawaiian-electric-3-billion-for-grid-upgrades-11796841361086.html)
+The Trump administration is offering $3 billion in financing to Hawaiian Electric Industries Inc. to upgrade a power plant and take other steps to make the utility’s aging grid more reliable without driving up costs for consumers.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
 ### [Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report](https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html)
 Tata Sons plans to list its shares within six months of shareholder approval, Reuters reported. The move follows the RBI's rejection of its deregistration request.
@@ -116,11 +111,6 @@ US-based investor Laxmi Prasad Palaypu is exploring a €3-billion ( ₹30,143 c
 
 **Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [JSW seeks up to $300 million for electric fleet business](https://www.livemint.com/companies/news/jsw-eco-mobility-electric-bus-business-funding-11796726491337.html)
-JSW Eco Mobility plans its first external funding round, targeting $250-300 million to finance fleet expansion. The company has contracts to deploy 1,200 electric buses in Karnataka and Haryana and may partner with manufacturers beyond JSW Greentech.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-09
-
 ### [Strides receives USFDA EIR for Alathur formulations unit](https://www.expresspharma.in/strides-receives-usfda-eir-for-alathur-formulations-unit/)
 This confirms closure of the cGMP inspection conducted at the facility from September 2-11, 2026 The post Strides receives USFDA EIR for Alathur formulations unit appeared first on Express Pharma .
 
@@ -128,7 +118,7 @@ This confirms closure of the cGMP inspection conducted at the facility from Sept
 
 ---
 
-## 📉 Analyst & Brokerage Calls (8)
+## 📉 Analyst & Brokerage Calls (9)
 
 ### [Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms)
 ​Indian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bullish breakouts and strengthening momentum.
@@ -165,14 +155,19 @@ Suryakumar Yadav has invested in The Sweet Change, which raised ₹7.5 crore in 
 
 **Source:** Mint - Pharma  **Date:** 2026-12-09
 
-### [Buy, Sell Or Hold: Raymond, Bharti Airtel, Eternal, Titan, RVNL And Dixon Tech — Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-raymond-bharti-airtel-eternal-titan-rvnl-and-dixon-tech-ask-profit-12441284#publisher=newsstand)
-Market experts shared buy, sell and hold recommendations for an array of stocks.
+### [Stock Picks Today: Coforge, HDFC Bank, JSW Infra, Shoppers Stop, And More On Brokerages' Radar](https://www.ndtvprofit.com/markets/stock-picks-today-coforge-hdfc-bank-jsw-infra-adani-power-chalet-hotels-shoppers-stop-bharti-airtel-and-more-on-brokerages-radar-12442432#publisher=newsstand)
+Check out top stocks under brokerages' radar heading into trade today.
 
-**Source:** NDTV Profit  **Date:** 2026-12-09
+**Source:** NDTV Profit  **Date:** 2026-12-10
+
+### [Bitcoin Reclaims $50,000 As Forced Selling And Tech Fears Ease](https://www.ndtvprofit.com/markets/bitcoin-reclaims-50-000-as-forced-selling-and-tech-fears-ease-12442446#publisher=newsstand)
+The original cryptocurrency briefly pared Wednesday's increase after the Federal Reserve raised interest rates and policymakers signaled they will keep tightening to combat inflation.
+
+**Source:** NDTV Profit  **Date:** 2026-12-10
 
 ---
 
-## 📰 Industry & Policy News (17)
+## 📰 Industry & Policy News (16)
 
 ### [NSE to introduce F&amp;O contracts on seven individual securities from December 30](https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms)
 The National Stock Exchange (NSE) will introduce futures and options (F&amp;O) contracts on seven individual securities from December 30, 2026, subject to fulfilment of eligibility criteria under the December 2026 Quarter Sigma computation cycle.
@@ -188,6 +183,11 @@ Deepinder Goyal tops Hurun India's self-made 500 rankings for the second consecu
 Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap individual investors and diversify its funding sources, while adding momentum to India’s public corporate bond market.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-09
+
+### [Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back](https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html)
+AI-FINANCE-APOLLO
+
+**Source:** Mint - Pharma  **Date:** 2026-12-09
 
 ### [Delhi HC rejects Novo Nordisk's plea to stop Torrent from manufacturing oral semaglutide](https://www.livemint.com/companies/news/novo-nordisk-plea-vs-torrent-oral-semaglutide-weight-loss-drug-11796800484838.html)
 Novo has also filed a separate case against Dr Reddy's Laboratories over its oral semaglutide formulation.
@@ -222,37 +222,29 @@ Despite the recent recovery, the benchmark index remains down about 2% this year
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-09
 
-### [Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-power-hudco-share-price-09-december-2026/liveblog/136577602.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-09
-
 ### [Payments banks eye bigger role in India's digital banking space](https://www.livemint.com/companies/news/payments-banks-digital-banks-india-airtel-payments-bank-ceo-biswas-11796749218349.html)
 Airtel Payments Bank's Anubrata Biswas has called for greater deposit flexibility and a sustainable UPI merchant discount rate to unlock the sector's next phase of growth.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-09
-
-### [Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report](https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html)
-Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&amp;nbsp;according to the report
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [Lululemon to Phase Out Footwear in New CEO’s First Major Shift](https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html)
-Lululemon Athletica Inc. is pulling out of footwear, marking the yogawear maker’s first strategic shift under new Chief Executive Officer Heidi O’Neill.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
-
-### [₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility](https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html)
-The company said that if it makes an offer, it will make every reasonable effort to secure a visa for the selected candidate. It also retains an immigration lawyer to assist with the process.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-08
 
 ### [GST authorities impose Rs 2.05 cr penalty on Mankind Pharma, company to appeal](https://www.expresspharma.in/gst-authorities-impose-rs-2-05-cr-penalty-on-mankind-pharma-company-to-appeal/)
 Penalty relates to short reversal of input tax credit and reconciliation differences for FY 2020-21; company says there will be no material impact on its financials or operations. The post GST authorities impose Rs 2.05 cr penalty on Mankind Pharma, company to appeal appeared first on Express Pharma .
 
 **Source:** Express Pharma  **Date:** 2026-12-09
 
-### [Mimi Chakraborty Shares Images: Champagne-Gold Glam And Loved-Up Moments](https://www.ndtvprofit.com/entertainment/mimi-chakraborty-shares-images-champagne-gold-glam-and-loved-up-moments-12441121#publisher=newsstand)
-Mimi Chakraborty shares images on Instagram featuring loved-up moments with husband Siddhartha Dutta.
+### [Jensen Huang's Nvidia Salary Cut To $1; Here's What Other Executives Will Earn](https://www.ndtvprofit.com/business/jensen-huangs-nvidia-salary-cut-to-1-heres-what-other-executives-will-earn-12442489#publisher=newsstand)
+Huang agreed to the $1 salary, which is net of deductions needed to cover employee benefit contributions.
 
-**Source:** NDTV Profit  **Date:** 2026-12-09
+**Source:** NDTV Profit  **Date:** 2026-12-10
+
+### [India, Canada Near Trade, Defense Pacts Ahead Of PM Modi Visit](https://www.ndtvprofit.com/economy/india-canada-near-trade-defense-pacts-ahead-of-pm-narendra-modi-visit-12442480#publisher=newsstand)
+Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney will get together in Ottawa on Saturday - the first state visit to Canada of a Indian leader since 2015.
+
+**Source:** NDTV Profit  **Date:** 2026-12-10
+
+### [Stock Market Today: Gift Nifty, US Fed Rate Hike To Gold Rate; Five Key Factors That May Drive Sensex, Nifty 50 On December 10](https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-us-fed-rate-hike-to-gold-rate-five-key-factors-that-may-drive-sensex-nifty-50-on-december-10-12442452#publisher=newsstand)
+Gift Nifty signals a negative start for the Indian stock market today.
+
+**Source:** NDTV Profit  **Date:** 2026-12-10
 
 ---
