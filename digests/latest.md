@@ -1,13 +1,45 @@
 # 🏥 India Pharma Investor Digest — 2026-12-11
 
-> 56 items · 2026-12-11 05:16 UTC
+> 52 items · 2026-12-11 20:27 UTC
 
-## 📊 BSE / NSE Filings (7)
+## 📊 BSE / NSE Filings (19)
+
+### [Sun Pharma: Completion of Acquisition of Organon & Co.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9a0fd134-bade-44da-90b0-8b107f915d7f.pdf)
+Category: Company Update | Sub: General | BSE Code: 524715
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Orchid Pharma Ltd: Orchid Pharma Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/12/2026 ,inter alia, to consider and approve Prior Intimation of Board Meeting ....](https://www.bseindia.com/corporates/ann.html?scrip=524372)
+BSE Code: 524372
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Sudarshan Pharma Industries Ltd: Dear Sir/Madam,
+
+Enclosed herewith is the outcome of board meeting held today December 11, 2026.](https://www.bseindia.com/corporates/ann.html?scrip=543828)
+BSE Code: 543828
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Sun Pharma: Update about Subsidiary Company](https://www.bseindia.com/xml-data/corpfiling/AttachLive/a66173f6-919a-4b2c-bf9c-c0b5eeb556e5.pdf)
+Category: Company Update | Sub: General | BSE Code: 524715
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/119084cd-cc26-4c22-98ec-6d204aefe6a1.pdf)
+Category: Company Update | Sub: General | BSE Code: 500124
+
+**Source:** BSE Filing  **Date:** 2026-12-11
 
 ### [Lupin: Settlement of Litigation](https://www.bseindia.com/xml-data/corpfiling/AttachLive/45e2ec8c-4adc-4e24-b13f-88bc114c7e89.pdf)
 Category: Company Update | Sub: General | BSE Code: 500257
 
 **Source:** BSE Filing  **Date:** 2026-12-10
+
+### [Aurobindo Pharma: Submission of a Press Release that is being issued by the Company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/29579ccc-0654-4058-bf33-802035a9b4e3.pdf)
+Category: Company Update | Sub: Press Release / Media Release | BSE Code: 524804
+
+**Source:** BSE Filing  **Date:** 2026-12-11
 
 ### [Aurobindo Pharma: Intimation of successful completion of Pre-approval Inspection (PAI) by US FDA at Unit - IV of APL Healthcare Limited, a wholly owned subsidiary of the Company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/00983794-c95c-4ab3-a340-fc7a031de8e8.pdf)
 Category: Company Update | Sub: General | BSE Code: 524804
@@ -18,6 +50,21 @@ Category: Company Update | Sub: General | BSE Code: 524804
 Category: Company Update | Sub: General | BSE Code: 532892
 
 **Source:** BSE Filing  **Date:** 2026-12-10
+
+### [IPCA Laboratories: Enclosed copy of newspaper publication for IEPF related adevrtiesment.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/ec30e1e7-9b83-4f2b-9a44-282378f2bc6f.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 524494
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Natco Pharma: Reply to Compliance Observation under Regulation 46 of SEBI (LODR) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c83bd0ff-4e39-4d4e-8ec5-de5defb1d144.pdf)
+Category: Company Update | Sub: General | BSE Code: 539798
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Sanofi India: This is to inform you that the trading window for trading in the securities of the Company will be closed from Friday, 18th December 2026 until 2 (two) trading days from the date of declaration ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/479bf3c0-756e-4eec-a9f2-d28f4be81685.pdf)
+Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500820
+
+**Source:** BSE Filing  **Date:** 2026-12-11
 
 ### [Sanofi India: Find enclosed the communication pertaining to the ESG Rating received by the Company from CFC Finlease Private Limited](https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e753acc-8449-4711-b9b2-2c3ae436da11.pdf)
 Category: Company Update | Sub: General | BSE Code: 500820
@@ -34,6 +81,21 @@ Category: Company Update | Sub: Clarification | BSE Code: 543213
 
 **Source:** BSE Filing  **Date:** 2026-12-10
 
+### [Glaxosmithkline Pharma: As per the disclosure attached.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/d04ba24f-fba2-4e73-8c92-17b15676cb89.pdf)
+Category: Company Update | Sub: Analyst / Investor Meet | BSE Code: 500271
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Dr Lalchandani Labs Ltd: Detailed Reason for delay in submission of Financial results for the Half year ended September 30, 2026](https://www.bseindia.com/corporates/ann.html?scrip=541299)
+BSE Code: 541299
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
+### [Dr Lalchandani Labs Ltd: Unaudited Financial Results of the Company for the half year ended September 30, 2026](https://www.bseindia.com/corporates/ann.html?scrip=541299)
+BSE Code: 541299
+
+**Source:** BSE Filing  **Date:** 2026-12-11
+
 ### [Nagarjuna Fertilizers and Chemicals Ltd: Due to the operational and financial constraints, the company is still working on the finalization of the Financial Results for September 30, 2026.  In view that the finalization is taking ....](https://www.bseindia.com/corporates/ann.html?scrip=539917)
 BSE Code: 539917
 
@@ -41,46 +103,21 @@ BSE Code: 539917
 
 ---
 
-## 💰 Results & Financials (6)
+## 💰 Results & Financials (2)
 
-### [Hotels cash in on year-end travel with higher room rates](https://www.livemint.com/companies/news/india-hotel-room-rates-christmas-new-year-holidays-11796826436556.html)
-Hotel chains expect leisure demand to grow during Christmas and New Year, but are counting on room rates rather than higher occupancies to drive revenue growth.
+### [GLP-1 demand puts pressure on entire pharma manufacturing supply chain: GlobalData](https://www.expresspharma.in/glp-1-demand-puts-pressure-on-entire-pharma-manufacturing-supply-chain-globaldata/)
+While API supply was one factor behind the US shortages of semaglutide and tirzepatide between 2022 and early 2025 , limited sterile fill-finish and device-assembly capacity also played a role. The post GLP-1 demand puts pressure on entire pharma manufacturing supply chain: GlobalData appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-10
+**Source:** Express Pharma  **Date:** 2026-12-11
 
-### [Tata Sons sends RBI its listing plan, admits pathway hazy](https://www.livemint.com/companies/tata-sons-ipo-roadmap-rbi-listing-mandate-tata-trusts-bombay-high-court-dispute-11796915818663.html)
-Tata Sons has sent the RBI a roadmap to list, with an indicative 180-day timeline after shareholder approval. But court cases and quasi-judicial orders currently prevent it from calling a shareholder meeting, while Tata Trusts challenge the board’s use of casting votes.
+### [Torrent Pharma vs Wockhardt Share: P/E, ROE and Q2 FY27 Results - Univest](https://news.google.com/rss/articles/CBMibEFVX3lxTE9OcVZjejhVVV9hb0tiSXdGLWZseDJxejZFS2lmZTZFcHdVci1ILW9icGtNR3hraG5uaVV3anE5ajRJd0xRSjZ4em00a3BrcWYxTm5YM0s5S1BfYlVkVEFsWG4zUmNtenV6SXFrTQ?oc=5)
+Torrent Pharma vs Wockhardt Share: P/E, ROE and Q2 FY27 Results &nbsp;&nbsp; Univest
 
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [Data Patterns' Growth Story: Jefferies Flags AMCA, European Defence Orders As Key Catalysts. Check Target Price](https://www.ndtvprofit.com/markets/data-patterns-growth-story-jefferies-flags-amca-european-defence-orders-as-key-catalysts-check-target-price-12448019#publisher=newsstand)
-Data Patterns' revenue grew at a 27% CAGR between FY23 and FY26, nearly three times India's defence capital expenditure growth rate of 9%.
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
-
-### [Biocon, Cipla, Dr Reddy's: Jefferies Sees Earnings Recovery Ahead. Which Pharma Stock Has The Edge?](https://www.ndtvprofit.com/markets/biocon-cipla-dr-reddys-jefferies-sees-earnings-recovery-ahead-which-pharma-stock-has-the-edge-pharma-sectors-nse-bse-nifty-50-sensex-today-12447989#publisher=newsstand)
-Jefferies On Pharma Stocks
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
-
-### [Zydus vs Torrent Pharma Share: P/E, ROE, Growth and Q2 FY27 - Univest](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BaVlFaWdvX2FZWG5oMTgyZzB5Z2RMdDB4OHpCRXRnTHRzNzZYNndWNDg4X0RubkRMS2lCUF92cjlncUw0ek5sb1Z3SWRBeDJwTi01V20wdllqQk9EejdBLTVfX0U?oc=5)
-Zydus vs Torrent Pharma Share: P/E, ROE, Growth and Q2 FY27 &nbsp;&nbsp; Univest
-
-**Source:** GNews - Torrent Pharma  **Date:** 2026-12-10
-
-### [EAAA India Gets 'Buy' Rating As Motilal Oswal Initiates Coverage; Check Target Price](https://www.ndtvprofit.com/markets/eaaa-india-alternatives-gets-buy-rating-as-motilal-oswal-initiates-coverage-on-strong-growth-outlook-check-target-price-12448205#publisher=newsstand)
-Motilal Oswal believes EAAA is entering a structurally stronger growth phase, supported by a diversified fundraising pipeline, an expanding institutional and wealth client franchise, and increasing repeat participation.
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
+**Source:** GNews - Torrent Pharma  **Date:** 2026-12-11
 
 ---
 
-## 🤝 Deals, M&A & Partnerships (6)
-
-### [Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals](https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms)
-Venture capital firms Sequoia Capital and Peak XV Partners on Thursday sold shares of Indian brokerage Groww worth 23.12 billion rupees ($249.23 million) via block deals, according to data from BSE.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+## 🤝 Deals, M&A & Partnerships (3)
 
 ### [Nvidia-backed Nscale weighs data centre sale as $45bn Anthropic deal faces funding risks](https://www.livemint.com/companies/news/nvidiabacked-nscale-weighs-data-centre-sale-as-45bn-anthropic-deal-faces-funding-risks-11796955447669.html)
 Nvidia-backed Nscale is weighing the sale of its West Virginia data centre campus as IPO delays and funding pressures mount.&amp;nbsp;
@@ -92,87 +129,82 @@ The investor is looking to revive the beer brand in stages, starting with a loca
 
 **Source:** Mint - Pharma  **Date:** 2026-12-11
 
-### [Super Micro whistleblower case: Was an employee fired after raising concerns about a China deal involving Nvidia chips?](https://www.livemint.com/companies/news/super-micro-whistleblower-case-was-an-employee-fired-after-raising-concerns-about-a-china-deal-involving-nvidia-chips-11796916140512.html)
-A former Super Micro sales director claims he was fired after warning senior executives that a deal involving Nvidia-powered servers and a Chinese university could break US export rules. The company denies the allegation.
+### [Netflix Makes Major FIFA World Cup Move, Wins Rights For 2030, 2034 Tournaments Worth $4 Billion: Report](https://www.ndtvprofit.com/sports/netflix-makes-major-fifa-world-cup-move-wins-rights-for-2030-2034-tournaments-worth-4-billion-report-12452128#publisher=newsstand)
+The reported deal adds the men's FIFA World Cup to Netflix's existing rights for the 2027 and 2031 Women's World Cups.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [After Audi layoff move, Ford and Mercedes-Benz face bumpy ride as high costs, China competition take a toll](https://www.livemint.com/companies/news/after-audi-layoff-move-ford-and-mercedes-benz-face-bumpy-ride-as-high-costs-china-competition-take-a-toll-11796909255378.html)
-Germany's auto industry faces mounting pressure from high costs, Chinese competition and the EV transition. After Audi's move to cut 12,500 jobs, Ford plans to end car production in Cologne, affecting 2,300 jobs, while Mercedes-Benz negotiates workforce concessions to protect its German plants.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [WuXi Biologics poised for ADC biosimilar wave after Fresenius deal: GlobalData](https://www.expresspharma.in/wuxi-biologics-poised-for-adc-biosimilar-wave-after-fresenius-deal-globaldata/)
-Apart from Fresenius, Akari Therapeutics, Earendil Labs and Ona Therapeutics have also partnered with WuXi XDC for its ADC technologies The post WuXi Biologics poised for ADC biosimilar wave after Fresenius deal: GlobalData appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-10
+**Source:** NDTV Profit  **Date:** 2026-12-11
 
 ---
 
 ## 💸 Corporate Actions (1)
 
-### [AU Small Finance Bk raises Rs 6,000 cr via QIP](https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms)
-AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from both foreign and domestic institutional investors was noted during the fundraise process. The issue price was set at Rs 960 per share, reflecting a minor discount on the closing share price.
+### [Vinesh Phogat's Suspension Row: Why Was Brij Bhushan At WFI Meeting?](https://www.ndtvprofit.com/sports/vinesh-phogats-suspension-row-why-was-brij-bhushan-at-wfi-meeting-12452025#publisher=newsstand)
+Phogat shared a photograph of the federation's AGM on X, showing the former WFI chief alongside current president Sanjay Singh and other members.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
-
----
-
-## 🏭 Operations & Approvals (8)
-
-### [Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod](https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms)
-In the letter, Tata Sons specifies that on November 30, its board has voted to move ahead and comply with the RBI's norms on November 30, but added that the resolution is subject to the outcome of a suit filed in the Bombay High Court by two of the Tata Trusts and shareholder approval in a general meeting.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
-
-### [Sebi proposes new ESG rating framework; seeks to lower entry barriers](https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms)
-In its consultation paper, the Securities and Exchange Board of India (Sebi) proposed replacing the existing two-category classification of ESG rating providers with a single-category framework and introducing standalone regulations for the sector.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
-
-### [Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms)
-Textile stocks have rallied up to 33% in a month, with Kitex Garments, Gokaldas Exports, Trident, Welspun Living and Indo Count Industries among the biggest gainers. The rally comes amid labour unrest in Bangladesh, order shifts to India and expectations of a five-year extension of the RoSCTL export incentive scheme.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
-
-### [Ride-Hailing App InDrive Mulls US Share Sale Amid Expansion](https://www.livemint.com/companies/ridehailing-app-indrive-mulls-us-share-sale-amid-expansion-11796928783781.html)
-One of the world’s most downloaded ride-hailing apps is considering a US initial public offering as early as next year as it seeks to broaden a range of services from food deliveries to driverless taxis.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [ITGS 2026 pact: AKSI Aerospace Group to invest  ₹100 crore in Telangana’s Peddapalli; over 750 jobs expected](https://www.livemint.com/companies/news/itgs-2026-pact-aksi-aerospace-group-to-invest-100-crore-in-telangana-s-peddapalli-over-750-jobs-expected-11796924196164.html)
-The facility adds to Telangana’s established aerospace and defence manufacturing base, expanding the state’s industrial capabilities through indigenous product development.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [Tata Sons IPO: Company tells RBI it will list within 180 days of shareholder approval amid Tata Trusts opposition](https://www.livemint.com/companies/news/tata-sons-ipo-company-tells-rbi-it-will-list-within-180-days-of-shareholder-approval-amid-tata-trusts-opposition-11796918332516.html)
-Tata Sons has told the RBI it will complete its IPO within 180 days of shareholder approval. However, opposition from Tata Trusts, a Bombay High Court case and restrictions on Sir Ratan Tata Trust's activities could delay the listing.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [Nvidia cuts CEO Jensen Huang’s salary to $1 amid governance crisis, export probe risks](https://www.livemint.com/companies/news/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-amid-governance-crisis-export-probe-risks-11796900728471.html)
-Huang agreed to forfeit approximately $189 million in unvested stock awards when he resigned last month over violations of company policies
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [Kusum invests AED 55 million at new Jafza manufacturing facility in UAE](https://www.expresspharma.in/kusum-invests-aed-55-million-at-new-jafza-manufacturing-facility-in-uae/)
-180,000 sq ft facility will manufacture specialised hormonal medicines for the UAE, GCC, middle east, Europe, UK and multiple export markets The post Kusum invests AED 55 million at new Jafza manufacturing facility in UAE appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-10
+**Source:** NDTV Profit  **Date:** 2026-12-11
 
 ---
 
-## 📉 Analyst & Brokerage Calls (9)
+## 🏭 Operations & Approvals (4)
 
-### [Up to 348% upside! Analysts see the highest 12-month return potential in these 5 stocks](https://economictimes.indiatimes.com/markets/stocks/news/up-to-348-upside-analysts-see-the-highest-12-month-return-potential-in-these-5-stocks/slideshow/136616493.cms)
-Allcargo Logistics, Sterlite Technologies and three other stocks feature among analysts' top picks for potential gains over the next 12 months, with projected upside ranging from 94% to 348%.
+### [Kapston Services: Why Telugu stars Nagarjuna, Ram Charan and Kalyan Ram are betting big on this  ₹2,200-crore company](https://www.livemint.com/companies/news/kapston-services-why-telugu-stars-nagarjuna-ram-charan-and-kalyan-ram-are-betting-big-on-this-rs-2-200-crore-company-11796987275493.html)
+Telugu actors Nagarjuna, Ram Charan and Kalyan Ram have bought shares in Hyderabad-based Kapston Services. The company works in staffing and facility management and has also entered the home-services market. Its shares have seen strong growth.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+**Source:** Mint - Pharma  **Date:** 2026-12-11
 
-### [Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list](https://economictimes.indiatimes.com/markets/stocks/news/nuvama-stock-picks-top-10-small-midcap-names-to-bet-on-in-2027-see-full-list/slideshow/136614359.cms)
-The brokerage believes markets are likely to remain rangebound in the near term
+### [Why being the largest exporter of inventive activity is not a stat to celebrate](https://www.expresspharma.in/why-being-the-largest-exporter-of-inventive-activity-is-not-a-stat-to-celebrate/)
+Victor Veefkind, Stream Leader – Technology Intelligence at the EPO Observatory points out that while the offshoring of research and inventions is good for the employment of scientists and researchers in the country, it may fail to generate long-term income from the fruits of those research and inventive capabilities. Edited excerpts from a conversation with Viveka Roychowdhury The post Why being the largest exporter of inventive activity is not a stat to celebrate appeared first on Express Phar
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+**Source:** Express Pharma  **Date:** 2026-12-11
+
+### [Grok Bot Comes To Apple Watch, So You Can Talk To AI Without Your iPhone; Here's How](https://www.ndtvprofit.com/technology/grok-bot-comes-to-apple-watch-so-you-can-talk-to-ai-without-your-iphone-heres-how-12452013#publisher=newsstand)
+Grok Bot launches on Apple Watch with voice calling and AI assistant features.
+
+**Source:** NDTV Profit  **Date:** 2026-12-11
+
+### [Instagram Launches 'Museum Of Ordinary Things’ In India With Ritwick Chakraborty, Chhavi Joshi](https://www.ndtvprofit.com/technology/instagram-launches-museum-of-ordinary-things-in-india-with-ritwick-chakraborty-chhavi-joshi-12451735#publisher=newsstand)
+Instagram's new eight-episode microdrama lets viewers influence how the story unfolds.
+
+**Source:** NDTV Profit  **Date:** 2026-12-11
+
+---
+
+## 📉 Analyst & Brokerage Calls (12)
+
+### [Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month](https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms)
+Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside](https://economictimes.indiatimes.com/markets/stocks/news/looking-to-add-stocks-to-your-portfolio-motilal-oswal-bets-on-these-6-stocks-for-up-to-37-upside/slideshow/136646729.cms)
+Motilal Oswal has identified six stocks, including Maruti Suzuki, Coforge and Max Healthcare, with potential upside of up to 37%. Here are its ratings and target prices.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [GQG Partners pares 1% stake in JSW Energy for Rs 713 crore](https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms)
+GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?](https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms)
+BSE has suspended trading in SpiceJet shares, leaving over 4.3 lakh shareholders unable to sell through regular exchange channels. Here's what happens to their demat holdings and what lies ahead.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [Stocks to buy: Jefferies lists 3 alcohol stocks which may be biggest beneficiaries of Delhi’s new excise policy](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-3-alcohol-stocks-which-may-be-biggest-beneficiaries-of-delhis-new-excise-policy/slideshow/136647402.cms)
+Jefferies sees Delhi's proposed excise policy benefiting premium liquor brands and identifies three potential winners, including United Breweries and Radico Khaitan, with up to 24% upside potential.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [ICICI Direct picks 9 stocks for Nifty’s march towards 30,000 in 2027. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/icici-direct-picks-9-stocks-for-niftys-march-towards-30000-in-2027-do-you-own-any/slideshow/136645804.cms)
+ICICI Direct sees a 24% upside in ITC Hotels, with a target price of Rs 245
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-11
+
+### [RBI cancels registration of 36 NBFCs on December 11 — check full list of affected firms](https://www.livemint.com/companies/news/rbi-cancels-registration-of-36-nbfcs-on-december-11-check-full-list-of-affected-firms-11796999864956.html)
+The enforcement action comes alongside a separate regulatory push by the central bank to tighten checks on who can buy major stakes or take control of NBFCs.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-11
 
 ### [Microsoft's 60,000-employee buyout: Only 3,000-4,800 may leave as deadline approaches](https://www.livemint.com/companies/news/microsofts-60-000-employee-buyout-only-3-000-4-800-may-leave-as-deadline-approaches-11796958515111.html)
 Microsoft’s December 9 buyout deadline could see 3,000 to 4,800 eligible US employees leave, based on current sign-up rates, though employees can still withdraw.&amp;nbsp;
@@ -184,39 +216,24 @@ Long-term shareholders have also seen a sharp erosion in the stock price. SpiceJ
 
 **Source:** Mint - Pharma  **Date:** 2026-12-11
 
-### [E-commerce isn’t winner-takes-all, being first isn’t essential: Amazon’s Amit Agarwal](https://www.livemint.com/companies/news/amazon-india-investment-ai-exports-logistics-11796880477730.html)
-Amazon is banking on its existing logistics network, Prime membership and AI capabilities to expand in quick commerce and strengthen its appeal to shoppers and sellers, senior vice president Amit Agarwal told Mint.
+### [63% Of India's Gold Loans Come From Tier-3+ Towns: Why Borrowers Have Nowhere Else To Turn](https://www.ndtvprofit.com/economy/63-of-indias-gold-loans-come-from-tier-3-towns-why-borrowers-have-nowhere-else-to-turn-12452191#publisher=newsstand)
+Gold loans remain a key source of quick credit for households in smaller Indian towns.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-10
+**Source:** NDTV Profit  **Date:** 2026-12-11
 
-### [Meet Pamela Anna Mathew: How she transformed her father's Kerala company into a  ₹350-crore manufacturing business](https://www.livemint.com/companies/people/meet-pamela-anna-mathew-how-she-transformed-her-fathers-kerala-company-into-a-350-crore-manufacturing-business-11796885846750.html)
-Pamela Anna Mathew joined her father's Kerala-based electronics company OEN at 23. After spending 13 years learning the business, she helped buy out its American partner and expanded the company into automotive, defence and space applications. OEN now reports sales of around ₹350 crore.
+### [Goldman Eyes Junior Banker Hiring Cuts As AI Savings Take Hold](https://www.ndtvprofit.com/business/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold-12452100#publisher=newsstand)
+Goldman's top brass have sought to position the bank as a leader in the use of AI, initially broadcasting savings in back-office roles.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-10
+**Source:** NDTV Profit  **Date:** 2026-12-11
 
-### [Zydus, Polpharma Biologics sign exclusive pact for proposed guselkumab biosimilar in US and Canada](https://www.expresspharma.in/zydus-polpharma-biologics-sign-exclusive-pact-for-proposed-guselkumab-biosimilar-in-us-and-canada/)
-Polpharma Biologics will develop and manufacture PB019, a proposed biosimilar of TREMFYA (guselkumab), Zydus will hold exclusive commercialisation rights in the US and Canada The post Zydus, Polpharma Biologics sign exclusive pact for proposed guselkumab biosimilar in US and Canada appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-10
-
-### [Quadria Capital secures partial exit in Encube Ethicals IPO](https://www.expresspharma.in/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo/)
-Marks Quadria’s fourth oversubscribed IPO exit in India over the past few years and third exit from Fund II, with Quadria retaining the majority of its shareholding The post Quadria Capital secures partial exit in Encube Ethicals IPO appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-10
-
-### [Gold, Silver Rates Today, Dec. 11, In South India: Check 24K, 22K, 18K Prices In Chennai, Hyderabad, Madurai, Thrissur, And More](https://www.ndtvprofit.com/markets/gold-silver-rates-today-dec-11-in-south-india-check-24k-22k-18k-prices-in-chennai-hyderabad-madurai-thrissur-and-more-12447953#publisher=newsstand)
-From Chennai to Bengaluru, gold prices remained in focus as precious metals continued to face selling pressure. Check city-wise rates of 24-carat, 22-carat, and 18-carat gold across South India.
+### [Vedanta Iron And Steel Board Approves Amalgamation Of Three Subsidiaries: What Will Shareholders Get?](https://www.ndtvprofit.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-subsidiaries-esl-sesa-resources-sesa-mining-corp-12451829#publisher=newsstand)
+Vedanta Iron And Steel plans to merge three subsidiaries into one integrated listed entity.
 
 **Source:** NDTV Profit  **Date:** 2026-12-11
 
 ---
 
-## 📰 Industry & Policy News (19)
-
-### [From Ambani to Poonawalla: The 5 richest Indians and their fortunes](https://economictimes.indiatimes.com/markets/stocks/news/from-ambani-to-poonawalla-the-5-richest-indians-and-their-fortunes/slideshow/136615099.cms)
-Mukesh Ambani, Gautam Adani, Savitri Jindal, Shiv Nadar and Cyrus Poonawalla feature among India's five richest individuals, according to Forbes' real-time billionaires list. Their fortunes span oil and gas, infrastructure, steel, technology and vaccines. Here is a look at their net worth, global rankings and business empires.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+## 📰 Industry & Policy News (11)
 
 ### [Don't kick a machine that works’: R. Thyagarajan's warning on Tata Sons listing](https://www.livemint.com/companies/people/tata-sons-listing-ipo-shriram-group-thyagarajan-11796897489535.html)
 The 89-year-old founder of Shriram Group warns that forcing Tata Sons to list will quietly damage its culture. The Gandhian entrepreneur also speaks candidly on Ajay Piramal, crony capitalism and executive pay.
@@ -228,19 +245,16 @@ Four Nifty 500 stocks, including Swiggy, Capri Global Capital, KEC International
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-11
 
-### [OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details](https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms)
+### [OYO IPO Live Updates: OYO's Rs 3,350 crore IPO booked 40% on Day 1. Check price band, valuation and other key details](https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms)
 **Source:** Economic Times - Markets  **Date:** 2026-12-11
 
-### [Stock Market Live Updates: Sensex falls 50 points, Nifty below 25,700; India VIX rises 4%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms)
+### [Stock Market Live Highlights: Sensex rallies 765 pts, Nifty ends above 25,900; TMPV, IndiGo jump up to 3%](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-group-adani-green-share-price-11-december-2026/liveblog/136640386.cms)
 **Source:** Economic Times - Markets  **Date:** 2026-12-11
 
-### [Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month](https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+### [SpiceJet calls BSE trading suspension a ‘death knell’, moves SAT](https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html)
+The airline told the tribunal on Friday that the BSE suspension could derail a potential ₹2,000-crore fundraise and hamper its revival efforts. It has sought until 31 December to meet pending listing requirements.
 
-### [Capital markets winners: These 9 stocks delivered gains of up to 83% in 2026; do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/capital-markets-winners-these-9-stocks-delivered-gains-of-up-to-83-in-2026-do-you-own-any/slideshow/136615423.cms)
-Nine capital market stocks delivered positive returns in 2026, led by MCX’s 82.83% rally. Angel One, Anand Rathi Wealth and BSE also recorded strong gains, outperforming broader market trends.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-10
+**Source:** Mint - Pharma  **Date:** 2026-12-11
 
 ### [Jensen Huang plans to tighten Nvidia's grip on AI chips: What changes and why India's Yotta, Neysa could face hurdles](https://www.livemint.com/companies/news/jensen-huang-plans-to-tighten-nvidias-grip-on-ai-chips-what-changes-and-why-indias-yotta-neysa-could-face-hurdles-11796952882533.html)
 Nvidia will retain ownership of computers provided to overseas cloud companies and conduct physical inspections to verify their location and use, CEO Jensen Huang told US lawmakers.&amp;nbsp;
@@ -252,53 +266,23 @@ Republican House lawmakers slammed Huang on Thursday after a closed-door, classi
 
 **Source:** Mint - Pharma  **Date:** 2026-12-11
 
-### [DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains](https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html)
-DeepSeek is targeting a $250 billion IPO valuation, nearly three times its October valuation, driven by premium AI models and growing institutional adoption. The Chinese start-up aims to file for a Shanghai listing by February 2027.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [TVS family dispute deepens: Why Madras HC may freeze Venu Srinivasan and Sudarshan Venu's shares](https://www.livemint.com/companies/news/tvs-family-dispute-deepens-why-madras-hc-may-freeze-venu-srinivasan-and-sudarshan-venus-shares-11796903582747.html)
-The Madras High Court may consider freezing shares held by Venu Srinivasan and Sudarshan Venu as the TVS family dispute deepens. Lakshmi Venu has sought protection of family assets, alleging that changes to a trust have reduced her share.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [SpiceJet seeks $195 million govt bailout through loans, tax refunds as crisis deepens; flights suspended till 17 Dec](https://www.livemint.com/companies/news/spicejet-seeks-195-million-govt-bailout-through-loans-tax-refunds-as-crisis-deepens-flights-suspended-till-17-dec-11796898569991.html)
-SpiceJet chairman Ajay Singh has sought $195 million in government-backed loans, tax refunds and other relief as the airline's financial crisis deepens. With BSE trading suspended and its auditor resigning, the airline has extended its flight suspension till 17 December.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-10
-
-### [TMC Transformers IPO Lists At 9% Premium. Rs 642 Issue Price Turns Into Rs 700 Debut](https://www.ndtvprofit.com/markets/tmc-transformers-ipo-listing-today-share-price-debuts-at-9-percent-premium-on-nse-bse-ipo-subscription-12448347#publisher=newsstand)
-TMC Transformers IPO Makes D Street Debut
+### [CIDCO Govt Land Worth Rs 550 Crore Transferred To Private Individuals? Sit Probe Ordered After Allegations By Congress Leader](https://www.ndtvprofit.com/india/cidco-govt-land-worth-rs-550-crore-in-panvel-transferred-to-private-individuals-sit-probe-ordered-after-allegations-by-congress-leader-12451975#publisher=newsstand)
+Maharashtra orders an SIT probe into the alleged transfer of Rs 550 crore CIDCO land in Panvel.
 
 **Source:** NDTV Profit  **Date:** 2026-12-11
 
-### [IT Stocks Decline: Wipro, Infosys, TCS Shares Fall As US Finalises H-1B Visa Wage Hike Rule](https://www.ndtvprofit.com/markets/it-stocks-slump-wipro-infosys-tcs-shares-fall-as-us-finalises-h-1b-visa-wage-hike-rule-12448321#publisher=newsstand)
-Hexaware Technologies, Wipro and Zensar Technologies were among the biggest losers in early trade, while Coforge bucked the trend.
+### [Anthropic Co-Founder Pledges $2.3 Billion In Shares To Nearly 20 Million Kids Via Trump Accounts](https://www.ndtvprofit.com/markets/anthropic-co-founder-pledges-2-3-billion-in-shares-to-nearly-20-million-kids-via-trump-accounts-12452175#publisher=newsstand)
+Anthropic executive's pledge adds to growing billionaire support for Trump's child investment programme, with SpaceX's Elon Musk and Gwynne Shotwell also committing shares.
 
 **Source:** NDTV Profit  **Date:** 2026-12-11
 
-### [Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags](https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-crude-oil-prices-ai-stocks-11-december-2026-12448210#publisher=newsstand)
-Broader markets traded lower, as the Nifty Smallcap 100 fell 0.4% and the Nifty Midcap 100 declined 0.25%.
+### [Cannabis And Cancer: Why WHO Is Raising Concerns About Smoking Weed](https://www.ndtvprofit.com/science/cannabis-and-cancer-why-who-is-raising-concerns-about-smoking-weed-12451742#publisher=newsstand)
+Cannabis smoking linked to testicular cancer risk, but researchers say evidence remains limited.
 
 **Source:** NDTV Profit  **Date:** 2026-12-11
 
-### [This Condom Maker's Shares Surge 21,652% In 5 Years. Fourth FY27 Guidance Hike, F&O Entry: What's Next?](https://www.ndtvprofit.com/markets/cupid-share-price-today-this-condom-makers-shares-surge-21-652-percent-in-5-years-fourth-fy27-guidance-hike-f-o-entry-whats-next-bse-nse-sensex-today-12447965#publisher=newsstand)
-Why Is This Condom Maker In Focus?
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
-
-### [Jensen Huang, Mark Zuckerberg Don't Understand AI's Complexity? Here's What Anthropic CEO Dario Amodei Said](https://www.ndtvprofit.com/business/jensen-huang-mark-zuckerberg-dont-understand-ais-complexity-heres-what-anthropic-ceo-dario-amodei-said-12448247#publisher=newsstand)
-The interview follows TIME naming Amodei its 2026 Person of the Year on Thursday.
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
-
-### [4,609% Returns To 45% Correction: What Went Wrong With This Multibagger Defence Stock?](https://www.ndtvprofit.com/markets/multibagger-defence-stock-mazagon-dock-share-price-4-609-returns-to-45-correction-what-went-wrong-12444521#publisher=newsstand)
-The multibagger has lost momentum, with the stock correcting 45% from its May 2025 peak.
-
-**Source:** NDTV Profit  **Date:** 2026-12-11
-
-### [Atomberg Technologies IPO Opens Today: 10 Key Things To Know Before You Subscribe](https://www.ndtvprofit.com/markets/atomberg-technologies-ipo-opens-today-10-key-things-to-know-before-you-subscribe-read-anand-rathis-report-12447998#publisher=newsstand)
-The IPO opens for subscription today, Dec. 11, 2026, and closes on Dec. 15, 2026.
+### [More Than 50 Bengaluru Auto Drivers Lured To Same Spot By Rapido Bookings, Then Stranded](https://www.ndtvprofit.com/india/more-than-50-bengaluru-auto-drivers-lured-to-same-spot-by-rapido-bookings-then-stranded-12451736#publisher=newsstand)
+Over 50 Bengaluru auto drivers allege Rapido bookings were cancelled at the same pickup point.
 
 **Source:** NDTV Profit  **Date:** 2026-12-11
 
