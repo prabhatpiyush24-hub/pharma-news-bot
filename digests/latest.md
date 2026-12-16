@@ -1,6 +1,6 @@
 # 🏥 India Pharma Investor Digest — 2026-12-16
 
-> 56 items · 2026-12-16 15:04 UTC
+> 64 items · 2026-12-16 20:49 UTC
 
 ## 📊 BSE / NSE Filings (14)
 
@@ -83,6 +83,11 @@ Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increa
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-16
 
+### [Patanjali Foods approves  ₹965 crore share buyback at 21% premium](https://www.livemint.com/companies/news/patanjali-foods-baba-ramdev-share-buyback-bonus-issue-11797436289851.html)
+This marks Patanjali Foods' first share buyback and only its second corporate action, following a bonus share issue in 2025.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
+
 ### [​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes](https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms)
 Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra Bank and Axis Bank reinforce its bank preference.
 
@@ -103,56 +108,61 @@ Akums Drugs &#38; Pharmaceuticals is strengthening its focus on specialised heal
 
 **Source:** Express Pharma  **Date:** 2026-12-16
 
-### [Ramayana Box Office Collection Day 42: Ranbir-Yash Starrer Maintains Hold — Check Earnings](https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-42-ranbir-yash-starrer-maintains-hold-check-earnings-12473307#publisher=newsstand)
-Ramayana released on November 5, 2026.
-
-**Source:** NDTV Profit  **Date:** 2026-12-16
-
 ---
 
-## 🤝 Deals, M&A & Partnerships (7)
+## 🤝 Deals, M&A & Partnerships (8)
 
 ### [Motherson bets on brakes, electronics with $533 million acquisitions](https://www.livemint.com/companies/news/motherson-bets-on-brakes-electronics-with-533-million-acquisitions-11797420100359.html)
 The acquisitions of Japan’s Akebono Brake Industry and the Philippines’ Integrated Micro-Electronics take the Vivek Chaand Sehgal-led firm’s tally to 56 since 2002, including 34 in the past six years.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-16
 
-### [Nykaa parent buys Deepika Padukone’s skincare brand 82°E for  ₹40.4 crore](https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html)
-FSN E-Commerce Ventures' latest acquisition adds to its portfolio of premium homegrown beauty brands.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-15
-
 ### [Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity](https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms)
 Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-16
+
+### [Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push](https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html)
+Apple and Micron signed an $8.5 billion deal for US-made advanced memory chips, including components for Apple’s in-house 5G modems. Production is expected to begin in 2028, while Micron plans to invest more than $1 billion to expand its Virginia facility.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
+
+### [AM Naik demise: PM mourns L&amp;T veteran; Sajjan Jindal, Amitabh Kant hail his legacy, leadership– ‘Nation builder’](https://www.livemint.com/companies/people/am-naik-death-sajjan-jindal-amitabh-kant-mourn-l-t-veteran-as-they-hail-his-legacy-and-leadership-nation-builde-11797431411604.html)
+L&amp;amp;T Chairman Emeritus AM Naik died in Mumbai at 84 after reportedly being unwell for several days. A Padma Vibhushan recipient, he joined the company as a junior engineer in 1965 and rose to lead the conglomerate, relinquishing the chairmanship in 2023.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
 
 ### [SpiceJet says Maran breached 2015 deal, disputes obligation to issue shares](https://www.livemint.com/companies/news/spicejet-kalanithi-maran-dispute-kal-airways-spicejet-financial-crisis-11797409420101.html)
 The airline says it is not obligated to issue cumulative redeemable preference shares until Kalanithi Maran and Kal Airways pay the remaining ₹100 crore promised under a 2015 agreement.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-16
 
-### [Cognizant's large Rabobank deal comes with a twist](https://www.livemint.com/companies/cognizant-rabobank-deal-mortgage-dutch-it-services-11797345860784.html)
-Cognizant’s estimated $750 million deal with Dutch lender Rabobank goes beyond traditional IT outsourcing. By acquiring a software platform and bringing its client on board as an investor, the firm is building a new business that could serve other mortgage players across Europe.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-15
-
-### [What Changed Between February And December 2026 In India-US Trade Deal?](https://www.ndtvprofit.com/economy/opinion-what-changed-between-february-and-december-2026-in-india-us-trade-deal-12473814#publisher=newsstand)
-Until the final agreement and tariff schedules are published, it is difficult to assess whether the benefits and concessions are balanced.
+### [India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday](https://www.ndtvprofit.com/markets/india-eu-trade-deal-fta-tcs-aurobindo-pharma-among-10-stocks-with-big-europe-exposure-to-watch-on-thursday-12474496#publisher=newsstand)
+India and the EU on Wednesday inked a landmark free trade agreement that is aimed at deepening economic and strategic ties against the backdrop of increasing geopolitical fragmentation and weaponisation of trade.
 
 **Source:** NDTV Profit  **Date:** 2026-12-16
 
-### [Ray Dalio's Big Warning: Your Savings, Not The Govt, May Pay For Mounting National Debt](https://www.ndtvprofit.com/economy/ray-dalios-big-warning-your-savings-not-the-govt-may-pay-for-mounting-national-debt-12473433#publisher=newsstand)
-Countries devaluing their currency will likely see increased inflation rates.
+### [India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal](https://www.ndtvprofit.com/economy/india-eu-fta-decoded-duty-free-exports-jobs-in-europe-and-a-22-year-safety-net-what-s-in-the-deal-12474838#publisher=newsstand)
+The India-EU pact also covers cooperation in technology, research, sustainability and digital trade.
+
+**Source:** NDTV Profit  **Date:** 2026-12-16
+
+### [Will Your Wine Get Cheaper? Can You Work In Europe? All Your India-EU FTA Questions Answered](https://www.ndtvprofit.com/business/will-your-wine-get-cheaper-can-you-work-in-europe-all-your-india-eu-fta-questions-answered-12474733#publisher=newsstand)
+India-EU FTA: What the trade deal means for consumers, exporters and workers
 
 **Source:** NDTV Profit  **Date:** 2026-12-16
 
 ---
 
-## 🏭 Operations & Approvals (6)
+## 🏭 Operations & Approvals (10)
 
 ### [Irdai reclassifies Prudential as investor, sets 18-month deadline for ICICI Life stake cut](https://www.livemint.com/companies/news/irdai-reclassifies-prudential-as-investor-sets-18-month-deadline-for-icici-life-stake-cut-11797421248107.html)
 The UK insurer's promoter reclassification comes with a phased sell-down mandate as it prepares to acquire a 75% stake in Bharti Life Insurance.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
+
+### [Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship](https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html)
+The launches underline CSL's growing capabilities in building specialised vessels for the global offshore wind energy and sustainable shipping industries
 
 **Source:** Mint - Pharma  **Date:** 2026-12-16
 
@@ -176,14 +186,34 @@ Stellantis to pause production at 9 North American assembly plants to cut invent
 
 **Source:** Mint - Pharma  **Date:** 2026-12-15
 
+### [Meta Launches Muse AI Agent In India: Book Travel, Order Groceries, Send Emails And More](https://www.ndtvprofit.com/technology/meta-launches-muse-ai-agent-in-india-book-travel-order-groceries-send-emails-and-more-12474858#publisher=newsstand)
+Muse can be assigned tasks such as sending emails, booking travel, filling out forms, shopping online.
+
+**Source:** NDTV Profit  **Date:** 2026-12-16
+
+### [Google Launches Gemini Titanium, A Cyber-Defence AI So Powerful It's Kept Behind Locked Doors](https://www.ndtvprofit.com/technology/google-launches-gemini-titanium-a-cyber-defence-ai-so-powerful-its-kept-behind-locked-doors-12474437#publisher=newsstand)
+The IT giant stated that Gemini Titanium will not be available for public usage due to its capabilities.
+
+**Source:** NDTV Profit  **Date:** 2026-12-16
+
 ### [Unichem Laboratories (NSE:UNICHEMLAB): What Does the USFDA VAI Classification Mean for Its Goa Plant? - Kalkine India](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX3lBd3R4U2tjVTA1UjFQNk5iU1BiTVlZNFRES3lKc3Z2bmdRc0xGd053UTY2UmtXclJsLVRLZ1pDd18xN20zeFpkcFlLSmFlMVQ2blNZc1FTRHlOMXMwQlctSHBRdWgyRnE5NEFycXV3d09SemRzMWdpQlRnQjNmRzVxRXRkc2Vjc0dxVURNUG9wQ2NiRWYzaE1aQlNhV1VOM2NzLVZrZXdWSG5jaDJKbnkzWE80MG1kTDgxN1pJUEhwaUdPcF9MZWZKaHd6ODQyUUtEWFNNZEN4emNI?oc=5)
 Unichem Laboratories (NSE:UNICHEMLAB): What Does the USFDA VAI Classification Mean for Its Goa Plant? &nbsp;&nbsp; Kalkine India
 
 **Source:** GNews - India Pharma Export  **Date:** 2026-12-16
 
+### [Unichem Laboratories (NSE:UNICHEMLAB) Receives USFDA Voluntary Action Initiated Status for Goa Facility - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEFNQjh6dEM5WFJHOGROajJrWWszRGhlMVRUSjQtbTB1TzEzbmpPaGlTblRVN3dvZXpoeUpzWkZNcUdhMTg3TjROcGJsLTlZWjllZmFXd1kzaGNxakxHSFhJVjhlSEk0eklDOFZGa3I5WlcyRENVRjY4QmVmUUFaN2NadnRFbUtnRUhuT3hkNHNEeEY3QXVBd3R5bnYxUTNXdFpaZjdIVUVkdk9LeUVfTWR2NzhxVFE5RHh0bHZsa3g0aDVZanJic0JGZjI1ZUpNN1gxRGdKS2pXR04xcEJGRQ?oc=5)
+Unichem Laboratories (NSE:UNICHEMLAB) Receives USFDA Voluntary Action Initiated Status for Goa Facility &nbsp;&nbsp; Kalkine Media
+
+**Source:** GNews - India Pharma Export  **Date:** 2026-12-16
+
 ---
 
-## 📉 Analyst & Brokerage Calls (8)
+## 📉 Analyst & Brokerage Calls (10)
+
+### [Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns](https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms)
+Indian equities corrected sharply amid global risk aversion, technology stock weakness, inflation concerns and monetary tightening fears. Against this uncertain backdrop, analysts recommend five stocks for Thursday, including Lupin, Allied Blenders, Lotus Developers, Swan Corp and Britannia, with specified targets and stop-loss levels.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-16
 
 ### [HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside](https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms)
 Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.
@@ -215,29 +245,34 @@ AstraZeneca to pay approximately $10.1 billion in cash upfront and a contingent 
 
 **Source:** Express Pharma  **Date:** 2026-12-16
 
-### [A M Naik, The Man Who Made L&T A Household Name, Dies Aged 84](https://www.ndtvprofit.com/business/larsen-and-toubros-chairman-emeritus-a-m-naik-dies-at-84-12473577#publisher=newsstand)
-L&T's Chairman Emeritus A.M. Naik
+### [Stocks To Watch Today: Hindalco Industries, Maruti Suzuki, Tata Capital, Lloyds Metals, ICICI Prudential](https://www.ndtvprofit.com/markets/stocks-to-watch-today-12474839#publisher=newsstand)
+Stocks in the news, big brokerage calls of the day, complete trade setup and much more!
 
 **Source:** NDTV Profit  **Date:** 2026-12-16
 
-### [Man Sells Coffee Without A Stall, Harsh Goenka Calls It A Clever Idea](https://www.ndtvprofit.com/trending/harsh-goenka-shares-video-of-coffee-seller-with-no-stall-internet-says-jugaad-12473129#publisher=newsstand)
-Harsh Goenka shares video of street vendor selling coffee without a shop or counter.
+### [Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-bhel-reliance-industries-trent-eternal-gail-and-vishal-mega-mart-ask-profit-12474781#publisher=newsstand)
+Market experts shared buy, sell and hold recommendations for an array of stocks.
+
+**Source:** NDTV Profit  **Date:** 2026-12-16
+
+### [Budget 2027: Gen Z Is Ditching FDs For Stocks, But Do They Know The Tax Rules?](https://www.ndtvprofit.com/business/budget-2027-gen-z-is-ditching-fds-for-stocks-but-do-they-know-the-tax-rules-12472637#publisher=newsstand)
+How long an investor holds a share can make a significant difference to the tax payable on any profit.
 
 **Source:** NDTV Profit  **Date:** 2026-12-16
 
 ---
 
-## 📰 Industry & Policy News (15)
+## 📰 Industry & Policy News (16)
+
+### [Svatantra Microfin IPO: Ananya Birla vows to keep over 51% promoter control, aims to trim unsecured loan book to 60–70%](https://www.livemint.com/companies/news/svatantra-microfin-ipo-i-am-not-selling-anything-ananya-birla-vows-to-keep-over-51-promoter-control-11797435472057.html)
+Ananya Birla says Svatantra Microfin also plans to gradually reduce its dependence on unsecured lending. The company aims to bring the share of unsecured loans down from the current 88% of its loan book to 60-70% over the long term.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
 
 ### [Jubilant FoodWorks among 6 stocks showing RSI trending up](https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms)
 Six Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 16, signalling strengthening price momentum after their RSI crossed above 50.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-16
-
-### [Delhi HC sends Red Bull’s FSSAI challenge to Maharashtra](https://www.livemint.com/companies/delhi-hc-sends-red-bull-s-fssai-challenge-to-maharashtra-11797348995224.html)
-A bench of Justice Amit Mahajan said the fresh notice was issued by the FSSAI’s Mumbai regional office and the subsequent proceedings were also centred in the city.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-15
 
 ### [Veritas Finance shares drop nearly 11 pc in market debut trade](https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms)
 Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading saw a low of Rs 308.50. The lender’s Rs 1,183.57-crore IPO was subscribed 1.06 times after bidding closed Friday.
@@ -256,6 +291,11 @@ The Nifty is nearing the end of a 26-month consolidation phase, according to ICI
 
 ### [Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms)
 **Source:** Economic Times - Markets  **Date:** 2026-12-16
+
+### [Who was AM Naik? Junior engineer to L&amp;T chairman emeritus, the man who spent 58 years transforming the engineering giant](https://www.livemint.com/companies/people/who-was-am-naik-junior-engineer-to-l-t-chairman-emeritus-the-man-who-spent-58-years-transforming-the-engineering-g-11797431214151.html)
+Anil Manibhai Naik, who joined L&amp;amp;T as a junior engineer in 1965 and rose to become its chairman, died at 84. Across a 58-year career, he helped shape the engineering giant and pledged 75% of his wealth to social causes.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-16
 
 ### [ED searches premises linked to Subhash Chandra-led Essel Group in money laundering case](https://www.livemint.com/companies/news/ed-searches-against-subhash-chandra-essel-group-11797398108586.html)
 A total of 15 premises across three states, including Chandra's house in the national capital, are being covered as part of the action.
@@ -282,23 +322,23 @@ Blackstone has cut its stake to 18.68% after a decade in which Mphasis improved 
 
 **Source:** Mint - Pharma  **Date:** 2026-12-16
 
+### [Chinakuri Mine Blast: WB Govt Announces Rs 97 Lakh Compensation For Each Victim's Family, Backs CBI Probe](https://www.ndtvprofit.com/india/chinakuri-mine-blast-west-bengal-govt-announces-rs-97-lakh-compensation-for-each-victims-family-backs-cbi-probe-12474809#publisher=newsstand)
+Suvendu Adhikari announces Rs 97 lakh compensation and says Bengal has no objection to a CBI probe.
+
+**Source:** NDTV Profit  **Date:** 2026-12-16
+
+### [Sun Pharma Advanced Research Company Ltd. Share Price Live Today - CNBC TV18](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHJSdjFwcEFkNHpld0d2Q05oZ2JrcEtXblZwbW1HbWdNalc4ZGt3S0x1Zjh0VnQ2X3JBM1pTTzlidE5McjBGQ1Jsd0I4cWhsc2tJYkY3eGxhWmRmTlkxMFladlpMcGt5Ni1pTmlsZTM4TUZjYXEwOTcycS13cktvZm43V1ZsdTFOaTZzaXpDdXlVNjh0eGFxeHAxaGE4aWt5?oc=5)
+Sun Pharma Advanced Research Company Ltd. Share Price Live Today &nbsp;&nbsp; CNBC TV18
+
+**Source:** GNews - Sun Pharma  **Date:** 2026-12-16
+
 ### [Sun Pharmaceutical Industries Ltd. (SUNPHARMA) Share Price hits fresh 52-week high at Rs 2,060.60 - Univest](https://news.google.com/rss/articles/CBMinwFBVV95cUxNckN0elJKR1hiU2lWb083X2xXX1llendZQVVyTVBYbU1ldzc3NVFJcTVmNlEtbEs4dFp6MkpHTS1BLTFtbk5MUU5CX01JYXBhVXBtdkx0Qjl2NTRvVWE5RHRXTXA1ZmQwQ1JVSktBdzdyNGFFeDBZbDZ3SGVUNGF5UUVvRlQzYmNqVzV3T3lCR3dESVlUc29lOUw2S0N1aVU?oc=5)
 Sun Pharmaceutical Industries Ltd. (SUNPHARMA) Share Price hits fresh 52-week high at Rs 2,060.60 &nbsp;&nbsp; Univest
 
 **Source:** GNews - Sun Pharma  **Date:** 2026-12-16
 
-### [AM Naik Took Charge When L&T Shares Were At Rs 90. They Hit Rs 1,237 By The Time He Stepped Back](https://www.ndtvprofit.com/business/am-naik-took-charge-when-l-t-shares-were-at-rs-90-they-hit-rs-1-237-by-the-time-he-stepped-back-12473914#publisher=newsstand)
-Naik also pushed L&T into defence manufacturing, including indigenous development of critical equipment, missile systems and weapon platforms.
-
-**Source:** NDTV Profit  **Date:** 2026-12-16
-
-### [DC Squad For IPL 2027: Complete List Of Delhi Capitals Players After Auction](https://www.ndtvprofit.com/sports/dc-squad-for-ipl-2027-complete-list-of-delhi-capitals-players-after-auction-12473771#publisher=newsstand)
-Ashutosh Sharma was among players retained by DC
-
-**Source:** NDTV Profit  **Date:** 2026-12-16
-
-### [TVS Family Dispute: 'Suit Filed For Partition Of Fictional Body,' Venu, Sudarshan Tell Madras HC](https://www.ndtvprofit.com/business/tvs-family-dispute-suit-filed-for-partition-of-fictional-body-venu-sudarshan-tells-madras-hc-12473389#publisher=newsstand)
-The Madras HC deferred the hearing on status quo for further arguments, while telling Lakshmi Venu's counsel Aryama Sundaraman that he will protect his client's rights pending the next hearing.
+### [Carlsberg India Secures Rs 1,102 Crore From Anchor Investors; IPO To Open On Dec 17](https://www.ndtvprofit.com/markets/carlsberg-india-secures-rs-1-102-crore-from-anchor-investors-rs-3-673-crore-ipo-to-open-on-dec-17-12474759#publisher=newsstand)
+The IPO is entirely an OFS of up to 8.64 crore equity shares, aggregating to Rs 3,673 crore
 
 **Source:** NDTV Profit  **Date:** 2026-12-16
 
