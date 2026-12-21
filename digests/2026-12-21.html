@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Pharma Digest — 2026-12-21</title>
+<style>
+  :root{--bg:#f0f4f8;--surface:#fff;--border:#dde3ea;--primary:#1a3a5c;
+        --accent:#1565c0;--muted:#607d8b;--green:#1a7a4a;--red:#c0392b;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+       background:var(--bg);color:#1a1a2e;line-height:1.6;}
+
+  /* Header */
+  header{background:var(--primary);color:#fff;padding:1.2rem 2rem;
+          display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;}
+  header h1{font-size:1.4rem;font-weight:700;}
+  header .meta{font-size:.82rem;opacity:.8;}
+
+  /* Tabs */
+  .tabs{background:#122740;padding:0 1rem;overflow-x:auto;display:flex;
+         scrollbar-width:none;border-top:1px solid rgba(255,255,255,.08);}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab-btn{background:none;border:none;color:rgba(255,255,255,.65);
+            padding:.65rem 1rem;font-size:.8rem;cursor:pointer;white-space:nowrap;
+            border-bottom:3px solid transparent;transition:all .18s;}
+  .tab-btn:hover{color:#fff;background:rgba(255,255,255,.06);}
+  .tab-btn.active{color:#fff;border-bottom-color:#64b5f6;font-weight:600;}
+
+  /* Layout */
+  .container{max-width:1400px;margin:0 auto;padding:1.5rem 1rem;}
+  .section{margin-bottom:2rem;}
+  h2{font-size:1.1rem;font-weight:700;color:var(--primary);
+      border-left:4px solid var(--accent);padding-left:.75rem;
+      margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+  .count{background:var(--accent);color:#fff;border-radius:99px;
+          font-size:.7rem;padding:.1rem .45rem;}
+  .note{font-size:.8rem;color:var(--muted);margin-bottom:.75rem;}
+  .legend{font-size:.78rem;font-weight:600;}
+  .green-leg{color:var(--green);}
+  .red-leg  {color:var(--red);}
+
+  /* Stock table */
+  .table-wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--border);}
+  .stock-table{width:100%;border-collapse:collapse;font-size:.82rem;}
+  .stock-table th{background:var(--primary);color:#fff;padding:.6rem .75rem;
+                   text-align:left;white-space:nowrap;font-weight:600;}
+  .stock-table td{padding:.5rem .75rem;border-bottom:1px solid var(--border);
+                   white-space:nowrap;}
+  .stock-table tbody tr:last-child td{border-bottom:none;}
+  .stock-table tbody tr:hover td{background:#f0f6ff;}
+  .stock-table tr.near-high td{background:#e8f5e9;}
+  .stock-table tr.near-low  td{background:#fdecea;}
+  .co-name{max-width:160px;overflow:hidden;text-overflow:ellipsis;}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-family:'SF Mono',Consolas,monospace;}
+
+  /* News cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.85rem;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:9px;
+         padding:.95rem;display:flex;flex-direction:column;gap:.4rem;
+         transition:box-shadow .15s;}
+  .card:hover{box-shadow:0 3px 14px rgba(0,0,0,.09);}
+  .card-title{font-weight:600;color:var(--accent);text-decoration:none;
+               font-size:.88rem;line-height:1.45;}
+  .card-title:hover{text-decoration:underline;}
+  .card-summary{font-size:.8rem;color:#444;line-height:1.5;}
+  .card-meta{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-top:.15rem;}
+  .badge{color:#fff;font-size:.7rem;padding:.12rem .45rem;border-radius:4px;font-weight:500;}
+  .date{font-size:.7rem;color:var(--muted);}
+
+  footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.78rem;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🏥 India Pharma Investor Digest</h1>
+    <div class="meta">NSE · BSE · News · Filings</div>
+  </div>
+  <div class="meta">2026-12-21 &nbsp;·&nbsp; 0 stocks &nbsp;·&nbsp; 44 news items</div>
+</header>
+<nav class="tabs" id="tabNav"><button class="tab-btn" onclick="showTab('tab_stocks')" id="btn-tab_stocks">📈 Stocks (0)</button><button class="tab-btn" onclick="showTab('tab___BSE___NSE_Filings')" id="btn-tab___BSE___NSE_Filings">📊 BSE / NSE Filings (5)</button><button class="tab-btn" onclick="showTab('tab___Results___Financials')" id="btn-tab___Results___Financials">💰 Results & Financials (8)</button><button class="tab-btn" onclick="showTab('tab___Deals__M_A___Partnerships')" id="btn-tab___Deals__M_A___Partnerships">🤝 Deals, M&A & Partnerships (6)</button><button class="tab-btn" onclick="showTab('tab___Corporate_Actions')" id="btn-tab___Corporate_Actions">💸 Corporate Actions (3)</button><button class="tab-btn" onclick="showTab('tab___Operations___Approvals')" id="btn-tab___Operations___Approvals">🏭 Operations & Approvals (8)</button><button class="tab-btn" onclick="showTab('tab___Analyst___Brokerage_Calls')" id="btn-tab___Analyst___Brokerage_Calls">📉 Analyst & Brokerage Calls (7)</button><button class="tab-btn" onclick="showTab('tab___Industry___Policy_News')" id="btn-tab___Industry___Policy_News">📰 Industry & Policy News (7)</button></nav>
+<div class="container">
+  
+    <div class="section" id="tab_stocks">
+      <h2>📈 Indian Pharma — NSE Stock Prices <span class="count">0</span></h2>
+      <p class="note">
+        Prices in ₹ (INR) &nbsp;·&nbsp; Source: Yahoo Finance / NSE &nbsp;·&nbsp; As of 2026-12-21
+        &nbsp;&nbsp;
+        <span class="legend green-leg">■ Near 52W High</span>
+        &nbsp;
+        <span class="legend red-leg">■ Near 52W Low</span>
+      </p>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Company</th>
+              <th class="num">Price (₹)</th>
+              <th class="num">Change %</th>
+              <th class="num">Change (₹)</th>
+              <th class="num">Prev Close</th>
+              <th class="num">Day High</th>
+              <th class="num">Day Low</th>
+              <th class="num">52W High</th>
+              <th class="num">52W Low</th>
+              <th class="num">Mkt Cap</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  
+        <div class="section" id="tab___BSE___NSE_Filings">
+          <h2>📊 BSE / NSE Filings <span class="count">5</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/741accee-1e26-4d13-9ac5-03d1228761ba.pdf" target="_blank" rel="noopener">Lupin: Lupin Receives U.S. FDA Approval for Vortioxetine Tablets in the United States.</a>
+              <p class='card-summary'>Category: Company Update | Sub: Press Release / Media Release | BSE Code: 500257</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=533407" target="_blank" rel="noopener">True Green Bio Energy Ltd: The Board of Directors of the Company at their Board Meeting held on today, Monday, 21st December, 2026 has inter-alia considered and approved the decision to keep the Company''s proposed ....</a>
+              <p class='card-summary'>BSE Code: 533407</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=524602" target="_blank" rel="noopener">Bandaram Pharma Packtech Ltd: Outcome of board meeting held on 21.12.2026</a>
+              <p class='card-summary'>BSE Code: 524602</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=531146" target="_blank" rel="noopener">Medicamen Biotech Ltd-$: This is to inform you that the Board of Directors of the Company at their meeting held on today, i.e., Monday, December 21, 2026, has considered and approved the Incorporation of Wholly ....</a>
+              <p class='card-summary'>BSE Code: 531146</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=533333" target="_blank" rel="noopener">Fineotex Chemical Ltd: Fineotex Chemical Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 23/12/2026 ,inter alia, to consider and approve the Increase in Authorised ....</a>
+              <p class='card-summary'>BSE Code: 533333</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Results___Financials">
+          <h2>💰 Results & Financials <span class="count">8</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/aurobindo-pharma-subsidiary-to-acquire-70-stake-in-lightning-intermediate/" target="_blank" rel="noopener">Aurobindo Pharma subsidiary to acquire 70% stake in Lightning Intermediate</a>
+              <p class='card-summary'>The acquisition is expected to add a VMS platform with combined revenues exceeding USD 120 million and generate EPS accretion of approximately ₹2.8 per share from Year 1. The post Aurobindo Pharma subsidiary to acquire 70% stake in Lightning Intermediate appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/jetsynthesys-listing-24-months-expects-revenue-to-double-in-fy27-11797584816252.html" target="_blank" rel="noopener">JetSynthesys looks to list in 24 months, expects revenue to double in FY27</a>
+              <p class='card-summary'>The Sachin Tendulkar-backed company is building a business across mobile games, esports, regional music and live events; eyes public listing in 18-24 months</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms" target="_blank" rel="noopener">Groww among 5 stocks showing White Marubozu Pattern</a>
+              <p class='card-summary'>Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the candlestick pattern.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms" target="_blank" rel="noopener">Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?</a>
+              <p class='card-summary'>Nirmal Bang remains bullish on six stocks across banking, consumer goods, electronics, metals, rental services and pharmaceuticals, citing earnings growth, strong business fundamentals and structural opportunities, with potential upside of up to 36%.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/employees-of-cash-trapped-spicejet-to-protest-in-gurugram-today-issue-not-limited-to-delayed-salaries-11797822583777.html" target="_blank" rel="noopener">Employees of cash-trapped SpiceJet to protest in Gurugram today: ‘Issue not limited to delayed salaries’</a>
+              <p class='card-summary'>Some SpiceJet employees reportedly alleged unpaid gratuity and staggered payments as low as ₹5,000. A few claimed that furloughs reduced their monthly earnings.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/from-wastewater-to-the-arctic-tracking-pharma-pollution/" target="_blank" rel="noopener">From wastewater to the Arctic: Tracking pharma pollution</a>
+              <p class='card-summary'>What can Arctic waters reveal about pharma pollution? Dr Manoj P Rayaroth, Assistant Professor, GITAM (Deemed to be University), Vizag, is investigating emerging contaminants in environments ranging from Visakhapatnam's coastline to the fjords and glacier meltwaters of Svalbard. He discusses the mov</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/economy/army-needs-rs-7-000-crore-more-for-stores-inside-defences-rs-13-673-crore-extra-ask-12493702#publisher=newsstand" target="_blank" rel="noopener">Army Needs Rs 7,000 Crore More For Stores: Inside Defence's Rs 13,673 Crore Extra Ask</a>
+              <p class='card-summary'>The Defence Services (Revenue) grant seeks Rs 13,673.4 crore in net cash outgo, with Rs 7,300 crore for Army, Rs 3,503.41 crore for Navy, Rs 2,530 crore for Airforce, Rs 321.99 crore.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FucmJYOEU5YUw5S19LUzl1aXh2OUNfTXJGWHFfYzJkcFo1MWVRbVBnd05GM1VKM0U2NU1CU05vSU9vSF9jeVhxRldPQ1FZcEhjUWs1WHNGRW1rb2NrTXkzYW1zd0wydUxvUzF2WWdlWkVFYkNnUWxBUEhUQ2VjTHY2T2pvR1RuYXNaNzBGWTEzeS1MZEVDMlhhTXo2RC1SZjI3MHNaUVBMa2hWaTFCR2N2Ung3bVFTSWc?oc=5" target="_blank" rel="noopener">Aurobindo Pharma Q1 Results: Earnings call scheduled for Aug 6 - scanx.trade</a>
+              <p class='card-summary'>Aurobindo Pharma Q1 Results: Earnings call scheduled for Aug 6 &amp;nbsp;&amp;nbsp; scanx.trade</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Aurobindo</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Deals__M_A___Partnerships">
+          <h2>🤝 Deals, M&A & Partnerships <span class="count">6</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/our-aspiration-to-rebuild-spicejet-amid-operational-and-financial-woes-acquisition-offer-sparks-hope-among-employees-11797842890865.html" target="_blank" rel="noopener">‘Our aspiration to rebuild SpiceJet’: Amid operational and financial woes, acquisition offer sparks hope among employees</a>
+              <p class='card-summary'>Cow Group says it submitted a proposal to acquire SpiceJet and revive its finances and global operations. The announcement drew hope and scepticism on LinkedIn.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html" target="_blank" rel="noopener">Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report</a>
+              <p class='card-summary'>Lockheed Martin plans to establish C-130J Super Hercules production in India if it wins a ₹1 lakh crore Indian Air Force tender for 60 medium transport aircraft. The company is competing with Embraer, alongside Indian partners Tata Advanced Systems and Mahindra, respectively.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html" target="_blank" rel="noopener">GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm</a>
+              <p class='card-summary'>General Motors' defence arm lands a Raytheon deal to make Tomahawk missile components under a $22.9 billion US production contract.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html" target="_blank" rel="noopener">Government raises  ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal</a>
+              <p class='card-summary'>The Centre has mobilised more than 83% of its budgeted target of ₹80,000 crore for miscellaneous capital receipts in 2026-27</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/bsv-signs-agreement-with-immunoact-to-commercialise-car-t-therapy-in-the-philippines/" target="_blank" rel="noopener">BSV signs agreement with ImmunoACT to commercialise CAR-T therapy in the Philippines</a>
+              <p class='card-summary'>The agreement grants BSV exclusive rights to commercialise ImmunoACT’s talicabtagene autoleucel in the Philippines, subject to regulatory approvals. The post BSV signs agreement with ImmunoACT to commercialise CAR-T therapy in the Philippines appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMilwNBVV95cUxON2g0WlQ1bVRTY2V6WklzLVFrTUNTSmJ0MF9DM1lZMGk3QzltNDBoLTM2Q25OM0JEWUFvektCSWdJUHQ1UkhrZ1lQTHpkcmhuMVhtN2FCOGNLeERlRzBlNDR0NnRCVFNoZmJwUXcyV0sweWMxUmJJdXNVaTZ3UWhHcjNBTEF2N1RVcFpMNTBoM3pYdlc3NGZUX0p0VkppZDZuSTg4WVFyY1QyZGZZcDE5bGFTMUotbWVOSjNoMDV3bzBMQ01MSHREcV9ENGFEYk5mdHBQWE50QzE1Z09teHBxZ0s4YzY3VWhvcGV6YTFva1JkSlpDOGZWRzhwYU5oV1RpeU1BNmJ5RmhDWGVzNTJoVnoxN2wxemhZLWN6a3dmeXk0ZEMwOXdUSmZKYmQydTctbm5DcGhLOUUxSHZyaENQVk1iMmYtWUZadHY1UkNxd2tMYjVBMlkwekxQZDBlTGJFbmpXbmd3NWNGY05ZcTJCRVBsVFc5aWNXQWNrRGJiNHk3YWhvWWRvUGZ5OHpzaWRrcE5qVU1Od9IBnANBVV95cUxQVXo3aEZmWW9YMWU4WjVackEyb0ZjOUFIdk1qOTZSTE1vb3NfT1FMN2o4Y0Rpckg4dGRyTTc2ckJRU25lTUxud2oyRDA1MC0tT3JBSjl3YlRySUc4SERXcDJvSHZDaFhucWIxZzNfX3llVmhHY2dGc0U4aGRZZzN1MDh3Zmptd3ZxTGVPS3JvMWlyc0IybFppU19udXBsWmF6R0daaXZ2bWRNR3pTWWJHUkFYaXRKZ2cybWhrZDc3YmNwamVMLUNvNmdjWVZOODJ4YnFPMHFNUGd5UU1ia3ZyemxmV2Y2UGNiT2hIRGFUYnpaOFpvNFdJU19rMEFjMnJpcXFlcmhqWFhGaG1pOHI2SWZ4MnFkcEJ0Rm1mUGx0RTZYVldVTTJmemJmUnQ4MndOby0yQnpJUlhNdVRJc2dzbU5zWjJUaHMyT19qMHgzRGhlSW1hMEhfOThlNGY1NzYtZlV1eFc3RUg0WGlqVjN6RTZfSEw2YWtGT3VPeXJuUTVYb2htMThyRU8xN2NNcWFKM0ZzTnJjN1FqXzVs?oc=5" target="_blank" rel="noopener">India’s $68 billion M&amp;A boom fuels bright deals outlook for 2027 - The Economic Times</a>
+              <p class='card-summary'>India’s $68 billion M&amp;amp;A boom fuels bright deals outlook for 2027 &amp;nbsp;&amp;nbsp; The Economic Times</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - India Pharma M&amp;A</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Corporate_Actions">
+          <h2>💸 Corporate Actions <span class="count">3</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html" target="_blank" rel="noopener">Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake</a>
+              <p class='card-summary'>A proposed share buyback could give the SP Group cash for part of its Tata Sons holding, avoiding the slower capital-reduction route. The Tata Trusts may abstain, leaving more of the buyback available to the SP Group. The plan remains subject to approvals, negotiations and legal proceedings.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tata-sons-may-appoint-chandrasekaran-as-additional-director-amid-uncertainty-over-agm-as-december-31-deadline-looms-11797825778855.html" target="_blank" rel="noopener">Tata Sons may appoint Chandrasekaran as Additional Director amid uncertainty over AGM as December 31 deadline looms</a>
+              <p class='card-summary'>Tata Sons faces a 31 December deadline to hold its AGM, which was postponed after a lack of quorum linked to regulatory restrictions on the Sir Ratan Tata Trust. Without shareholder approval, N Chandrasekaran’s continued tenure as chairman could be affected.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/prime-focus-eyes-2-000-crore-equity-raise-as-forex-swings-swell-debt-11797746437953.html" target="_blank" rel="noopener">Prime Focus eyes  ₹2,000 crore equity raise as forex swings swell debt</a>
+              <p class='card-summary'>Prime Focus, the lead producer of Nitesh Tiwari’s two-part mythological epic Ramayana, is in discussions with Citigroup and ICICI Securities about a potential QIP.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Operations___Approvals">
+          <h2>🏭 Operations & Approvals <span class="count">8</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/puncture-guard-tyres-and-more-jk-tyre-plans-6-000-crore-investment-aims-to-expand-manufacturing-capacity-by-25-11797836843124.html" target="_blank" rel="noopener">Puncture guard tyres and more: JK Tyre plans  ₹6,000 crore investment, aims to expand manufacturing capacity by 25%</a>
+              <p class='card-summary'>JK Tyre plans to invest nearly ₹6,000 crore over three years to expand capacity by about 25%, targeting growing automotive demand, premium and electric-vehicle tyres, and exports.&amp;amp;nbsp;</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/pc-jeweller-s-rs-750-crore-bet-what-is-its-expansion-plan-as-it-releases-first-tranche-of-rs-400-crore-11797829320160.html" target="_blank" rel="noopener">PC Jeweller’s  ₹750 crore bet: What is its expansion plan after releasing first tranche of  ₹400 crore?</a>
+              <p class='card-summary'>The ₹400 crore investment, made via zero-coupon optionally convertible debentures, is the first part of a planned ₹750 crore push into lightweight gold, demi-fine and lab-grown diamond jewellery.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/spacex-aborts-starship-s-first-ever-tower-catch-attempt-launch-elon-musk-blames-several-issues-11797815120380.html" target="_blank" rel="noopener">SpaceX aborts Starship’s first-ever ‘tower-catch’ attempt launch, Elon Musk blames ‘several issues’</a>
+              <p class='card-summary'>SpaceX postponed Starship’s 16th flight test after a significant leak in ground equipment halted fueling. The company cited other launchpad issues, nearby ships and cloudy weather, and said it would try again Monday after repairs, weather permitting.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html" target="_blank" rel="noopener">JK Tyre's big  ₹6,000 crore bet: Production capacity to rise 25% as EV and export plans take shape</a>
+              <p class='card-summary'>JK Tyre plans ₹6,000 crore investment over three years to boost production by 25%, expand EV offerings and grow exports across global markets.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html" target="_blank" rel="noopener">Vedanta's Anil Agarwal plans  ₹1 lakh crore investment in Bihar, pitches for state's own IPL team</a>
+              <p class='card-summary'>The proposed manufacturing facility in the Bhagalpur-Buxar region could produce hundreds of products across aluminium, copper, zinc and silver sectors</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/alembic-pharma-receives-usfda-final-approval-for-vortioxetine-tablets/" target="_blank" rel="noopener">Alembic Pharma receives USFDA final approval for Vortioxetine tablets</a>
+              <p class='card-summary'>The approval covers four strengths of Vortioxetine Hydrobromide Tablets, indicated for the treatment of major depressive disorder in adults. The post Alembic Pharma receives USFDA final approval for Vortioxetine tablets appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/the-transition-from-volume-to-value-creation-is-essential-for-goas-pharmaceutical-industry/" target="_blank" rel="noopener">The transition from volume to value creation is essential for Goa’s pharmaceutical industry</a>
+              <p class='card-summary'>Dr Praveen Khullar, Executive Director, VerGo Pharma Research Laboratories, discusses Goa’s CDMO landscape, export market opportunities, complex manufacturing and the role of technology transfers in strengthening the state’s pharma industry, in an exclusive conversation with Neha Aathavale. The post</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/beyond-capacity-why-manufacturing-capability-will-define-the-next-era-of-pharma-excipients/" target="_blank" rel="noopener">Beyond capacity: Why manufacturing capability will define the next era of pharma excipients?</a>
+              <p class='card-summary'>Awanindra Kumar Singh, Head of Manufacturing, Sigachi Industries Limited, discusses the evolving role of excipients, India’s global competitiveness, engineered excipient technologies, operational excellence and the changing demands of pharmaceutical manufacturing in an exclusive conversation with La</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Analyst___Brokerage_Calls">
+          <h2>📉 Analyst & Brokerage Calls <span class="count">7</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms" target="_blank" rel="noopener">Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027</a>
+              <p class='card-summary'>Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms" target="_blank" rel="noopener">Rajiv Jain’s GQG faces test of conviction after $41 billion exodus</a>
+              <p class='card-summary'>GQG Partners co-founder Rajiv Jain is holding his bullish AI positions after a year in which he first shunned tech stocks as they soared, then bought heavily over the summer ahead of a sharp selloff.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/who-was-nathan-allman-the-32-year-old-crypto-billionaire-whose-demise-sparked-a-1-billion-inheritance-battle-11797830895888.html" target="_blank" rel="noopener">Who was Nathan Allman? The 32-year-old crypto billionaire whose demise sparked a $1 billion inheritance battle</a>
+              <p class='card-summary'>Nathan Allman graduated from Brown University before joining Goldman Sachs, where he worked on the bank’s digital assets team. In 2021, he founded Ondo Finance, where he was the CEO, sole director and controlling shareholder. He had no children and was single.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/new-world-sells-28-million-penthouses-in-hong-kong-luxury-boom-11797813204478.html" target="_blank" rel="noopener">New World Sells $28 Million Penthouses in Hong Kong Luxury Boom</a>
+              <p class='card-summary'>New World Development Co. sold two luxury penthouses in Hong Kong for a combined HK$218 million ($27.8 million) on the first day of sales at a new project, as purchases in the high-end home market accelerate.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html" target="_blank" rel="noopener">Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder</a>
+              <p class='card-summary'>Rapido’s food delivery platform Ownly will charge customers distance-based delivery fees to cover logistics costs, while maintaining zero commissions for restaurants. Operating in 8 cities, the platform is focused on scaling in existing markets, backed by a $240–250 mn fundraise earlier this year.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-20</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/from-analytical-development-to-regulatory-cmc-strategy/" target="_blank" rel="noopener">From analytical development to regulatory CMC strategy</a>
+              <p class='card-summary'>Anil Dudam, Regulatory Affairs CMC Expert, explains why integrating regulatory CMC strategy early into analytical and product development is critical to building a coherent quality dossier, strengthening regulatory submissions and managing product lifecycle changes, particularly for Indian pharma co</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/ritesh-agarwal-wants-to-revive-a-dhirubhai-ambani-tradition-for-oyo-shareholders-12493877#publisher=newsstand" target="_blank" rel="noopener">Ritesh Agarwal Wants To Revive A Dhirubhai Ambani Tradition For OYO Shareholders</a>
+              <p class='card-summary'>Ritesh Agarwal, CEO and founder of PRISM (formerly Oravel Stays Ltd), parent firm of OYO</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Industry___Policy_News">
+          <h2>📰 Industry & Policy News <span class="count">7</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms" target="_blank" rel="noopener">Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms" target="_blank" rel="noopener">Positive Trend: BSE among 6 stocks that closed above VWAP</a>
+              <p class='card-summary'>Six Nifty500 stocks closed over 2% above their respective Volume-Weighted Average Prices (VWAPs) on December 21, according to StockEdge's technical scan data, signalling positive price action.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms" target="_blank" rel="noopener">Stock Market Highlights: Sensex settles 377 pts lower post CAS, Nifty below 25,600</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/temasekbacked-upgrad-enters-venture-investing-to-add-a-new-growth-engine-11797747816336.html" target="_blank" rel="noopener">UpGrad enters venture street, and its first stop is Lymph Labs</a>
+              <p class='card-summary'>UpGrad is expanding into venture investments with a ₹38 crore commitment to Lymph Labs. The edtech firm plans to back or build businesses in healthcare, AI and career development, while pursuing an integrated model across education, skills and career outcomes ahead of a potential IPO.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html" target="_blank" rel="noopener">Microsoft CEO Satya Nadella takes aim at AI labs pricing for cyber defense</a>
+              <p class='card-summary'>Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-falls-over-200-points-nifty-50-near-25-150-titan-tanks-5-caplin-point-8-12492291#publisher=newsstand" target="_blank" rel="noopener">Stock Market Highlights: Sensex Settles 370 Points Lower; Nifty Closes Above 25,560; Dr. Reddy's, Cipla Drag Most</a>
+              <p class='card-summary'>Dr. Reddy's Laboratories, InterGlobe Aviation Ltd., and Max Healthcare Institute Ltd. were some of the top laggards in the early minutes of trade.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/economy/will-the-centre-waive-farmers-loans-finance-ministry-gives-a-clear-answer-in-parliament-12493898#publisher=newsstand" target="_blank" rel="noopener">Will The Centre Waive Farmers' Loans? Finance Ministry Gives A Clear Answer In Parliament</a>
+              <p class='card-summary'>The ministry's response makes a distinction between restructuring stressed loans and waiving them.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-21</span>
+              </div>
+            </div></div>
+        </div>
+</div>
+<footer>
+  Auto-generated by india-pharma-digest &nbsp;·&nbsp;
+  2026-12-21 11:29 UTC &nbsp;·&nbsp;
+  Data: Yahoo Finance, BSE, NSE, Economic Times, Moneycontrol
+</footer>
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    var el  = document.getElementById(id);
+    var btn = document.getElementById('btn-' + id);
+    if (el)  el.style.display  = 'block';
+    if (btn) btn.classList.add('active');
+    // Scroll tab button into view
+    if (btn) btn.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  }
+  document.addEventListener('DOMContentLoaded', function() { showTab('tab_stocks'); });
+</script>
+</body>
+</html>
