@@ -1,8 +1,8 @@
-# 🏥 India Pharma Investor Digest — 2026-12-24
+# 🏥 India Pharma Investor Digest — 2026-12-25
 
-> 48 items · 2026-12-24 18:20 UTC
+> 41 items · 2026-12-25 11:21 UTC
 
-## 📊 BSE / NSE Filings (14)
+## 📊 BSE / NSE Filings (12)
 
 ### [Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/3703ff36-7248-4a96-bd4a-52b0b19acba0.pdf)
 Category: Company Update | Sub: Change in Management | BSE Code: 500124
@@ -19,30 +19,20 @@ Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 52
 
 **Source:** BSE Filing  **Date:** 2026-12-24
 
-### [Aurobindo Pharma: Submission of Scrutinizer Report and voting Results for the Postal Ballot.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b2409502-04da-4008-84ab-5b40c3053fb2.pdf)
-Category: AGM/EGM | Sub: Postal Ballot | BSE Code: 524804
-
-**Source:** BSE Filing  **Date:** 2026-12-23
-
-### [Abbott India: Disclosure under Regulation 30 of SEBI ( Listing Obligations and Disclosure Requirements) Regulations 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/151476e9-342d-413d-a687-a26c571ee120.pdf)
-Category: Company Update | Sub: General | BSE Code: 500680
-
-**Source:** BSE Filing  **Date:** 2026-12-23
-
 ### [Alkem Laboratories: Pursuant to Regulation 30 read with Clause 20 of Para A of Part A of Schedule III of the SEBI Listing Regulations, 2015, this is to inform you that the Company has received an Order from ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/fdf72694-c4cb-4fd2-8e29-aaf41d778a16.pdf)
 Category: Company Update | Sub: General | BSE Code: 500825
 
 **Source:** BSE Filing  **Date:** 2026-12-24
 
+### [Sanofi India: An order has been passed under Section 73 and 122 of the Central Goods & Services Tax Act, 2017 and Integrated Goods & Services Tax Act, 2017, imposing penalty.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/2323884a-bafe-4f80-b80f-8e7092d0ff25.pdf)
+Category: Company Update | Sub: General | BSE Code: 500820
+
+**Source:** BSE Filing  **Date:** 2026-12-25
+
 ### [Sanofi India: This is to inform that SEBI vide its Circular dated 30th January 2026 has decided to open special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/46154d9a-fdc2-4e48-80d4-1144583deef9.pdf)
 Category: Company Update | Sub: Newspaper Publication | BSE Code: 500820
 
 **Source:** BSE Filing  **Date:** 2026-12-24
-
-### [Gland Pharma: Rossari Biotech Limited has informed the Exchange regarding the Trading Window Closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/91876acc-45e0-47db-bf37-a5b52d6ac44a.pdf)
-Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 543213
-
-**Source:** BSE Filing  **Date:** 2026-12-23
 
 ### [FDC Limited: Intimation  enclosed herewith](https://www.bseindia.com/xml-data/corpfiling/AttachLive/303b6aca-b606-435a-a456-9d70f0c70815.pdf)
 Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 524230
@@ -54,10 +44,10 @@ Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 52
 
 **Source:** BSE Filing  **Date:** 2026-12-24
 
-### [Sequent Scientific: Recommended of TOR ( Bhadrsahi Mines)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b6a47978-635b-49da-8ff4-3d1ea24b8c5f.pdf)
-Category: Company Update | Sub: General | BSE Code: 590086
+### [Marksans Pharma: Intimation of Closure of Trading window](https://www.bseindia.com/xml-data/corpfiling/AttachLive/a5cfd517-75c0-4791-a12c-8a2cb51a0b87.pdf)
+Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 524208
 
-**Source:** BSE Filing  **Date:** 2026-12-23
+**Source:** BSE Filing  **Date:** 2026-12-25
 
 ### [Marksans Pharma: Disclosure under Regulation 30(13) of the Securities and Exchange Board of India (LODR) Regulations, 2015 is attached.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/94795cff-395c-4114-b181-d0acc3d405f5.pdf)
 Category: Company Update | Sub: Award of Order / Receipt of Order | BSE Code: 524208
@@ -76,7 +66,12 @@ BSE Code: 545081
 
 ---
 
-## 💰 Results & Financials (5)
+## 💰 Results & Financials (6)
+
+### [TCS, TPG step up data centre bet with fresh  ₹850 crore investment](https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html)
+The fresh infusion comes as the country’s largest IT services firm plans to double down on data centres to provide AI infrastructure, amid the rise of AI tools eating into its tech services revenue.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-25
 
 ### [Godrej Foods likely to outpace 5-year growth plan as consumer business takes off](https://www.livemint.com/companies/godrej-foods-likely-to-outpace-5-year-growth-plan-as-consumer-business-takes-off-11798095249445.html)
 Branded chicken and frozen snacks are helping Godrej Foods pull ahead of its five-year growth targets. With consumer sales growing nearly 50% in the September quarter, the company expects to achieve its target of generating 60-70% of revenue from its B2C business ahead of schedule.
@@ -88,20 +83,20 @@ Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, w
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-24
 
-### [Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential](https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms)
-Emkay sees room for improvement in Indian equities, citing earnings, valuations, corporate and banking balance sheets, and foreign inflows. Its preferred stocks include HDFC Bank, Axis Bank, State Bank of India, Eternal, SBI Funds Management, Vedanta Aluminium Metal, L&amp;T, Adani Ports, Jindal Steel, Eicher Motors and Britannia Industries. Price targets reflect earnings, capacity plans, market conditions and valuations; themes include credit growth, quick commerce, infrastructure, metals and c
+### [EFC does not support new NIPERs, recommends strengthening seven existing institutes](https://www.expresspharma.in/efc-does-not-support-new-nipers-recommends-strengthening-seven-existing-institutes/)
+Proposal for a NIPER at Nagpur was considered in EFC meetings held in 2018 and 2021, says Anupriya Patel in Rajya Sabha The post EFC does not support new NIPERs, recommends strengthening seven existing institutes appeared first on Express Pharma .
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
+**Source:** Express Pharma  **Date:** 2026-12-25
 
-### [Eternal among 3 stocks flashing White Marubozu pattern](https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms)
-The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow.
+### [Jan Aushadhi medicines undergo 100% batch testing before distribution](https://www.expresspharma.in/jan-aushadhi-medicines-undergo-100-batch-testing-before-distribution/)
+WHO-GMP certified plants, NABL-accredited laboratories and post-market surveillance form part of the quality control mechanisms at Jan Aushadhi Kendras, says Anupriya Patel The post Jan Aushadhi medicines undergo 100% batch testing before distribution appeared first on Express Pharma .
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
+**Source:** Express Pharma  **Date:** 2026-12-25
 
-### [Harsh Goenka Applauds Bengaluru Hospital's 'Work From Hospital' Concept, Calls It 'Empathy Meeting Innovation'](https://www.ndtvprofit.com/trending/harsh-goenka-applauds-bengaluru-hospitals-work-from-hospital-concept-calls-it-empathy-meeting-innovation-12509996#publisher=newsstand)
-While several social media users welcomed the initiative, others questioned whether it reflected the growing pressure on employees to remain available for work even during family medical emergencies.
+### [Kochi forum discusses investment opportunities under PLI-MD 2.0](https://www.expresspharma.in/kochi-forum-discusses-investment-opportunities-under-pli-md-2-0/)
+Organised by the Department of Pharmaceuticals with FICCI and KMDIA, the forum brought together over 60 industry leaders to discuss localisation, exports and implementation pathways under the scheme The post Kochi forum discusses investment opportunities under PLI-MD 2.0 appeared first on Express Pharma .
 
-**Source:** NDTV Profit  **Date:** 2026-12-24
+**Source:** Express Pharma  **Date:** 2026-12-25
 
 ---
 
@@ -112,13 +107,18 @@ The Securities and Exchange Board of India (Sebi) has proposed expanding automat
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-24
 
-### [Certus Capital looks beyond real estate to tap India’s corporate credit gap](https://www.livemint.com/companies/news/certus-capital-looks-beyond-real-estate-to-tap-india-corporate-credit-gap-11798086770823.html)
-The firm is targeting ₹50-150 crore deals in financial services and operating companies, offering working capital, acquisition financing and bridge loans to businesses underserved by banks and the bond market.
+### [Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say?](https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html)
+Aditya Birla Group has completed its ₹17,200-crore acquisition of Sprng Energy from Shell, raising its combined renewable energy capacity to about 9.3 GWp. The group plans to expand its portfolio beyond 20 GWp in the coming years.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-24
+**Source:** Mint - Pharma  **Date:** 2026-12-25
 
-### [Naveen Jindal bids for Romanian mill in third hunt for European steel bargain](https://www.livemint.com/companies/naveen-jindal-bids-for-romanian-mill-in-third-hunt-for-european-steel-bargain-11798029770466.html)
-Jindal's offer includes an acquisition price of at least €200 million, another €200 million in working capital to restart the bankrupt steel mill, and an investment of €300 million over the coming two years, according to local Romanian media reports.&amp;nbsp;
+### [Budget 2027: 10 expectations for the Indian economy and capital markets](https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms)
+India’s growth story needs a broader push. Ahead of the Union Budget, this article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate and make trade agreements more effective. From sustaining public capex and easing regulatory hurdles to boosting FTA utilisation, the proposals aim to attract investment, support innovation and strengthen India’s long-term growth potential.
+
+**Source:** Economic Times - Markets  **Date:** 2026-12-25
+
+### [Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal](https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html)
+Charter Communications Inc. sued the Los Angeles Lakers seeking a court order that it isn’t required to broadcast the team’s games, marking the latest salvo in the dispute between the NBA franchise and the cable company.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-24
 
@@ -127,57 +127,48 @@ The latest investment represents a strategic move by Eicher into the commercial 
 
 **Source:** Mint - Pharma  **Date:** 2026-12-24
 
-### [Lessons from Barbarians at the Gate: How media framing and public backlash influence companies](https://www.livemint.com/companies/lessons-from-barbarians-at-the-gate-how-media-framing-and-public-backlash-influence-companies-11798103702447.html)
-The RJR Nabisco buyout battle showed how public perception can shape corporate decisions. Ross Johnson’s lucrative management agreement fueled a story of greed, damaging his reputation and prompting concessions.
+### [Prince Harry's $60 Million Fortune Could Face UK Tax Scrutiny After Return: Report](https://www.ndtvprofit.com/world/prince-harrys-60-million-fortune-could-face-uk-tax-scrutiny-after-return-report-12511885#publisher=newsstand)
+The couple are reportedly worth $60 million and had signed a five-year Netflix deal valued at $100 million.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [Luxury Needs to Shrink or Die in New China](https://www.livemint.com/companies/luxuryneeds-to-shrink-or-die-in-new-china-11798050902343.html)
-Louis Vuitton opened its biggest global flagship store this month in Hong Kong in an effort to woo back reluctant Chinese shoppers. With a cafe, chocolate shop and exhibition set over an acre in a glitzy shopping mall, the French luxury house is betting that offering big, memorable experiences will entice customers to reopen their wallets.While this approach — popularized in Shanghai last year by The Louis, an enormous ship-shaped emporium, can generate lots of attention on social media, specta
-
-**Source:** Mint - Pharma  **Date:** 2026-12-23
+**Source:** NDTV Profit  **Date:** 2026-12-25
 
 ---
 
-## 💸 Corporate Actions (1)
+## 🏭 Operations & Approvals (6)
 
-### [How much does Nvidia pay? Software engineers can earn up to  ₹4 crore, while VP of legal salary reaches  ₹6 crore](https://www.livemint.com/companies/news/how-much-does-nvidia-pay-software-engineers-can-earn-up-to-rs-4-crore-while-vp-of-legal-salary-reaches-rs-6-crore-11798075456509.html)
-Nvidia's US salary filings show base pay of up to $661,250 ( ₹6.1 crore) for a vice president of legal, $575,000 ( ₹5.3 crore) for a senior software director and $431,250 ( ₹4 crore) for software engineers and researchers. The figures exclude stock awards and bonuses.
+### [Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO](https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html)
+Flipkart’s expansion in quick commerce comes as it battles entrenched rivals Eternal and Swiggy in India’s crowded 10-minute delivery market
 
-**Source:** Mint - Pharma  **Date:** 2026-12-24
+**Source:** Mint - Pharma  **Date:** 2026-12-25
 
----
+### [Why Micro Center asked Nvidia Vice President Sunny Madra to sign no-export pledge while buying graphic card](https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html)
+At the centre of Nvidia Vice President Sunny Madra's X post is GeForce RTX5090, which Nvidia calls “the most powerful GeForce GPU ever made.” It can also tackle the most advanced models and most challenging creative workloads with unprecedented AI horsepower.
 
-## 🏭 Operations & Approvals (5)
+**Source:** Mint - Pharma  **Date:** 2026-12-25
+
+### [Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility](https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html)
+In a regulatory filing on December 22, Maruti Suzuki India said, “Based on the current assessment, the impact on Company's production volume for FY 2026-27 is estimated to be a maximum of approximately 35,000 units.”
+
+**Source:** Mint - Pharma  **Date:** 2026-12-25
 
 ### [Murugan Idli opens its first Delhi outlet: What is restaurant bringing to national capital from Madurai? Check location](https://www.livemint.com/companies/news/murugan-idli-opens-its-first-delhi-outlet-what-is-restaurant-bringing-to-national-capital-from-madurai-check-location-11798124626124.html)
 Madurai-based Murugan Idli has opened its first Delhi outlet in Karol Bagh, serving traditional Tamil dishes in a quick-service format. The launch takes the chain’s network to 22 restaurants, including 18 in India and four overseas.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-24
 
-### [From MBA classroom to global markets: How Pranjal Agrawal is taking Indian handicrafts overseas](https://www.livemint.com/companies/people/from-mba-classroom-to-global-markets-how-pranjal-agrawal-is-taking-indian-handicrafts-overseas-11798079624697.html)
-A ₹500 handicraft from Jaipur can sell for up to ₹4,000 overseas. Pranjal Agrawal spotted an opportunity in the price gap and launched Solomon Bharat, a venture connecting Indian artisans with international retailers and D2C brands.
+### [Fertin Pharma India’s R&D centre receives My Green Lab certification](https://www.expresspharma.in/fertin-pharma-indias-rd-centre-receives-my-green-lab-certification/)
+The Rabale-based facility achieves the highest GREEN level certification for its practices in energy efficiency, water conservation, waste management and resource utilisation The post Fertin Pharma India’s R&#038;D centre receives My Green Lab certification appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-24
+**Source:** Express Pharma  **Date:** 2026-12-25
 
-### [Lupin’s Denosumab biosimilar receives PMDA approval in Japan](https://www.expresspharma.in/lupins-denosumab-biosimilar-receives-pmda-approval-in-japan/)
-I’rom Group secures marketing approval for Denosumab 60 mg subcutaneous injection, expanding Lupin’s biosimilar presence in Japan The post Lupin’s Denosumab biosimilar receives PMDA approval in Japan appeared first on Express Pharma .
+### [It's A Girl! Ahaan Panday's Sister Alanna Welcomes Second Child With Ivor McCray, Shares First Glimpse](https://www.ndtvprofit.com/entertainment/its-a-girl-ahaan-pandays-sister-alanna-welcomes-second-child-with-ivor-mccray-shares-first-glimpse-12511756#publisher=newsstand)
+Alanna shares first glimpse of their newborn.
 
-**Source:** Express Pharma  **Date:** 2026-12-24
-
-### [Akums Pharma secures EAEU GMP certification for nutraceutical unit](https://www.expresspharma.in/akums-pharma-secures-eaeu-gmp-certification-for-nutraceutical-unit/)
-Maxcure Nutravedics' approval is set to support the company's expansion across Russia and other Eurasian Economic Union markets The post Akums Pharma secures EAEU GMP certification for nutraceutical unit appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-24
-
-### [Sundaram-Clayton Director Quits, Says Promoter Rift Diverted MD Lakshmi Venu's Focus](https://www.ndtvprofit.com/business/sundaram-clayton-director-r-anandakrishnan-quits-says-promoter-rift-diverted-md-lakshmi-venus-focus-12510104#publisher=newsstand)
-Anandakrishnan also pointed to the departure of "several capable key managerial personnel and members of senior management" in recent months.
-
-**Source:** NDTV Profit  **Date:** 2026-12-24
+**Source:** NDTV Profit  **Date:** 2026-12-25
 
 ---
 
-## 📉 Analyst & Brokerage Calls (5)
+## 📉 Analyst & Brokerage Calls (4)
 
 ### [Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know](https://www.livemint.com/companies/news/shoffr-boardroom-battle-ev-cab-startup-co-founder-moves-nclt-alleges-financial-lapses-what-we-know-11798131942333.html)
 Co-founder Pranath Sisodiya has filed a petition before the NCLT, alleging that the company's affairs were being conducted in a manner that undermined his interests as a shareholder and was detrimental to the entity.
@@ -194,60 +185,27 @@ US President Donald Trump praised Air India for buying Boeing aircraft after the
 
 **Source:** Mint - Pharma  **Date:** 2026-12-24
 
-### [For Tata Group's biggest philanthropic backer, some relief is on way](https://www.livemint.com/companies/tata-groups-biggest-philanthropic-backer-some-relief-tata-sons-tata-trusts-noel-chandra-11798029376384.html)
-Maharashtra’s proposed amendment would let trustees at some trusts appoint or reappoint members by majority vote, potentially easing operations at Sir Dorabji Tata Trust, a major Tata Sons shareholder.&amp;nbsp;
+### [Hero MotoCorp, Maruti Suzuki, M&M, Tata Motors: Auto Sales Surge 19% In December, But Rural Demand Remains A Concern, Say Analysts](https://www.ndtvprofit.com/markets/december-auto-sales-hero-motocorp-maruti-suzuki-m-m-tata-motors-auto-sales-surge-19-percent-in-december-but-rural-demand-remains-a-concern-say-analyst-12511334#publisher=newsstand)
+Auto sales December
 
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent — Ask Profit](https://www.ndtvprofit.com/markets/buy-sell-or-hold-aster-dm-havells-tata-steel-indian-overseas-bank-lenskart-trent-ask-profit-12510005#publisher=newsstand)
-Market experts shared buy, sell and hold recommendations for an array of stocks.
-
-**Source:** NDTV Profit  **Date:** 2026-12-24
+**Source:** NDTV Profit  **Date:** 2026-12-25
 
 ---
 
-## 📰 Industry & Policy News (12)
+## 📰 Industry & Policy News (7)
 
-### [Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month](https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms)
-Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer among the four, falling nearly 10% over the past month.
+### [Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details](https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms)
+The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
+**Source:** Economic Times - Markets  **Date:** 2026-12-25
 
-### [Positive Breakout: These 4 stocks closed above their 200-DMAs](https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137001494.cms)
-Four Nifty500 stocks, including SJVN, Capri Global Capital, TD Power Systems and eClerx Services, gained over 3% and closed above their respective 200-day moving averages (DMA) on December 23, 2026, according to StockEdge technical scan data. The 200-DMA is a key indicator used by traders to assess a stock's long-term trend.
+### [Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000 federal grant](https://www.livemint.com/companies/news/does-your-child-qualify-for-free-anthropic-share-check-trump-account-eligibility-birth-years-and-1-000-federal-grant-11798171723611.html)
+Anthropic co-founder Tom Brown and his wife plan to donate nearly 20 million shares for US children born from 2022 through 2026, distributed through Trump Accounts.&amp;nbsp;
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
-
-### [Nilesh Shah flags need for a wider investment playbook for 2027](https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms)
-As markets approach 2027, investors are widening portfolios amid changing interest rates, fiscal support and rapid AI adoption. Credit AIFs can offer income and downside protection through contract-based financing tied to corporate cash flows. REITs, InvITs and international funds add distributions and diversification beyond Indian equities. Specialised Investment Funds support long and short strategies, while disciplined valuations and asset allocation help manage geopolitical and borrowing-cos
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
-
-### [Stock Market Highlights: Sensex settles 786 pts lower post CAS, Nifty below 25,300; TechM, BEL drop 3% each](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-24
+**Source:** Mint - Pharma  **Date:** 2026-12-25
 
 ### [Nuclear fusion startup Pranos in early talks with Premji Invest, Paytm founder's family office to raise  ₹100 crore](https://www.livemint.com/companies/start-ups/nuclear-fusion-startup-pranos-in-early-talks-with-premji-invest-vss-family-office-to-raise-100-crore-11798099577241.html)
 The Bengaluru startup is seeking capital to move from a small, experimental machine to a larger one designed to achieve fusion, a technology that’s still years away from commercial power.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [Larry Ellison loses $86 billion in a year: Why Oracle billionaire’s fortune plunged in 2026](https://www.livemint.com/companies/news/larry-ellison-loses-86-billion-in-a-year-why-oracle-billionaire-s-fortune-plunged-in-2026-11798108658094.html)
-Larry Ellison lost an estimated $86 billion in 2026 as Oracle shares plunged 40% amid concerns over AI spending, rising debt and its dependence on OpenAI. His fortune fell from a peak of over $400 billion in 2025 to $159 billion.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes](https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html)
-The decision follows pressure from affected carriers, which had threatened diplomatic escalation and retaliatory action against Indian airlines. Mumbai airport’s Terminal 1 will now be redeveloped in phases.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [Hocco raises  ₹460 crore from Sofina: How it plans to expand manufacturing, distribution and cold chain network](https://www.livemint.com/companies/news/hocco-raises-rs-460-crore-from-sofina-how-it-plans-to-expand-manufacturing-distribution-and-cold-chain-network-11798100598604.html)
-Ahmedabad-based Hocco has raised ₹460 crore from Belgian investor Sofina, including ₹290 crore in fresh capital, to expand manufacturing, distribution and cold chain infrastructure as it targets a pan-India presence by 2028.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-24
-
-### [PE firms line up $1-billion-plus funds to ramp up India bets](https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html)
-In the first 11 months of 2026, there were seven billion-dollar-plus fundraises in India that collectively raised $20 billion compared with $5.9 billion across four funds in the same period last year, according to EY data.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-24
 
@@ -261,9 +219,14 @@ Dr. Reddy's CEO Erez Israeli to leave effective March 31, 2027 &nbsp;&nbsp; Mult
 
 **Source:** GNews - Dr Reddys  **Date:** 2026-12-24
 
-### [AI Agents Find Love? OpenAI Shares Pictures Of Virtual Wedding Organised By 17 Bots](https://www.ndtvprofit.com/technology/ai-agents-find-love-openai-shares-pictures-of-virtual-wedding-organised-by-17-bots-12510109#publisher=newsstand)
-The agents exchanged vows, composed a Chinese-language opera and invited OpenAI employees to their virtual wedding.
+### [Want Better AI Results? Google Shares 70 Prompts Worth Trying](https://www.ndtvprofit.com/technology/want-better-ai-results-google-shares-70-prompts-worth-trying-12511823#publisher=newsstand)
+Google has shared 70 useful tips and prompts for 2026 covering Gemini, Google Search, Chrome, Maps, Workspace, AI-powered apps, travel and online safety.
 
-**Source:** NDTV Profit  **Date:** 2026-12-24
+**Source:** NDTV Profit  **Date:** 2026-12-25
+
+### [Grasim Industries Approves Rs 1,380 Crore NCD Issue To Asian Development Bank](https://www.ndtvprofit.com/business/grasim-industries-approves-rs-1-380-crore-ncd-issue-to-asian-development-bank-12511393#publisher=newsstand)
+NCDs to be privately placed with the Asian Development Bank.
+
+**Source:** NDTV Profit  **Date:** 2026-12-25
 
 ---
