@@ -1,8 +1,8 @@
 # 🏥 India Pharma Investor Digest — 2026-12-28
 
-> 43 items · 2026-12-28 12:48 UTC
+> 42 items · 2026-12-28 22:01 UTC
 
-## 📊 BSE / NSE Filings (7)
+## 📊 BSE / NSE Filings (8)
 
 ### [Aurobindo Pharma: Intimation of completion of transfer of ownership of Auro Pharma LLC, Russia from Auro Active Pharma Private Limited to Auropharm Overseas Limited, wholly owned subsidiaries of the Company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff7403d1-561c-4050-a060-4333b2e96401.pdf)
 Category: Company Update | Sub: Acquisition | BSE Code: 524804
@@ -24,6 +24,11 @@ Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 50
 
 **Source:** BSE Filing  **Date:** 2026-12-28
 
+### [Alkem Laboratories: Update on Change of Registrar to an Issue and Share Transfer Agent (''RTA'') of the Company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/a370c92d-43e8-401a-984e-df7c76273a41.pdf)
+Category: Company Update | Sub: Allotment of Warrants | BSE Code: 500825
+
+**Source:** BSE Filing  **Date:** 2026-12-28
+
 ### [Wockhardt: Closure of trading window for the Quarter ending on 31st December, 2026.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/244c287e-9826-4956-9137-d7ad8c6d2e28.pdf)
 Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 524752
 
@@ -34,14 +39,14 @@ Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 50
 
 **Source:** BSE Filing  **Date:** 2026-12-28
 
-### [Max Financial Services Ltd: Max Financial Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 10/02/2027 ,inter alia, to consider and approve In terms of Regulation ....](https://www.bseindia.com/corporates/ann.html?scrip=500271)
-BSE Code: 500271
+### [Vivimed Labs Ltd: Q1 FY 2026-27](https://www.bseindia.com/corporates/ann.html?scrip=532660)
+BSE Code: 532660
 
 **Source:** BSE Filing  **Date:** 2026-12-28
 
 ---
 
-## 💰 Results & Financials (6)
+## 💰 Results & Financials (4)
 
 ### [How YourNest is building an anti-hype deeptech portfolio around chips, energy and factories](https://www.livemint.com/companies/how-yournest-is-building-an-anti-hype-deeptech-portfolio-around-chips-energy-and-factories-11798447880315.html)
 YourNest plans to invest most of its ₹1,500 crore fourth fund in chips, clean energy, advanced computing and factory technology, betting on startups that may take years to generate revenue.&amp;nbsp;
@@ -63,37 +68,17 @@ Dr. Reddy's DRREDDY NSE Clarification on Q2FY27 Results Filing &nbsp;&nbsp; Kalk
 
 **Source:** GNews - Dr Reddys  **Date:** 2026-12-28
 
-### [Irandu Vaanam Box Office Collection: Vishnu Vishal-Mamitha Baiju Starrer Jumps Over 60% — Check Earnings](https://www.ndtvprofit.com/entertainment/cinema-kollywood-movie-irandu-vaanam-box-office-collection-day-3-vishnu-vishal-mamitha-baiju-tamil-film-first-weekend-sunday-earnings-12521835#publisher=newsstand)
-Irandu Vaanam released on December 25.
-
-**Source:** NDTV Profit  **Date:** 2026-12-28
-
-### [Cybersecurity 'Highest Priority', Regulators Met, Says IT Secy As Banks Report Cyber Incidents](https://www.ndtvprofit.com/business/cybersecurity-highest-priority-regulators-met-says-it-secy-as-banks-report-cyber-incidents-12521866#publisher=newsstand)
-IT Secretary S Krishnan says cybersecurity is a top priority amid a spate of banking incidents.
-
-**Source:** NDTV Profit  **Date:** 2026-12-28
-
 ---
 
-## 🤝 Deals, M&A & Partnerships (5)
+## 🤝 Deals, M&A & Partnerships (3)
 
 ### [SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders](https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html)
 Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsidiary, with an official announcement expected December 30.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-28
 
-### [YES Bank Says No Impact From Acquisition Report, Board To Review Fundraising On Dec 30](https://www.ndtvprofit.com/markets/yes-bank-issues-clarification-says-no-impact-from-acquisition-report-board-to-review-fundraising-on-december-30-acquisition-report-apans-sumitomo-mits-12520472#publisher=newsstand)
-YES Bank Issues Clarification
-
-**Source:** NDTV Profit  **Date:** 2026-12-28
-
-### [IRFC Gets Third Yen Loan of 2026 in $100 Million DBS Deal](https://www.ndtvprofit.com/business/irfc-gets-third-yen-loan-of-2026-in-100-million-dbs-deal-12521901#publisher=newsstand)
-The borrowing marks New Delhi-based IRFC's third yen-denominated loan this year.
-
-**Source:** NDTV Profit  **Date:** 2026-12-28
-
-### [Fines Instead Of Jail For Tobacco Farmers? What The New Amendment Bill Proposes](https://www.ndtvprofit.com/business/fines-instead-of-jail-for-tobacco-farmers-what-the-new-amendment-bill-proposes-12521174#publisher=newsstand)
-This bill aims to reduce the amount of compliance requirements for tobacco farmers.
+### [PC Jeweller Opens QIP Issue To Raise Up To Rs 480 Crore](https://www.ndtvprofit.com/markets/pc-jeweller-opens-qip-issue-to-raise-up-to-rs-480-crore-12523491#publisher=newsstand)
+PC Jeweller did not mention the amount the company intends to raise through the QIP route.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
@@ -104,7 +89,16 @@ India's $68 billion deal party has a few big spenders doing most of the heavy li
 
 ---
 
-## 🏭 Operations & Approvals (10)
+## 💸 Corporate Actions (1)
+
+### [Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance](https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html)
+The deadline raises the stakes for Tata Sons as the internal tussle at the trusts leaves the holding company facing uncertainty over three key issues.&amp;nbsp;
+
+**Source:** Mint - Pharma  **Date:** 2026-12-28
+
+---
+
+## 🏭 Operations & Approvals (9)
 
 ### [D-Street's decade-long winning run at risk as AI hedge fades](https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms)
 Indian equities fell in December, placing their decade-long winning streak at risk of ending this year. Concerns about software exporters, dollar strength and semiconductor recovery weakened sentiment after November’s market rally. Foreign investors brought seventeen billion dollars into India since October, treating it as a hedge against AI volatility. Nifty must gain more than three percent before year-end, while historical data suggests limited odds of such a rise.
@@ -136,11 +130,6 @@ The Sajjan Jindal family is tapping its mining, logistics and investment busines
 
 **Source:** Mint - Pharma  **Date:** 2026-12-28
 
-### [Mercedes-Benz CEO wants business model overhaul as China sales plunge 31%: What’s driving the change?](https://www.livemint.com/companies/news/mercedesbenz-ceo-wants-business-model-overhaul-as-china-sales-plunge-31-per-cent-what-s-driving-the-change-11798378544657.html)
-Mercedes-Benz CEO Ola Källenius says the company's export model must change as China sales plunge 31% and US trade policies shift. 2. With China sales down 31% and global competition intensifying,
-
-**Source:** Mint - Pharma  **Date:** 2026-12-27
-
 ### [TN Governor launches Regenix’s three insulin formulations and GLP-1 drug](https://www.expresspharma.in/tn-governor-launches-regenixs-three-insulin-formulations-and-glp-1-drug/)
 The four CDSCO-approved products include human regular insulin, premixed human insulin, insulin glargine and liraglutide, while the company also launches a nationwide diabetes screening initiative targeting one crore people over five years The post TN Governor launches Regenix’s three insulin formulations and GLP-1 drug appeared first on Express Pharma .
 
@@ -151,43 +140,38 @@ The December 21–25 inspection resulted in one procedural observation, with no 
 
 **Source:** Express Pharma  **Date:** 2026-12-28
 
-### [Lord's Mark Industries Makes History With First Export Of World's First AI-Based Dialysis Machine To US](https://www.ndtvprofit.com/business/lords-mark-industries-makes-history-with-first-export-of-worlds-first-ai-based-dialysis-machine-to-us-12522053#publisher=newsstand)
-Having already secured multiple international orders, LMIL has locked in a priority pipeline of 1,000 machines for the American market.
+### [Relief For Small Exporters: DGFT Raises Freight Reimbursement To 40% Under LIFT Scheme](https://www.ndtvprofit.com/business/relief-for-small-exporters-dgft-raises-freight-reimbursement-to-40-under-lift-scheme-12523412#publisher=newsstand)
+Exporters can file claims throughout the year after completing shipments, replacing the earlier quarterly filing requirement.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
 ---
 
-## 📉 Analyst & Brokerage Calls (5)
+## 📉 Analyst & Brokerage Calls (4)
 
 ### [Tech picks: Eternal among 4 stocks to buy for healthy returns in short term](https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms)
 Markets traded in a narrow range near year-end as rising crude prices and long-term bond yields fueled inflation and valuation concerns. Analysts nonetheless highlighted four short-term opportunities: HEG Advanced Materials, LIC Housing Finance, Eternal and Cipla. HEG's plan set entry at Rs 323, stop-loss at Rs 304 and target at Rs 360; LIC Housing Finance had levels of Rs 572, Rs 554 and Rs 605, respectively.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-28
 
-### [Japan Life Insurers Revamp Products in Battle for Savings](https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html)
-Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.
+### [Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands](https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html)
+Nikhil Kamath said independent brands with a personality, a story and a connection with consumers are increasingly gaining preference over generic brands.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-27
+**Source:** Mint - Pharma  **Date:** 2026-12-28
 
-### [Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe](https://www.livemint.com/companies/news/saraswat-bank-s-digital-channels-internet-banking-on-hold-amid-cyber-incident-how-customers-can-keep-accounts-safe-11798393067353.html)
-Saraswat Bank temporarily suspended its digital banking services after a cyber incident on Sunday, December 27. The bank said the precautionary move did not affect customer accounts and that services would resume after security measures are completed.&amp;nbsp;
+### ['Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands](https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html)
+Independent local brands could gain ground over Amazon and Flipkart as consumers seek reliable products, says Zerodha co-founder Nikhil Kamath.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-27
+**Source:** Mint - Pharma  **Date:** 2026-12-28
 
-### [Buying A Home? Why Couples Put It In The Wife's Name, And What's Expected From Budget 2027](https://www.ndtvprofit.com/business/budget-2027-buying-a-home-why-couples-put-it-in-the-wifes-name-and-the-stamp-duty-maths-12520758#publisher=newsstand)
-In many Indian states, women get a 1 to 2% discount on stamp duty.
-
-**Source:** NDTV Profit  **Date:** 2026-12-28
-
-### [Wait To End Soon! Two Pairs Of Lions To Arrive At Mumbai's Byculla Zoo In January 2027](https://www.ndtvprofit.com/india/wait-to-over-soon-two-pairs-of-lions-to-arrive-at-mumbais-byculla-zoo-in-january-2027-12521955#publisher=newsstand)
-Mayor Ritu Tawde inspected the planned habitat at Rani Baug and ordered upgrades before the big cats come in from Gujarat.
+### [OCI And PIO Footballers To Remain Ineligible For India Teams As Centre Retains Existing Policy](https://www.ndtvprofit.com/sports/oci-and-pio-footballers-to-remain-ineligible-for-india-teams-as-centre-retains-existing-policy-12523407#publisher=newsstand)
+AIFF had proposed exempting OCI and PIO cardholders.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
 ---
 
-## 📰 Industry & Policy News (10)
+## 📰 Industry & Policy News (13)
 
 ### [Proxy adviser questions independence of Sundaram Clayton board; shares slide 10%](https://www.livemint.com/companies/proxy-adviser-sundaram-clayton-share-price-tvs-group-promoter-conflict-11798451479102.html)
 Proxy adviser IiAS said Sundaram Clayton board must demonstrate that it can act independently of the two TVS promoter factions
@@ -198,6 +182,11 @@ Proxy adviser IiAS said Sundaram Clayton board must demonstrate that it can act 
 On 24 December, the RSI Trending Up scan flagged four Nifty500 stocks that gained over 6%, based on StockEdge data. Jubilant Ingrevia had the highest reading, with RSI at 69.83 against 47.63 earlier, at Rs 662.4.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-28
+
+### [Venu Srinivasan, Vijay Singh exit two Tata trusts, vice-chairman roles under scrutiny](https://www.livemint.com/companies/news/venu-srinivasan-vijay-singh-exit-two-tata-trusts-vice-chairman-roles-under-scrutiny-11798479794059.html)
+Venu Srinivasan and Vijay Singh ceased to be trustees of the SRTT after their respective terms expired. Their reappointments to the TEDT were also blocked by three fellow trustees. However, the two individuals continue to remain trustees of the Sir Dorabji Tata Trust
+
+**Source:** Mint - Pharma  **Date:** 2026-12-28
 
 ### [Fine Organic Industries among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month](https://economictimes.indiatimes.com/markets/stocks/news/fine-organic-industries-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/137108343.cms)
 Four BSE 500 stocks, including Fine Organic Industries, Engineers India and Honasa Consumer, touched fresh 52-week highs on Monday, with gains of up to 33% over a month.
@@ -217,23 +206,33 @@ A record audit rotation, growing pressure on businesses to demonstrate returns o
 
 **Source:** Mint - Pharma  **Date:** 2026-12-28
 
-### [Yes Bank to consider fundraising amid reports of SMFG plans to up stake](https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html)
-It could be through the issue of eligible securities of the bank, including equity shares or any equity-linked instruments or securities, by way of preferential allotment or through any other permissible mode.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-27
-
-### [MTNL Still Without Full-Time CMD: BSNL Chief Robert Ravi's Additional Charge Extended Again](https://www.ndtvprofit.com/business/mtnl-still-without-full-time-cmd-bsnl-chief-robert-ravis-additional-charge-extended-again-12522036#publisher=newsstand)
-MTNL shares fell 1.48% as the government extended BSNL chief Robert Ravi's additional charge.
+### [Suvendu Promises Land In Bengal To Jharkhand Entrepreneurs Within 60 Days](https://www.ndtvprofit.com/india/suvendu-promises-land-in-bengal-to-jharkhand-entrepreneurs-within-60-days-12523529#publisher=newsstand)
+On concerns raised by tribals, Adhikari said he had held discussions with 17 groups and agreed to three conditions protection of the natural hill formations in the Ayodhya Hills, preservation of forests and consideration of objections over polluting industries.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
-### [Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law](https://www.ndtvprofit.com/markets/chips-crash-pre-market-nvidia-amd-micron-slide-up-to-5-as-trump-lets-china-chip-curbs-become-law-12521333#publisher=newsstand)
-SanDisk shares slipped 4.63% to $87.46, Micron tumbled 3.69% to 760.19, while $ Intel dropped 3.28% to $ 57.07. Nvidia shares slid 3.03% to $141.83 and AMD dipped 2.92% to $481.1.
+### [Stocks To Watch Today: Shriram Finance, PC Jeweller, Canara Bank, Aditya Birla Capital, TVS Supply Chain And Bank of India](https://www.ndtvprofit.com/markets/stocks-to-watch-today-shriram-finance-pc-jeweller-canara-bank-aditya-birla-capital-tvs-supply-chain-and-bank-of-india-12523593#publisher=newsstand)
+Here's a look at stocks that are likely to be in focus during the trading session on Friday.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
-### [Shah Rukh Khan Shares Abhishek Bachchan's Intense Look From King: 'The Devil Has The Last Laugh'](https://www.ndtvprofit.com/entertainment/shah-rukh-khan-says-devil-abhishek-bachchan-has-the-last-laugh-in-king-12521065#publisher=newsstand)
-The worldwide gross collection of King stands at Rs 328.32 crore.
+### [V Pranav Creates History, Becomes World Rapid Chess Champion; Beats Praggnanandhaa](https://www.ndtvprofit.com/sports/world-rapid-chess-championship-v-pranav-creates-history-becomes-first-indian-after-viswanathan-anand-to-win-open-title-12523479#publisher=newsstand)
+Grandmaster V Pranav
+
+**Source:** NDTV Profit  **Date:** 2026-12-28
+
+### [Trade Setup For Dec 29: Nifty Finds Support At 25,200 Amid Choppy Recovery; Key Levels To Watch](https://www.ndtvprofit.com/markets/trade-setup-for-dec-29-nifty-finds-support-at-25-200-amid-choppy-recovery-key-levels-to-watch-12523585#publisher=newsstand)
+Nifty and Sensex have shed 2.9% each in December after posting their biggest monthly gains in more than six years in November
+
+**Source:** NDTV Profit  **Date:** 2026-12-28
+
+### ['Lost 26 Family Members’: Indian Doctor Shares Heartbreaking Gaza Memory After Honour](https://www.ndtvprofit.com/world/lost-26-family-members-indian-doctor-shares-heartbreaking-gaza-memory-after-honour-12523533#publisher=newsstand)
+Dr Vaishali Adiga is a paediatric anaesthesiologist
+
+**Source:** NDTV Profit  **Date:** 2026-12-28
+
+### [FinMin Asks Public Sector Banks To Step Up Cyber Vigilance, Review Response Plans](https://www.ndtvprofit.com/business/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans-12523494#publisher=newsstand)
+Department of Financial Services (DFS) Secretary Sanjay Lohiya advised PSBs to remain alert to reported cybersecurity incidents and ensure their systems are resilient against such threats.
 
 **Source:** NDTV Profit  **Date:** 2026-12-28
 
