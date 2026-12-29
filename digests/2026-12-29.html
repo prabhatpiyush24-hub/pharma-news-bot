@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Pharma Digest — 2026-12-29</title>
+<style>
+  :root{--bg:#f0f4f8;--surface:#fff;--border:#dde3ea;--primary:#1a3a5c;
+        --accent:#1565c0;--muted:#607d8b;--green:#1a7a4a;--red:#c0392b;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+       background:var(--bg);color:#1a1a2e;line-height:1.6;}
+
+  /* Header */
+  header{background:var(--primary);color:#fff;padding:1.2rem 2rem;
+          display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;}
+  header h1{font-size:1.4rem;font-weight:700;}
+  header .meta{font-size:.82rem;opacity:.8;}
+
+  /* Tabs */
+  .tabs{background:#122740;padding:0 1rem;overflow-x:auto;display:flex;
+         scrollbar-width:none;border-top:1px solid rgba(255,255,255,.08);}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab-btn{background:none;border:none;color:rgba(255,255,255,.65);
+            padding:.65rem 1rem;font-size:.8rem;cursor:pointer;white-space:nowrap;
+            border-bottom:3px solid transparent;transition:all .18s;}
+  .tab-btn:hover{color:#fff;background:rgba(255,255,255,.06);}
+  .tab-btn.active{color:#fff;border-bottom-color:#64b5f6;font-weight:600;}
+
+  /* Layout */
+  .container{max-width:1400px;margin:0 auto;padding:1.5rem 1rem;}
+  .section{margin-bottom:2rem;}
+  h2{font-size:1.1rem;font-weight:700;color:var(--primary);
+      border-left:4px solid var(--accent);padding-left:.75rem;
+      margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+  .count{background:var(--accent);color:#fff;border-radius:99px;
+          font-size:.7rem;padding:.1rem .45rem;}
+  .note{font-size:.8rem;color:var(--muted);margin-bottom:.75rem;}
+  .legend{font-size:.78rem;font-weight:600;}
+  .green-leg{color:var(--green);}
+  .red-leg  {color:var(--red);}
+
+  /* Stock table */
+  .table-wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--border);}
+  .stock-table{width:100%;border-collapse:collapse;font-size:.82rem;}
+  .stock-table th{background:var(--primary);color:#fff;padding:.6rem .75rem;
+                   text-align:left;white-space:nowrap;font-weight:600;}
+  .stock-table td{padding:.5rem .75rem;border-bottom:1px solid var(--border);
+                   white-space:nowrap;}
+  .stock-table tbody tr:last-child td{border-bottom:none;}
+  .stock-table tbody tr:hover td{background:#f0f6ff;}
+  .stock-table tr.near-high td{background:#e8f5e9;}
+  .stock-table tr.near-low  td{background:#fdecea;}
+  .co-name{max-width:160px;overflow:hidden;text-overflow:ellipsis;}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-family:'SF Mono',Consolas,monospace;}
+
+  /* News cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.85rem;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:9px;
+         padding:.95rem;display:flex;flex-direction:column;gap:.4rem;
+         transition:box-shadow .15s;}
+  .card:hover{box-shadow:0 3px 14px rgba(0,0,0,.09);}
+  .card-title{font-weight:600;color:var(--accent);text-decoration:none;
+               font-size:.88rem;line-height:1.45;}
+  .card-title:hover{text-decoration:underline;}
+  .card-summary{font-size:.8rem;color:#444;line-height:1.5;}
+  .card-meta{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-top:.15rem;}
+  .badge{color:#fff;font-size:.7rem;padding:.12rem .45rem;border-radius:4px;font-weight:500;}
+  .date{font-size:.7rem;color:var(--muted);}
+
+  footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.78rem;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🏥 India Pharma Investor Digest</h1>
+    <div class="meta">NSE · BSE · News · Filings</div>
+  </div>
+  <div class="meta">2026-12-29 &nbsp;·&nbsp; 34 stocks &nbsp;·&nbsp; 44 news items</div>
+</header>
+<nav class="tabs" id="tabNav"><button class="tab-btn" onclick="showTab('tab_stocks')" id="btn-tab_stocks">📈 Stocks (34)</button><button class="tab-btn" onclick="showTab('tab___BSE___NSE_Filings')" id="btn-tab___BSE___NSE_Filings">📊 BSE / NSE Filings (13)</button><button class="tab-btn" onclick="showTab('tab___Results___Financials')" id="btn-tab___Results___Financials">💰 Results & Financials (7)</button><button class="tab-btn" onclick="showTab('tab___Deals__M_A___Partnerships')" id="btn-tab___Deals__M_A___Partnerships">🤝 Deals, M&A & Partnerships (2)</button><button class="tab-btn" onclick="showTab('tab___Corporate_Actions')" id="btn-tab___Corporate_Actions">💸 Corporate Actions (3)</button><button class="tab-btn" onclick="showTab('tab___Operations___Approvals')" id="btn-tab___Operations___Approvals">🏭 Operations & Approvals (5)</button><button class="tab-btn" onclick="showTab('tab___Analyst___Brokerage_Calls')" id="btn-tab___Analyst___Brokerage_Calls">📉 Analyst & Brokerage Calls (6)</button><button class="tab-btn" onclick="showTab('tab___Industry___Policy_News')" id="btn-tab___Industry___Policy_News">📰 Industry & Policy News (8)</button></nav>
+<div class="container">
+  
+    <div class="section" id="tab_stocks">
+      <h2>📈 Indian Pharma — NSE Stock Prices <span class="count">34</span></h2>
+      <p class="note">
+        Prices in ₹ (INR) &nbsp;·&nbsp; Source: Yahoo Finance / NSE &nbsp;·&nbsp; As of 2026-12-29
+        &nbsp;&nbsp;
+        <span class="legend green-leg">■ Near 52W High</span>
+        &nbsp;
+        <span class="legend red-leg">■ Near 52W Low</span>
+      </p>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Company</th>
+              <th class="num">Price (₹)</th>
+              <th class="num">Change %</th>
+              <th class="num">Change (₹)</th>
+              <th class="num">Prev Close</th>
+              <th class="num">Day High</th>
+              <th class="num">Day Low</th>
+              <th class="num">52W High</th>
+              <th class="num">52W Low</th>
+              <th class="num">Mkt Cap</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr class="">
+          <td><strong>INDOCO</strong></td>
+          <td class="co-name">Indoco Remedies</td>
+          <td class="num"><strong>₹256.42</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +4.66%</td>
+          <td class="num" style="color:#1a7a4a">+₹11.42</td>
+          <td class="num">₹245.00</td>
+          <td class="num">₹259.46</td>
+          <td class="num">₹245.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹2.4K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>SANOFI</strong></td>
+          <td class="co-name">Sanofi India</td>
+          <td class="num"><strong>₹3,180.10</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -3.08%</td>
+          <td class="num" style="color:#c0392b">₹-100.90</td>
+          <td class="num">₹3,281.00</td>
+          <td class="num">₹3,283.40</td>
+          <td class="num">₹3,173.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹7.3K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>GLAXO</strong></td>
+          <td class="co-name">GSK Pharma India</td>
+          <td class="num"><strong>₹2,895.30</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +2.98%</td>
+          <td class="num" style="color:#1a7a4a">+₹83.70</td>
+          <td class="num">₹2,811.60</td>
+          <td class="num">₹2,977.00</td>
+          <td class="num">₹2,796.80</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹49.0K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>DIVISLAB</strong></td>
+          <td class="co-name">Divis Laboratories</td>
+          <td class="num"><strong>₹13,253.00</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +2.36%</td>
+          <td class="num" style="color:#1a7a4a">+₹306.00</td>
+          <td class="num">₹12,947.00</td>
+          <td class="num">₹13,280.00</td>
+          <td class="num">₹12,894.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹3.5L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>SOLARA</strong></td>
+          <td class="co-name">Solara Active Pharma</td>
+          <td class="num"><strong>₹744.55</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -2.03%</td>
+          <td class="num" style="color:#c0392b">₹-15.45</td>
+          <td class="num">₹760.00</td>
+          <td class="num">₹769.25</td>
+          <td class="num">₹736.40</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹3.6K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>WOCKPHARMA</strong></td>
+          <td class="co-name">Wockhardt</td>
+          <td class="num"><strong>₹2,237.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -1.66%</td>
+          <td class="num" style="color:#c0392b">₹-37.80</td>
+          <td class="num">₹2,274.80</td>
+          <td class="num">₹2,293.80</td>
+          <td class="num">₹2,228.40</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹36.4K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>CIPLA</strong></td>
+          <td class="co-name">Cipla</td>
+          <td class="num"><strong>₹1,513.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -1.64%</td>
+          <td class="num" style="color:#c0392b">₹-25.20</td>
+          <td class="num">₹1,538.20</td>
+          <td class="num">₹1,547.00</td>
+          <td class="num">₹1,506.50</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.2L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>GLENMARK</strong></td>
+          <td class="co-name">Glenmark Pharmaceuticals</td>
+          <td class="num"><strong>₹3,312.90</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +1.59%</td>
+          <td class="num" style="color:#1a7a4a">+₹52.00</td>
+          <td class="num">₹3,260.90</td>
+          <td class="num">₹3,338.00</td>
+          <td class="num">₹3,260.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹93.5K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>LAURUSLABS</strong></td>
+          <td class="co-name">Laurus Labs</td>
+          <td class="num"><strong>₹2,871.70</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +1.50%</td>
+          <td class="num" style="color:#1a7a4a">+₹42.30</td>
+          <td class="num">₹2,829.40</td>
+          <td class="num">₹2,872.80</td>
+          <td class="num">₹2,831.80</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.6L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>GRANULES</strong></td>
+          <td class="co-name">Granules India</td>
+          <td class="num"><strong>₹856.30</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +1.49%</td>
+          <td class="num" style="color:#1a7a4a">+₹12.55</td>
+          <td class="num">₹843.75</td>
+          <td class="num">₹860.00</td>
+          <td class="num">₹840.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹23.4K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>MARKSANS</strong></td>
+          <td class="co-name">Marksans Pharma</td>
+          <td class="num"><strong>₹276.05</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -1.06%</td>
+          <td class="num" style="color:#c0392b">₹-2.95</td>
+          <td class="num">₹279.00</td>
+          <td class="num">₹281.80</td>
+          <td class="num">₹275.30</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹12.5K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>SUNPHARMA</strong></td>
+          <td class="co-name">Sun Pharmaceutical</td>
+          <td class="num"><strong>₹2,167.50</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +1.05%</td>
+          <td class="num" style="color:#1a7a4a">+₹22.50</td>
+          <td class="num">₹2,145.00</td>
+          <td class="num">₹2,177.00</td>
+          <td class="num">₹2,149.10</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹5.2L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>IPCALAB</strong></td>
+          <td class="co-name">IPCA Laboratories</td>
+          <td class="num"><strong>₹1,798.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -1.05%</td>
+          <td class="num" style="color:#c0392b">₹-19.00</td>
+          <td class="num">₹1,817.00</td>
+          <td class="num">₹1,825.70</td>
+          <td class="num">₹1,790.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹45.6K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>AUROPHARMA</strong></td>
+          <td class="co-name">Aurobindo Pharma</td>
+          <td class="num"><strong>₹1,950.10</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +1.01%</td>
+          <td class="num" style="color:#1a7a4a">+₹19.50</td>
+          <td class="num">₹1,930.60</td>
+          <td class="num">₹1,955.30</td>
+          <td class="num">₹1,925.90</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.1L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>METROPOLIS</strong></td>
+          <td class="co-name">Metropolis Healthcare</td>
+          <td class="num"><strong>₹667.10</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.76%</td>
+          <td class="num" style="color:#1a7a4a">+₹5.05</td>
+          <td class="num">₹662.05</td>
+          <td class="num">₹680.15</td>
+          <td class="num">₹654.15</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹13.8K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>ERIS</strong></td>
+          <td class="co-name">Eris Lifesciences</td>
+          <td class="num"><strong>₹1,295.30</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.74%</td>
+          <td class="num" style="color:#c0392b">₹-9.70</td>
+          <td class="num">₹1,305.00</td>
+          <td class="num">₹1,315.90</td>
+          <td class="num">₹1,291.30</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹18.0K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>LUPIN</strong></td>
+          <td class="co-name">Lupin</td>
+          <td class="num"><strong>₹2,122.80</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.71%</td>
+          <td class="num" style="color:#1a7a4a">+₹15.00</td>
+          <td class="num">₹2,107.80</td>
+          <td class="num">₹2,122.80</td>
+          <td class="num">₹2,101.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹97.1K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>CAPLIPOINT</strong></td>
+          <td class="co-name">Caplin Point Laboratories</td>
+          <td class="num"><strong>₹1,949.90</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.69%</td>
+          <td class="num" style="color:#c0392b">₹-13.60</td>
+          <td class="num">₹1,963.50</td>
+          <td class="num">₹2,037.10</td>
+          <td class="num">₹1,941.10</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹14.8K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>AJANTPHARM</strong></td>
+          <td class="co-name">Ajanta Pharma</td>
+          <td class="num"><strong>₹3,291.20</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.64%</td>
+          <td class="num" style="color:#1a7a4a">+₹20.90</td>
+          <td class="num">₹3,270.30</td>
+          <td class="num">₹3,318.00</td>
+          <td class="num">₹3,263.50</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹41.1K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>ZYDUSLIFE</strong></td>
+          <td class="co-name">Zydus Lifesciences</td>
+          <td class="num"><strong>₹1,307.90</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.62%</td>
+          <td class="num" style="color:#1a7a4a">+₹8.00</td>
+          <td class="num">₹1,299.90</td>
+          <td class="num">₹1,311.40</td>
+          <td class="num">₹1,280.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.3L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>MAXHEALTH</strong></td>
+          <td class="co-name">Max Healthcare</td>
+          <td class="num"><strong>₹1,108.90</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.59%</td>
+          <td class="num" style="color:#c0392b">₹-6.60</td>
+          <td class="num">₹1,115.50</td>
+          <td class="num">₹1,117.30</td>
+          <td class="num">₹1,100.30</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.1L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>BIOCON</strong></td>
+          <td class="co-name">Biocon</td>
+          <td class="num"><strong>₹432.00</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.49%</td>
+          <td class="num" style="color:#1a7a4a">+₹2.10</td>
+          <td class="num">₹429.90</td>
+          <td class="num">₹433.75</td>
+          <td class="num">₹428.50</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹70.8K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>FDC</strong></td>
+          <td class="co-name">FDC Limited</td>
+          <td class="num"><strong>₹349.95</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.47%</td>
+          <td class="num" style="color:#c0392b">₹-1.65</td>
+          <td class="num">₹351.60</td>
+          <td class="num">₹355.05</td>
+          <td class="num">₹347.65</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹5.6K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>PFIZER</strong></td>
+          <td class="co-name">Pfizer India</td>
+          <td class="num"><strong>₹3,649.40</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.45%</td>
+          <td class="num" style="color:#c0392b">₹-16.60</td>
+          <td class="num">₹3,666.00</td>
+          <td class="num">₹3,678.00</td>
+          <td class="num">₹3,642.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹16.7K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>SUVEN</strong></td>
+          <td class="co-name">Suven Pharmaceuticals</td>
+          <td class="num"><strong>₹278.40</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.32%</td>
+          <td class="num" style="color:#1a7a4a">+₹0.90</td>
+          <td class="num">₹277.50</td>
+          <td class="num">₹281.75</td>
+          <td class="num">₹276.05</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹7.9K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>GLAND</strong></td>
+          <td class="co-name">Gland Pharma</td>
+          <td class="num"><strong>₹3,325.10</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.27%</td>
+          <td class="num" style="color:#c0392b">₹-8.90</td>
+          <td class="num">₹3,334.00</td>
+          <td class="num">₹3,358.70</td>
+          <td class="num">₹3,302.60</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹54.9K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>APOLLOHOSP</strong></td>
+          <td class="co-name">Apollo Hospitals</td>
+          <td class="num"><strong>₹9,460.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.21%</td>
+          <td class="num" style="color:#c0392b">₹-19.50</td>
+          <td class="num">₹9,479.50</td>
+          <td class="num">₹9,577.00</td>
+          <td class="num">₹9,388.50</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.4L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>TORNTPHARM</strong></td>
+          <td class="co-name">Torrent Pharmaceuticals</td>
+          <td class="num"><strong>₹5,150.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.20%</td>
+          <td class="num" style="color:#c0392b">₹-10.50</td>
+          <td class="num">₹5,160.50</td>
+          <td class="num">₹5,194.50</td>
+          <td class="num">₹5,075.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹2.0L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>MANKIND</strong></td>
+          <td class="co-name">Mankind Pharma</td>
+          <td class="num"><strong>₹2,828.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.20%</td>
+          <td class="num" style="color:#c0392b">₹-5.70</td>
+          <td class="num">₹2,833.70</td>
+          <td class="num">₹2,852.80</td>
+          <td class="num">₹2,810.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.2L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>LALPATHLAB</strong></td>
+          <td class="co-name">Dr. Lal PathLabs</td>
+          <td class="num"><strong>₹1,942.40</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.18%</td>
+          <td class="num" style="color:#1a7a4a">+₹3.40</td>
+          <td class="num">₹1,939.00</td>
+          <td class="num">₹1,955.60</td>
+          <td class="num">₹1,924.40</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹32.5K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>NATCOPHARM</strong></td>
+          <td class="co-name">Natco Pharma</td>
+          <td class="num"><strong>₹864.40</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.09%</td>
+          <td class="num" style="color:#c0392b">₹-0.75</td>
+          <td class="num">₹865.15</td>
+          <td class="num">₹868.95</td>
+          <td class="num">₹856.10</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹17.0K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>ABBOTINDIA</strong></td>
+          <td class="co-name">Abbott India</td>
+          <td class="num"><strong>₹26,740.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.06%</td>
+          <td class="num" style="color:#c0392b">₹-15.00</td>
+          <td class="num">₹26,755.00</td>
+          <td class="num">₹26,850.00</td>
+          <td class="num">₹26,600.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹56.8K Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>DRREDDY</strong></td>
+          <td class="co-name">Dr. Reddy's Laboratories</td>
+          <td class="num"><strong>₹1,358.00</strong></td>
+          <td class="num" style="color:#c0392b;font-weight:600">▼ -0.03%</td>
+          <td class="num" style="color:#c0392b">₹-0.40</td>
+          <td class="num">₹1,358.40</td>
+          <td class="num">₹1,364.70</td>
+          <td class="num">₹1,349.00</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹1.1L Cr</td>
+        </tr>
+        <tr class="">
+          <td><strong>ALKEM</strong></td>
+          <td class="co-name">Alkem Laboratories</td>
+          <td class="num"><strong>₹5,305.00</strong></td>
+          <td class="num" style="color:#1a7a4a;font-weight:600">▲ +0.01%</td>
+          <td class="num" style="color:#1a7a4a">+₹0.50</td>
+          <td class="num">₹5,304.50</td>
+          <td class="num">₹5,349.00</td>
+          <td class="num">₹5,265.50</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">₹63.4K Cr</td>
+        </tr></tbody>
+        </table>
+      </div>
+    </div>
+  
+        <div class="section" id="tab___BSE___NSE_Filings">
+          <h2>📊 BSE / NSE Filings <span class="count">13</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff7403d1-561c-4050-a060-4333b2e96401.pdf" target="_blank" rel="noopener">Aurobindo Pharma: Intimation of completion of transfer of ownership of Auro Pharma LLC, Russia from Auro Active Pharma Private Limited to Auropharm Overseas Limited, wholly owned subsidiaries of the Company.</a>
+              <p class='card-summary'>Category: Company Update | Sub: Acquisition | BSE Code: 524804</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/f75d398c-a050-4102-994d-b4c284640552.pdf" target="_blank" rel="noopener">Glaxosmithkline Pharma: Max Financial Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 10/02/2027 ,inter alia, to consider and approve In terms of Regulation ....</a>
+              <p class='card-summary'>Category: Board Meeting | Sub: Board Meeting | BSE Code: 500271</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/1186a733-7986-4f73-bc13-83a26e1907ed.pdf" target="_blank" rel="noopener">Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 500124</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/baf5b6a5-cea7-4a38-916d-b7bc712f6474.pdf" target="_blank" rel="noopener">Dr. Reddy's Laboratories: Loss of Share Certificate</a>
+              <p class='card-summary'>Category: Company Update | Sub: Newspaper Publication | BSE Code: 500124</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/6a041597-dcbd-4edf-8970-01f9fe08a9ed.pdf" target="_blank" rel="noopener">Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulation, 2015</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 500124</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/36d3224c-c585-4c0f-ae08-a0c38dffa659.pdf" target="_blank" rel="noopener">Lupin: Intimation of Closure of Trading Window.</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500257</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/68f93aa6-8b10-4205-99c1-382062516121.pdf" target="_blank" rel="noopener">Alkem Laboratories: Pursuant to the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 and the Company''s Code of Conduct to Regulate, Monitor and Report Trading by Insiders ....</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500825</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/a370c92d-43e8-401a-984e-df7c76273a41.pdf" target="_blank" rel="noopener">Alkem Laboratories: Update on Change of Registrar to an Issue and Share Transfer Agent (''RTA'') of the Company.</a>
+              <p class='card-summary'>Category: Company Update | Sub: Allotment of Warrants | BSE Code: 500825</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7190eb6-e803-4725-bd83-40f1a87b87f4.pdf" target="_blank" rel="noopener">Natco Pharma: Intimation w.r.t Closure of Trading Window for Quarter III ended 31.12.2026</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 539798</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/39c320b2-4fd0-4d98-88ac-7a07e3739123.pdf" target="_blank" rel="noopener">Sanofi India: An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 500820</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/244c287e-9826-4956-9137-d7ad8c6d2e28.pdf" target="_blank" rel="noopener">Wockhardt: Closure of trading window for the Quarter ending on 31st December, 2026.</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 524752</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f235d11-51c5-4737-865f-21c8c527f142.pdf" target="_blank" rel="noopener">Glaxosmithkline Pharma: As per the disclosure attached.</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500271</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/corporates/ann.html?scrip=532660" target="_blank" rel="noopener">Vivimed Labs Ltd: Q1 FY 2026-27</a>
+              <p class='card-summary'>BSE Code: 532660</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Results___Financials">
+          <h2>💰 Results & Financials <span class="count">7</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/company-results/match-group-s-india-business-revives-as-tinder-takes-dating-offline-11798514485927.html" target="_blank" rel="noopener">Match Group’s India business revives as Tinder takes dating offline</a>
+              <p class='card-summary'>After five years of decline, Match Group’s India revenue surged 89% in FY26 as the Tinder and Hinge owner steps up marketing and explores offline events to attract younger users.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms" target="_blank" rel="noopener">Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?</a>
+              <p class='card-summary'>Endurance Technologies, UNO Minda and Dr Reddy's Laboratories featured on StockEdge's White Marubozu scan of the Nifty500. The bullish candlestick, with no upper shadow and little or no lower shadow, points to strong buying momentum through the session. Endurance led with a 5.03% gain, followed by U</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms" target="_blank" rel="noopener">Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy</a>
+              <p class='card-summary'>Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting g</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html" target="_blank" rel="noopener">SBI restores digital banking services including YONO, UPI after hours-long outage amid cybersecurity incidents | Details</a>
+              <p class='card-summary'>State Bank of India in the early hours of Tuesday announced that it has restored its digital banking services including YONO and UPI after reporting tech outage for several hours. The outage came amid a spate of cybersecurity incidents affecting several banks.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/trending/no-cows-rs-3-5-crore-monthly-revenue-how-an-ex-zoho-employee-built-a-dairy-brand-from-rs-50-000-12526243#publisher=newsstand" target="_blank" rel="noopener">No Cows, Rs 3.5 Crore Monthly Revenue: How An Ex-Zoho Employee Built A Dairy Brand From Rs 50,000</a>
+              <p class='card-summary'>Palani has positioned the business around farmer welfare, pure milk and sustainability.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/india/no-more-toll-booth-queues-gadkari-says-barrier-free-tolling-on-all-highways-in-six-months-12526239#publisher=newsstand" target="_blank" rel="noopener">No More Toll Booth Queues? Gadkari Says Barrier-Free Tolling On All Highways In Six Months</a>
+              <p class='card-summary'>The government is planning to implement barrier-less tolling through multi-lane free flow technology on all national highways in the next six months, which is expected to add Rs 15,000 crore in revenue.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/sports/irfan-pathan-recalls-mini-heart-attack-moment-after-losing-sight-of-son-amid-paparazzi-chaos-12526258#publisher=newsstand" target="_blank" rel="noopener">Irfan Pathan Recalls 'Mini Heart Attack' Moment After Losing Sight Of Son Amid Paparazzi Chaos</a>
+              <p class='card-summary'>His comments come days after Virat Kohli criticised fans for mobbing his car and making his children uncomfortable during a family trip to Kabini.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Deals__M_A___Partnerships">
+          <h2>🤝 Deals, M&A & Partnerships <span class="count">2</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html" target="_blank" rel="noopener">Platinum Equity eyes controlling stake in DifGen Pharma in $175 mn deal</a>
+              <p class='card-summary'>The development comes over two years after Platinum Equity acquired a controlling stake in Mumbai-based Inventia Healthcare’s core Oral Solid Dosage business in 2024 from InvAscent</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/alternicq-signs-mou-with-telangana-government-for-rs-500-crore-packaging-and-drug-delivery-devices-project/" target="_blank" rel="noopener">Alternicq signs MoU with Telangana government for Rs 500 crore packaging and drug delivery devices project</a>
+              <p class='card-summary'>The proposed project is expected to create more than 500 direct jobs over one to five years and expand the company's manufacturing operations in rigid plastic packaging and drug delivery devices The post Alternicq signs MoU with Telangana government for Rs 500 crore packaging and drug delivery devic</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Corporate_Actions">
+          <h2>💸 Corporate Actions <span class="count">3</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tata-trusts-to-meet-on-january-4-after-maharashtra-charity-commissioner-sets-deadline-to-resolve-disputes-11798527920984.html" target="_blank" rel="noopener">Tata Trusts to meet on 4 January after Maharashtra Charity Commissioner sets deadline to resolve disputes</a>
+              <p class='card-summary'>Tata Trusts will meet on 4 January as two member trusts face a 15 January deadline set by the Charity Commissioner to resolve their disputes or face legal action. The conflict has stalled Tata Sons’ AGM and added to uncertainty ahead of a 21 January hearing on N Chandrasekaran’s reappointment.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html" target="_blank" rel="noopener">Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance</a>
+              <p class='card-summary'>The deadline raises the stakes for Tata Sons as the internal tussle at the trusts leaves the holding company facing uncertainty over three key issues.&amp;amp;nbsp;</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/economy/indias-october-services-production-index-up-9-9-yoy-on-road-water-transport-boom-aviation-only-drag-12526054#publisher=newsstand" target="_blank" rel="noopener">Road, Water Transport Boom Lifts Oct Services Output 9.9% Even As Aviation Shrinks 8.8%</a>
+              <p class='card-summary'>With logistics, warehousing, and hospitality driving nearly double-digit expansion across the overall index, the October data points to resilient underlying activity in India's core services economy, even as the aviation segment navigates a sharp monthly pullback.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Operations___Approvals">
+          <h2>🏭 Operations & Approvals <span class="count">5</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html" target="_blank" rel="noopener">Chip smuggling scandal: Singapore charges Megaspeed over illegal transfer of AI servers worth $160 million to China</a>
+              <p class='card-summary'>Singapore prosecutors charged Megaspeed over illegal transfer of 576 servers worth $161.84 million, including servers equipped with Nvidia H800 chips. The case is part of broader investigations into suspected fraud and export-control violations involving restricted AI hardware to Chinese firms.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html" target="_blank" rel="noopener">More Retail turns to quick commerce for growth, delays IPO plans</a>
+              <p class='card-summary'>The supermarket chain, part-owned by Amazon, has put its listing plans on hold as it prioritizes quick commerce expansion through existing stores, which is reshaping its store network and approach to new markets.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/bdr-pharmaceuticals-launches-generic-ibrutinib-in-india-after-cdsco-approval/" target="_blank" rel="noopener">BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval</a>
+              <p class='card-summary'>The oral BTK inhibitor is approved for the treatment of mantle cell lymphoma, chronic lymphocytic leukaemia, chronic graft-versus-host disease and marginal zone lymphoma, among other indications The post BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval appeared first on E</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/cdsco-directs-ethics-committees-to-complete-clinical-trial-protocol-reviews-within-30-working-days/" target="_blank" rel="noopener">CDSCO directs ethics committees to complete clinical trial protocol reviews within 30 working days</a>
+              <p class='card-summary'>Following more than 80 risk-based inspections that identified deficiencies in regulatory compliance and Good Clinical Practice, CDSCO has advised registered Ethics Committees to strengthen quality management systems, undertake self-assessments and streamline protocol review procedures The post CDSCO</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/tn-governor-launches-regenixs-three-insulin-formulations-and-glp-1-drug/" target="_blank" rel="noopener">TN Governor launches Regenix’s three insulin formulations and GLP-1 drug</a>
+              <p class='card-summary'>The four CDSCO-approved products include human regular insulin, premixed human insulin, insulin glargine and liraglutide, while the company also launches a nationwide diabetes screening initiative targeting one crore people over five years The post TN Governor launches Regenix’s three insulin formul</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Analyst___Brokerage_Calls">
+          <h2>📉 Analyst & Brokerage Calls <span class="count">6</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms" target="_blank" rel="noopener">NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?</a>
+              <p class='card-summary'>Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and N</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html" target="_blank" rel="noopener">IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees</a>
+              <p class='card-summary'>The developments come against a backdrop of changing workforce requirements, tighter US immigration policies and efforts by technology companies to adapt their employee base to evolving business needs.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/nikhil-kamath-raises-fake-product-concerns-on-amazon-says-consumers-may-prefer-buying-directly-from-brands-11798468925276.html" target="_blank" rel="noopener">Nikhil Kamath raises ‘fake’ product concerns on Amazon, says consumers may prefer buying directly from brands</a>
+              <p class='card-summary'>Nikhil Kamath said independent brands with a personality, a story and a connection with consumers are increasingly gaining preference over generic brands.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/time-to-bet-on-local-again-zerodhas-nikhil-kamath-on-why-buyers-may-ditch-amazon-flipkart-for-independent-brands-11798460578492.html" target="_blank" rel="noopener">'Time to bet on local again': Zerodha's Nikhil Kamath on why buyers may ditch Amazon, Flipkart for independent brands</a>
+              <p class='card-summary'>Independent local brands could gain ground over Amazon and Flipkart as consumers seek reliable products, says Zerodha co-founder Nikhil Kamath.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/fareye-files-drhp-for-4-82-crore-share-ipo-microsoft-dhl-among-investors-selling-stake-12526106#publisher=newsstand" target="_blank" rel="noopener">FarEye Files DRHP For 4.82 Crore-Share IPO; Microsoft, DHL Among Investors Selling Stake</a>
+              <p class='card-summary'>Incorporated in 2009, FarEye is an enterprise software company headquartered in India that provides cloud-based delivery management solutions.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/entertainment/on-rajesh-khannas-birthday-anil-kapoor-recalls-why-anand-holds-a-special-place-in-his-heart-12525665#publisher=newsstand" target="_blank" rel="noopener">On Rajesh Khanna's Birthday, Anil Kapoor Recalls Why Anand Holds Special Place In His Heart</a>
+              <p class='card-summary'>Directed by Hrishikesh Mukherjee, Anand is still remembered for its storyline and powerful performances.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Industry___Policy_News">
+          <h2>📰 Industry & Policy News <span class="count">8</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms" target="_blank" rel="noopener">Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms" target="_blank" rel="noopener">FIIs favourite! IT among 10 sectors that attracted foreign money in CY26</a>
+              <p class='card-summary'>FIIs invested in nearly 10 sectors in CY26 so far, with seven attracting inflows of over Rs 1,000 crore. Consumer Services led with Rs 19,591 crore, followed by Services and Others. IT, Metals &amp;amp; Mining, Consumer Durables and Capital Goods also received net foreign investment, according to NS</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms" target="_blank" rel="noopener">Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?</a>
+              <p class='card-summary'>Ten Nifty Microcap 250 stocks delivered triple-digit gains in 2026, beating broader benchmarks. Sigma Advanced Systems led with a 403.67% rise, reflecting its defence, aerospace and technology services presence. Shilpa Medicare, Diamond Power Infrastructure and Aeroflex Industries advanced 197.45%, </p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html" target="_blank" rel="noopener">Ola, Uber, Rapido must get bike taxi permits by January 31: What Maharashtra Govt directive means for operators, drivers</a>
+              <p class='card-summary'>Under the reported January 31 deadline, companies that continue to operate without the necessary permissions could face criminal proceedings. Company owners responsible for unauthorised services could also face action.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/people/phuket-has-changed-dramatically-and-not-for-the-better-zerodhas-nithin-kamath-says-amid-goa-vs-phuket-debate-11798523850076.html" target="_blank" rel="noopener">‘Phuket has changed dramatically, and not for the better’: Zerodha's Nithin Kamath says amid Goa vs Phuket debate</a>
+              <p class='card-summary'>Zerodha CEO Nithin Kamath says Phuket has changed dramatically after years of rapid tourism growth, with heavier crowds, traffic and construction. He worries development is damaging the island’s character, though he acknowledges that fewer visitors could hurt local livelihoods.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ184UEE2LUZEZ1F4d1VKRi05Rm9FaFFvMmlZQXMyVjA0N3BuVnp6MGVIc1FYTmszTm1QTVpYcGJWSTFBLTh2LXluUFRJSmNFdnY0SEcteWhoRmU1NXBNbi1HUlMtWnhwdl9lcjhYMG1aQmlnaWlVR1ZmS0djUi1GYXZ2UjlRY0U2cFdVLWRTaHNObFhQUmF3Q1Q5Yld4Z0RFQWNhNkFDVEVCSno2ZXZNeFNibC1GaXVReHo5V3BOME0xcm8?oc=5" target="_blank" rel="noopener">Dr Reddy's halts semaglutide supplies on impurity issue - scanx.trade</a>
+              <p class='card-summary'>Dr Reddy's halts semaglutide supplies on impurity issue &amp;nbsp;&amp;nbsp; scanx.trade</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Dr Reddys</span>
+                <span class='date'>2026-12-28</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/rs-25-lakh-each-for-231-workers-why-bombay-hc-ordered-bosch-to-pay-and-why-it-may-cost-more-12526140#publisher=newsstand" target="_blank" rel="noopener">Rs 25 Lakh Each For 231 Workers: Why Bombay HC Ordered Bosch To Pay, And Why It May Cost More</a>
+              <p class='card-summary'>Bosch shares traded 1.27% higher at Rs 2,800 on December 29.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/personal-finance/da-hike-every-three-months-for-employees-govt-says-no-cites-pay-commission-recommendations-12526138#publisher=newsstand" target="_blank" rel="noopener">DA Hike Every Three Months For Employees? Govt Says No, Cites Pay Commission Recommendations</a>
+              <p class='card-summary'>The government revises the dearness allowance for central government employees and dearness relief for pensioners twice a year, in accordance with the recommendations of successive Central Pay Commissions</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2026-12-29</span>
+              </div>
+            </div></div>
+        </div>
+</div>
+<footer>
+  Auto-generated by india-pharma-digest &nbsp;·&nbsp;
+  2026-12-29 12:01 UTC &nbsp;·&nbsp;
+  Data: Yahoo Finance, BSE, NSE, Economic Times, Moneycontrol
+</footer>
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    var el  = document.getElementById(id);
+    var btn = document.getElementById('btn-' + id);
+    if (el)  el.style.display  = 'block';
+    if (btn) btn.classList.add('active');
+    // Scroll tab button into view
+    if (btn) btn.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  }
+  document.addEventListener('DOMContentLoaded', function() { showTab('tab_stocks'); });
+</script>
+</body>
+</html>
