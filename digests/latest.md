@@ -1,28 +1,28 @@
-# 🏥 India Pharma Investor Digest — 2026-12-30
+# 🏥 India Pharma Investor Digest — 2026-12-31
 
-> 49 items · 2026-12-30 19:04 UTC
+> 51 items · 2026-12-31 11:56 UTC
 
-## 📊 BSE / NSE Filings (18)
+## 📊 BSE / NSE Filings (16)
 
-### [Tecil Chemicals & Hydro Power Ltd: Outcome of Board Meeting held on December 30, 2026 at 02.30 PM](https://www.bseindia.com/corporates/ann.html?scrip=506680)
-BSE Code: 506680
+### [Sanofi India: Asian Paints Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/01/2027 ,inter alia, to consider and approve 1. Audited standalone financial ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/45d61b29-8d01-419c-885d-873f90afe5db.pdf)
+Category: Board Meeting | Sub: Board Meeting | BSE Code: 500820
 
-**Source:** BSE Filing  **Date:** 2026-12-30
+**Source:** BSE Filing  **Date:** 2026-12-31
 
 ### [Dr. Reddy's Laboratories: Special Window for Re-lodgement of Transfer Request of Physical shares](https://www.bseindia.com/xml-data/corpfiling/AttachLive/71d54655-9d29-4793-b730-4f8b588f1a6c.pdf)
 Category: Company Update | Sub: Newspaper Publication | BSE Code: 500124
 
 **Source:** BSE Filing  **Date:** 2026-12-30
 
-### [Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1186a733-7986-4f73-bc13-83a26e1907ed.pdf)
-Category: Company Update | Sub: General | BSE Code: 500124
+### [Cipla: Please find attached newspaper publication regarding opening of special window for re-lodgement of transfer and dematerialisation of physical shares.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4098bb66-c6b8-4fe1-8337-9a0e979a545c.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 500087
 
-**Source:** BSE Filing  **Date:** 2026-12-29
+**Source:** BSE Filing  **Date:** 2026-12-31
 
-### [Dr. Reddy's Laboratories: Loss of Share Certificate](https://www.bseindia.com/xml-data/corpfiling/AttachLive/baf5b6a5-cea7-4a38-916d-b7bc712f6474.pdf)
-Category: Company Update | Sub: Newspaper Publication | BSE Code: 500124
+### [Divis Lab: Intimation of closure of trading window.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e02cbb0a-f6c0-4e68-b4fa-b64cbc3beec9.pdf)
+Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 532488
 
-**Source:** BSE Filing  **Date:** 2026-12-29
+**Source:** BSE Filing  **Date:** 2026-12-31
 
 ### [Abbott India: Intimation for closure of Trading Window.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/68523ce9-f6d5-4fcc-955e-086938b34a0c.pdf)
 Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500680
@@ -49,20 +49,20 @@ Category: AGM/EGM | Sub: Postal Ballot | BSE Code: 500825
 
 **Source:** BSE Filing  **Date:** 2026-12-30
 
-### [Alkem Laboratories: Pursuant to the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 and the Company''s Code of Conduct to Regulate, Monitor and Report Trading by Insiders ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/68f93aa6-8b10-4205-99c1-382062516121.pdf)
-Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 500825
+### [Ajanta Pharma: Intimation for closure of Trading Window](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b0f66b07-9d30-45c1-a155-da55f2ed6c7e.pdf)
+Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 532955
 
-**Source:** BSE Filing  **Date:** 2026-12-29
-
-### [Natco Pharma: Intimation w.r.t Closure of Trading Window for Quarter III ended 31.12.2026](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7190eb6-e803-4725-bd83-40f1a87b87f4.pdf)
-Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 539798
-
-**Source:** BSE Filing  **Date:** 2026-12-29
+**Source:** BSE Filing  **Date:** 2026-12-31
 
 ### [Ajanta Pharma: Intimation of sale and transfer of project specific SPVs/Subsidiaries.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c402aaf5-9627-4802-9395-d2abad550ed7.pdf)
 Category: Company Update | Sub: General | BSE Code: 532955
 
 **Source:** BSE Filing  **Date:** 2026-12-30
+
+### [Sanofi India: Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb003354-c7bb-4b29-8371-64b3da0f2aa1.pdf)
+Category: Company Update | Sub: Newspaper Publication | BSE Code: 500820
+
+**Source:** BSE Filing  **Date:** 2026-12-31
 
 ### [Sanofi India: Find enclosed details with respect to order dated 29th December 2026 passed by the Additional Commissioner of Central Tax, Bengaluru, Karnataka, imposing penalty](https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce7619b2-19fc-4f92-8d96-362e50b986dd.pdf)
 Category: Company Update | Sub: General | BSE Code: 500820
@@ -74,126 +74,111 @@ Category: Company Update | Sub: General | BSE Code: 500820
 
 **Source:** BSE Filing  **Date:** 2026-12-30
 
-### [Sanofi India: An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty](https://www.bseindia.com/xml-data/corpfiling/AttachLive/39c320b2-4fd0-4d98-88ac-7a07e3739123.pdf)
-Category: Company Update | Sub: General | BSE Code: 500820
+### [Glaxosmithkline Pharma: As per the disclosure attached](https://www.bseindia.com/xml-data/corpfiling/AttachLive/979d9614-9bc1-44eb-abe9-0a8aac9827c9.pdf)
+Category: Company Update | Sub: General | BSE Code: 500271
 
-**Source:** BSE Filing  **Date:** 2026-12-29
-
-### [Jubilant Pharmova: Intimation regarding closure of Trading Window](https://www.bseindia.com/xml-data/corpfiling/AttachLive/cac3b45f-113e-4bbf-a978-23f0a0972999.pdf)
-Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 532523
-
-**Source:** BSE Filing  **Date:** 2026-12-29
+**Source:** BSE Filing  **Date:** 2026-12-31
 
 ### [Ujin Pharma Ltd: Unaudited Financial Results (Consolidated and Standalone) For the Quarter and Half Year Ended September 30, 2026](https://www.bseindia.com/corporates/ann.html?scrip=545081)
 BSE Code: 545081
 
 **Source:** BSE Filing  **Date:** 2026-12-30
 
-### [Ujin Pharma Ltd: Ujin Pharma Limited has submitted to the exchange the financial results for the period ended September 30, 2026](https://www.bseindia.com/corporates/ann.html?scrip=545081)
-BSE Code: 545081
-
-**Source:** BSE Filing  **Date:** 2026-12-30
-
 ---
 
-## 💰 Results & Financials (5)
+## 💰 Results & Financials (3)
 
-### [Investors seek new winners on D-Street as blue-chip bets unravel](https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms)
-Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance Industries struggled. Investors will watch earnings recovery, foreign inflows, government spending and AI opportunities to determine market leadership in 2027.
+### [Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks](https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms)
+A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
 
-### [​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms)
-​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww and Angel One, setting targets of Rs 3,000, Rs 5,100, Rs 280 and Rs 460, respectively, while raising FY27 and FY28 estimates for select companies.
+### [Patanjali Foods among 4 stocks close crossing below VWAP. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137187873.cms)
+Four Nifty500 stocks closed more than 3% below their VWAP on December 30, according to StockEdge's technical scan, a sign of selling pressure into the close. Patanjali Foods showed the widest gap at about 4.9%, followed by BLS International Services, Manappuram Finance and IIFL Finance, each about 3% below VWAP.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
 
-### [AI trade faces tougher test as Street seeks winners beyond tech](https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms)
-As investors look toward 2027, attention is shifting from AI technology vendors to businesses using the tools to lift productivity and profits. Although technology firms fueled the boom, few companies have publicly measured the payoff. Fund managers see opportunities in services and smaller industrial firms, while $1.2 trillion in hyperscaler spending looms. With beneficiaries still uncertain, investors may reward adopters as infrastructure investment continues and earnings evidence remains scar
+### [Paytm among 5 stocks flashing White Marubozu signal](https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms)
+The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow. It reflects strong upward price movement during the session, with the price moving from the opening level toward the session high by the close. The pattern is commonly studied in technical analysis as an indicator of price momentum.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
-
-### [Air India's  ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies](https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html)
-A Mint analysis found that Tata Group’s 46 CEOs received ₹529 crore in FY26, even as 10 of its 18 private companies posted losses. The group is also bringing in more external leaders, prompting calls to strengthen internal talent development and tie pay to results.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-30
-
-### [The overlooked role of water quality in pharma infrastructure](https://www.expresspharma.in/the-overlooked-role-of-water-quality-in-pharma-infrastructure/)
-Yashovardhan Agarwal, MD, Sintex &#038; Welspun BAPL explains how the assumption that water of high quality entering hospitals or pharmaceutical companies, will remain the same at the point of use, whether that be patient beds, surgery sinks or formulation units, leads to compromised patient safety, large losses for pharma companies, reputational damage and high costs of stopping production The post The overlooked role of water quality in pharma infrastructure appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-30
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
 
 ---
 
 ## 🤝 Deals, M&A & Partnerships (5)
-
-### [Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures](https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html)
-Merger News: Ashok Leyland has completed the merger of its subsidiary Hinduja Leyland Finance with NDL Ventures Limited. Consequently, HLFL stands dissolved without winding up.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-30
 
 ### [SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal](https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms)
 Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.
 
 **Source:** Economic Times - Markets  **Date:** 2026-12-30
 
+### [Investors warm to India’s robotics startups, but hurdles remain](https://www.livemint.com/companies/start-ups/indian-robotics-startups-venture-capital-funding-11798685428189.html)
+Funding rose 68% to $256 million in 2026, as investors bet on automation and physical AI, with larger rounds and potential acquisitions expected to sustain momentum in 2027.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-31
+
 ### [From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia](https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html)
 Hugging Face co-founder Julien Chaumond once interned at Infosys in Bengaluru. Now his AI startup is set for a $12.9 billion Nvidia acquisition.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-30
 
-### [Japan’s SMBC to raise Yes Bank stake to 62% with  ₹53,180 crore investment](https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html)
-As part of the deal, Sumitomo Mitsui Banking Corp., a wholly owned subsidiary of SMFG and an existing shareholder of Yes Bank, will invest up to $5.7 billion in fresh equity and amalgamate its four Indian branches with the bank
+### [Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets](https://www.livemint.com/companies/news/zydus-inks-deal-to-launch-keytruda-biosimilar-in-21-european-markets-11798713048954.html)
+In December 2025, Formycon and Zydus entered into an exclusive licensing agreement for FYB206 in the US and Canada.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-30
+**Source:** Mint - Pharma  **Date:** 2026-12-31
 
-### [India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes](https://www.expresspharma.in/india-strengthens-pharma-sector-through-global-partnerships-regulatory-reforms-and-pli-schemes/)
-The government has outlined initiatives covering international cooperation, manufacturing, regulatory reforms, digitalisation and research, including schemes with a combined focus on domestic production and technology upgradation. The post India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes appeared first on Express Pharma .
+### [Zydus, Formycon sign licensing deal for pembrolizumab biosimilar in Europe](https://www.expresspharma.in/zydus-formycon-sign-licensing-deal-for-pembrolizumab-biosimilar-in-europe/)
+The agreement covers 21 European markets, including Germany, France, Italy, Spain, the UK and Switzerland, extending Zydus' commercial rights to FYB206 across the US, Canada and Europe. The post Zydus, Formycon sign licensing deal for pembrolizumab biosimilar in Europe appeared first on Express Pharma .
 
-**Source:** Express Pharma  **Date:** 2026-12-30
+**Source:** Express Pharma  **Date:** 2026-12-31
 
 ---
 
-## 🏭 Operations & Approvals (6)
+## 🏭 Operations & Approvals (5)
 
-### [Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside](https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms)
-Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pricol and Star Cement show the highest stated upside, at 54% and 40%, respectively, from current prices. Axis Direct cites growth, asset quality, capacity expansion and operating improvements among the factors supporting its recommendations.
+### [Alembic Pharma receives USFDA approval for teriparatide injection](https://www.expresspharma.in/alembic-pharma-receives-usfda-approval-for-teriparatide-injection/)
+The approved ANDA is therapeutically equivalent to Eli Lilly's Forteo Injection, a product indicated for the treatment of osteoporosis The post Alembic Pharma receives USFDA approval for teriparatide injection appeared first on Express Pharma .
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+**Source:** Express Pharma  **Date:** 2026-12-31
+
+### [Meet Mira Kulkarni, who started Forest Essentials with  ₹2 lakh at 45; now acquired by Estée Lauder](https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html)
+Mira Kulkarni's brand initially offered handmade candles and soaps before launching their skincare range, made out of natural ingredients. In March 2026, Estée Lauder took whole ownership of the multi-crore brand.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-31
+
+### [Home Centre targets double-digit growth, bets on store expansion and local sourcing](https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html)
+The retailer plans to add 8-10 stores next year and double domestic sourcing over the next two years, while using compact furniture, customization and a wider product range to drive growth, CEO Jayanti Ganguly said in an interview.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-31
 
 ### [What is PhysicsWallah building in Noida on a 19 acre plot? Inside its  ₹330 crore UP government-backed expansion](https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html)
 PhysicsWallah has secured a ₹329.89 crore subsidy from UP to build an 8.5 lakh sq ft technology and AI campus on 19 acres in Noida.
 
 **Source:** Mint - Pharma  **Date:** 2026-12-30
 
-### [Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations](https://www.livemint.com/companies/news/air-ayodhya-targets-march-2027-launch-plans-flights-to-ayodhya-varanasi-gaya-and-other-religious-destinations-11798628683629.html)
-Megamax Group Chairman and Managing Director Rajesh Singh outlined the airline’s strategic roadmap, emphasizing its intent to bridge critical connectivity gaps along India’s major spiritual itineraries, including the Ramayana and Buddhist circuits.
+### [Pharmexcil appoints Bhavin Mukund Mehta as Chairman](https://www.expresspharma.in/pharmexcil-appoints-bhavin-mukund-mehta-as-chairman/)
+The Whole-Time Director of Kilitch Drugs succeeds Namit Joshi and will focus on supporting India's pharma exports target of $50 billion by 2030 The post Pharmexcil appoints Bhavin Mukund Mehta as Chairman appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-30
-
-### [Solar Industries wins  ₹3,400 crore defence export orders: What investors need to know](https://www.livemint.com/companies/news/solar-industries-wins-3-400-crore-defence-export-orders-what-investors-need-to-know-11798617894062.html)
-Solar Industries India and its subsidiary secured ₹3,400 crore in defence export orders from international clients. The contracts cover product supply over five years.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-30
-
-### [Will businesses risk losing ITC over RCM lapses from Jan 2027? Experts explain potential e-invoicing compliance gaps](https://www.livemint.com/companies/news/will-businesses-risk-losing-itc-over-rcm-lapses-from-jan-2027-experts-explain-potential-e-invoicing-compliance-gaps-11798568661764.html)
-The GST Network has introduced two new reporting categories,&amp;nbsp;RCM on Domestic&amp;nbsp;and RCM on Import of Services, for these transactions. The facility was made available in the sandbox environment from December 15 to 31, 2026, for testing and voluntary IRN generation
-
-**Source:** Mint - Pharma  **Date:** 2026-12-29
-
-### [Air India launches Pharma Domestic cargo service for pharmaceutical and healthcare shipments](https://www.expresspharma.in/air-india-launches-pharma-domestic-cargo-service-for-pharmaceutical-and-healthcare-shipments/)
-The service is available across the airline's GDP-certified stations and covers pharmaceuticals, vaccines, live human organs, medical supplies and healthcare products. The post Air India launches Pharma Domestic cargo service for pharmaceutical and healthcare shipments appeared first on Express Pharma .
-
-**Source:** Express Pharma  **Date:** 2026-12-30
+**Source:** Express Pharma  **Date:** 2026-12-31
 
 ---
 
-## 📉 Analyst & Brokerage Calls (5)
+## 📉 Analyst & Brokerage Calls (8)
 
-### [HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms)
-Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.
+### [From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds](https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms)
+Volatile crude, rising US Treasury yields, and inflation pushed Indian bond yields higher in 2026, even before the RBI raised the repo rate from 5.25% to 6%. Yields rose across ratings, but the market rewarded credit risk unevenly, with the spread between AA and A bonds widening to 132 basis points.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
+
+### [Akasa Air wins relief in  ₹1.08 crore dispute with AI over flight ticket cancellations | Here's what's the case](https://www.livemint.com/companies/news/akasa-air-wins-relief-in-1-08-crore-dispute-with-ai-over-flight-ticket-cancellations-heres-whats-the-case-11798708444905.html)
+The Delhi High Court has laid down important guidelines for the use of artificial intelligence (AI) by trial courts and judicial officers, holding that while AI can be used as an assistive tool, judges must independently verify its output
+
+**Source:** Mint - Pharma  **Date:** 2026-12-31
+
+### [Startup employees find new ways to sell Esops. Secondary funds take the load off](https://www.livemint.com/companies/start-ups/startup-employees-esop-liquidity-secondary-funds-india-11798685283664.html)
+Startup employees and early investors no longer have to wait for an IPO, as specialized funds and secondary platforms offer early exits.
+
+**Source:** Mint - Pharma  **Date:** 2026-12-31
 
 ### [Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know](https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html)
 Infosys is changing its FY27 salary increments to consider employees’ latest ratings and performance across multiple appraisal cycles. The company is also revising salary components to align with labour codes, potentially increasing PF contributions and gratuity for some employees.
@@ -210,32 +195,27 @@ Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI’s custom J
 
 **Source:** Mint - Pharma  **Date:** 2026-12-30
 
-### [Three Indian Cities Among World's 10 Most Stressful Places To Live In, Bengaluru Ranks Above New York](https://www.ndtvprofit.com/trending/three-indian-cities-among-worlds-10-most-stressful-places-to-live-in-bengaluru-ranks-above-new-york-12531582#publisher=newsstand)
-The study, published by William Russell examined 60 cities using six parameters, including living expenses, traffic congestion and perceptions of crime.
+### [Do 50% Of What Kohli Did': Ashwin's Big Message To Shubman Gill Ahead Of Australia Tests](https://www.ndtvprofit.com/sports/do-50-of-what-kohli-did-ashwins-big-message-to-shubman-gill-ahead-of-australia-tests-12534871#publisher=newsstand)
+Virat Kohli remains India's most successful Test captain, having led the team to 40 victories in 68 matches. He also holds the highest win percentage among Indian captains to have led the side in at least 10 Tests, with a success rate of 58.82%.
 
-**Source:** NDTV Profit  **Date:** 2026-12-30
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Relocate Or Resign, Take Buyout Or Stay: Why Dec 31 Is Big Day For Microsoft And IBM Staff](https://www.ndtvprofit.com/business/relocate-or-resign-take-buyout-or-stay-why-dec-31-is-big-day-for-microsoft-and-ibm-staff-12534587#publisher=newsstand)
+IBM informed select personell to relocate to another country or vacate their posts.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
 
 ---
 
-## 📰 Industry & Policy News (10)
+## 📰 Industry & Policy News (14)
 
-### [Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month](https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms)
-Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.
+### [Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms)
+India’s Nifty Smallcap 250 rebounded in 2026, gaining 6% after falling 7% last year and outperforming the Nifty 50 and Nifty Midcap 150, which declined 4% and 1%, respectively, through December 30. Sterlite Technologies surged 462%, leading index constituents, while Rubicon Research rose 225%. Sansera Engineering and Aditya Infotech advanced 214% each; Welspun Corp, MTAR Technologies, Ather Energy, HFCL, Aether Industries and Acutaas Chemicals also gained.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
 
-### [Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?](https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms)
-Tata Group stocks have faced a rough year, with six companies plunging over 20% in 2026. Tata Teleservices (Maharashtra), Rallis India and Tata Motors Passenger Vehicles led the declines, while the group's combined market capitalisation fell by Rs 3.01 lakh crore. Here is a detailed look at the biggest losers and gainers.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
-
-### [ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect](https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms)
-Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to outperform, though six disagree or are unsure. Domestic equities dominate preferences with 14 votes; gold and global equities receive one each. Financial institutions lead sector choices, followed by energy, industrials, capital goods and IT.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
-
-### [Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms)
-**Source:** Economic Times - Markets  **Date:** 2026-12-30
+### [Stock Market Highlights: Sensex ends 703 points higher post CAS on final trading day of 2026; Nifty above 25,250](https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-31-december-2026/liveblog/137185679.cms)
+**Source:** Economic Times - Markets  **Date:** 2026-12-31
 
 ### [Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India](https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html)
 The recommendation was made following interviews with six candidates for the senior management position on December 29, 2026, in New Delhi. Chaudhary emerged as the PESB's preferred candidate for the role at the Schedule B public sector enterprise.
@@ -252,19 +232,49 @@ Kering is the parent company for brands like Gucci and Balenciaga. Its CEO was r
 
 **Source:** Mint - Pharma  **Date:** 2026-12-30
 
-### [AdaniConneX bags $65 million more in record investment year from two owners](https://www.livemint.com/companies/adaniconnex600croreccdfundingadanienterprisesedgeconnex8250crore-11798532483184.html)
-The ports-to-power conglomerate has pledged to invest $100 billion in renewable-energy-powered data centres by 2035.
+### [Nitte Pharma Innovation Centre invites pharma companies, startups for product development projects](https://www.expresspharma.in/nitte-pharma-innovation-centre-invites-pharma-companies-startups-for-product-development-projects/)
+The centre is seeking non-confidential briefs on formulation and testing challenges, covering product ideas, prototypes and trial production issues. The post Nitte Pharma Innovation Centre invites pharma companies, startups for product development projects appeared first on Express Pharma .
 
-**Source:** Mint - Pharma  **Date:** 2026-12-30
+**Source:** Express Pharma  **Date:** 2026-12-31
 
-### [Trade Setup For Dec 31: Bears Tighten Grip As Nifty Slips Below 25,200; Can Bulls Defend Crucial Support?](https://www.ndtvprofit.com/markets/trade-setup-for-dec-31-bears-tighten-grip-as-nifty-slips-below-25-200-can-bulls-defend-crucial-support-12532326#publisher=newsstand)
-The Nifty 50 and Sensex rose about 0.9% each in early trade as Brent crude fell 2.5% to about $87 a barrel following data showing a build in U.S. crude inventories.
+### [From Laurus Labs’ 140% Rally To Swiggy’s 48% Crash: The Midcap Winners And Losers Of 2026](https://www.ndtvprofit.com/markets/from-laurus-labs-140-rally-to-swiggy-s-48-crash-the-midcap-winners-and-losers-of-2026-12534696#publisher=newsstand)
+Sectorally, pharmaceuticals emerged as a major outperformer, with the Nifty Pharma index climbing 37.1%.
 
-**Source:** NDTV Profit  **Date:** 2026-12-30
+**Source:** NDTV Profit  **Date:** 2026-12-31
 
-### [Will Virat Kohli And Rohit Sharma Play In Upcoming India vs Zimbabwe ODI Series?](https://www.ndtvprofit.com/sports/will-virat-kohli-and-rohit-sharma-play-in-upcoming-india-vs-zimbabwe-odi-series-12532231#publisher=newsstand)
-Both senior batters have been included in India's 15-member squad, while regular ODI captain Shubman Gill is among the notable absentees.
+### [Fiscal Deficit Hits 63.2% Of FY27 Target By November As Capex Jumps 15%](https://www.ndtvprofit.com/economy/fiscal-deficit-hits-63-2-of-fy27-target-by-november-as-capex-jumps-15-12534775#publisher=newsstand)
+India's fiscal deficit reached 63.2% of the FY27 target as capital spending increased.
 
-**Source:** NDTV Profit  **Date:** 2026-12-30
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Rs 7 Crore Corpus At 38: Entrepreneur Shares Early Retirement Plans And Investment Breakdown](https://www.ndtvprofit.com/personal-finance/rs-7-crore-corpus-at-38-entrepreneur-shares-early-retirement-plans-and-investment-breakdown-12534723#publisher=newsstand)
+The entrepreneur, who stepped away from active business operations around three years ago, has investments across equity, mutual funds, real estate and cash.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Gurez Avalanche: PM Modi Announces Rs 2 Lakh Ex-Gratia For Families Of Those Killed In Bandipora](https://www.ndtvprofit.com/india/gurez-avalanche-pm-modi-announces-rs-2-lakh-ex-gratia-for-families-of-those-killed-in-bandipora-12534548#publisher=newsstand)
+Rescue operations hampered by 10-foot snow accumulation, blocked roads and disrupted communication; Army, NDRF and IAF mobilised as scores remain unaccounted for.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Nifty Fell In 2026, But These 10 Stocks Rose Up To 56%: BSE, Eternal Lead The List](https://www.ndtvprofit.com/markets/nifty-fell-in-2026-but-these-10-stocks-rose-up-to-56-bse-eternal-lead-the-list-12534576#publisher=newsstand)
+BSE and Eternal led Nifty gainers in 2026 despite losses in benchmark indices.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Jhimma 3 Advance Booking: Marathi Sequel Gets Good Response Ahead Of Release](https://www.ndtvprofit.com/entertainment/jhimma-3-advance-booking-marathi-sequel-gets-good-response-ahead-of-release-12534537#publisher=newsstand)
+Jhimma 3 is set to release in cinemas on January 1, 2027.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [Market Highlights: Sensex Jumps 703 Points, Nifty 50 Ends Above 25,300; BSE, Bajaj Auto, Hindalco Lead Rally](https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-50-gold-rate-today-silver-prices-crude-oil-prices-rupee-dollar-us-fed-rate-hike-rbi-31-december-2026-12533128#publisher=newsstand)
+The Nifty Midcap 100 index gained 0.75%, while the Nifty Smallcap 100 index rose 0.33%.
+
+**Source:** NDTV Profit  **Date:** 2026-12-31
+
+### [This Pharma Stock Was Among 2026's Top Nifty, Sensex Gainers, Why Is It Now The Biggest Loser On Year's Last Trading Day? - NDTV Profit](https://news.google.com/rss/articles/CBMinwJBVV95cUxOZ0FDTnA5OGY4RlBFU0VVMC04cFoxTWZ4eUd4MXU0c3o3VzdpeGZNM2VTMU9kdl9KVmNUX19lOUcyMTMzVUVsUVF5OWNJUE9JeG1jdmpWd21USm5Dd2Y3QjJNemQyWkRKMU00LUkweXlmY1M4REU4Qjl2QXA3aDNGeTE4eHUxYUlibGRHQTdMQ3QwbGExanF6NHpIWllMTDZuNjF0S0k3WXEtNVpFcHVrZV9pS3RENXdLWWFIUzU5aUFqTEtJUWJzc0pkdmJRWnhDMktadFNybEhWMjZxdlNxOXU5NUIxWXZRaHplbEJhX1pEc1JBdWZRdXB5Q3ppTVRNY05wOGUybTQ0NTF3RkhiRVpmbThVa05fOEFNU3Rua9IBpwJBVV95cUxOa3FSMlVnZ0RhbjYxM1BrZnRyWjNrZFdETjVsSkRYd2RCd2x6TU50WmFfTndOaUJYeVhDbVk0cWRxcFpqYnpRLUUyU1pfdWlOTW1tb21lUE1EVkNBZm9rUFBhU2Rfc3IyZFQxbVM4Z3lOanlDeVBISzdrWWVydDQ1RzdNRVB6dk83bmFVTnBoVnNYQTZwdXlYNzhWUzJXM2IwQjdDT3Zqdk1UemgtOWNGcGxMRzAybUJXZ3BNakV6ejBLOHAybUdXX1EwQ19uMG1NRXczSVplUXktSDV4WWQ3RVdSMDRabWJDZnE0NHB5akE1dmI2aVo4Z1c4bTc4WEZYN3lZUXZOOGlaLTNHcURyY3l3Y3VtTlgyem5XQTQ5TTZtaHdkZ0xF?oc=5)
+This Pharma Stock Was Among 2026's Top Nifty, Sensex Gainers, Why Is It Now The Biggest Loser On Year's Last Trading Day? &nbsp;&nbsp; NDTV Profit
+
+**Source:** GNews - Sun Pharma  **Date:** 2026-12-31
 
 ---
