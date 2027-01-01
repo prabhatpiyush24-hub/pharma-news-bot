@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Pharma Digest — 2027-01-01</title>
+<style>
+  :root{--bg:#f0f4f8;--surface:#fff;--border:#dde3ea;--primary:#1a3a5c;
+        --accent:#1565c0;--muted:#607d8b;--green:#1a7a4a;--red:#c0392b;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+       background:var(--bg);color:#1a1a2e;line-height:1.6;}
+
+  /* Header */
+  header{background:var(--primary);color:#fff;padding:1.2rem 2rem;
+          display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;}
+  header h1{font-size:1.4rem;font-weight:700;}
+  header .meta{font-size:.82rem;opacity:.8;}
+
+  /* Tabs */
+  .tabs{background:#122740;padding:0 1rem;overflow-x:auto;display:flex;
+         scrollbar-width:none;border-top:1px solid rgba(255,255,255,.08);}
+  .tabs::-webkit-scrollbar{display:none;}
+  .tab-btn{background:none;border:none;color:rgba(255,255,255,.65);
+            padding:.65rem 1rem;font-size:.8rem;cursor:pointer;white-space:nowrap;
+            border-bottom:3px solid transparent;transition:all .18s;}
+  .tab-btn:hover{color:#fff;background:rgba(255,255,255,.06);}
+  .tab-btn.active{color:#fff;border-bottom-color:#64b5f6;font-weight:600;}
+
+  /* Layout */
+  .container{max-width:1400px;margin:0 auto;padding:1.5rem 1rem;}
+  .section{margin-bottom:2rem;}
+  h2{font-size:1.1rem;font-weight:700;color:var(--primary);
+      border-left:4px solid var(--accent);padding-left:.75rem;
+      margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+  .count{background:var(--accent);color:#fff;border-radius:99px;
+          font-size:.7rem;padding:.1rem .45rem;}
+  .note{font-size:.8rem;color:var(--muted);margin-bottom:.75rem;}
+  .legend{font-size:.78rem;font-weight:600;}
+  .green-leg{color:var(--green);}
+  .red-leg  {color:var(--red);}
+
+  /* Stock table */
+  .table-wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--border);}
+  .stock-table{width:100%;border-collapse:collapse;font-size:.82rem;}
+  .stock-table th{background:var(--primary);color:#fff;padding:.6rem .75rem;
+                   text-align:left;white-space:nowrap;font-weight:600;}
+  .stock-table td{padding:.5rem .75rem;border-bottom:1px solid var(--border);
+                   white-space:nowrap;}
+  .stock-table tbody tr:last-child td{border-bottom:none;}
+  .stock-table tbody tr:hover td{background:#f0f6ff;}
+  .stock-table tr.near-high td{background:#e8f5e9;}
+  .stock-table tr.near-low  td{background:#fdecea;}
+  .co-name{max-width:160px;overflow:hidden;text-overflow:ellipsis;}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-family:'SF Mono',Consolas,monospace;}
+
+  /* News cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:.85rem;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:9px;
+         padding:.95rem;display:flex;flex-direction:column;gap:.4rem;
+         transition:box-shadow .15s;}
+  .card:hover{box-shadow:0 3px 14px rgba(0,0,0,.09);}
+  .card-title{font-weight:600;color:var(--accent);text-decoration:none;
+               font-size:.88rem;line-height:1.45;}
+  .card-title:hover{text-decoration:underline;}
+  .card-summary{font-size:.8rem;color:#444;line-height:1.5;}
+  .card-meta{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-top:.15rem;}
+  .badge{color:#fff;font-size:.7rem;padding:.12rem .45rem;border-radius:4px;font-weight:500;}
+  .date{font-size:.7rem;color:var(--muted);}
+
+  footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.78rem;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🏥 India Pharma Investor Digest</h1>
+    <div class="meta">NSE · BSE · News · Filings</div>
+  </div>
+  <div class="meta">2027-01-01 &nbsp;·&nbsp; 0 stocks &nbsp;·&nbsp; 39 news items</div>
+</header>
+<nav class="tabs" id="tabNav"><button class="tab-btn" onclick="showTab('tab_stocks')" id="btn-tab_stocks">📈 Stocks (0)</button><button class="tab-btn" onclick="showTab('tab___BSE___NSE_Filings')" id="btn-tab___BSE___NSE_Filings">📊 BSE / NSE Filings (8)</button><button class="tab-btn" onclick="showTab('tab___Results___Financials')" id="btn-tab___Results___Financials">💰 Results & Financials (11)</button><button class="tab-btn" onclick="showTab('tab___Deals__M_A___Partnerships')" id="btn-tab___Deals__M_A___Partnerships">🤝 Deals, M&A & Partnerships (5)</button><button class="tab-btn" onclick="showTab('tab___Operations___Approvals')" id="btn-tab___Operations___Approvals">🏭 Operations & Approvals (1)</button><button class="tab-btn" onclick="showTab('tab___Analyst___Brokerage_Calls')" id="btn-tab___Analyst___Brokerage_Calls">📉 Analyst & Brokerage Calls (5)</button><button class="tab-btn" onclick="showTab('tab___Industry___Policy_News')" id="btn-tab___Industry___Policy_News">📰 Industry & Policy News (9)</button></nav>
+<div class="container">
+  
+    <div class="section" id="tab_stocks">
+      <h2>📈 Indian Pharma — NSE Stock Prices <span class="count">0</span></h2>
+      <p class="note">
+        Prices in ₹ (INR) &nbsp;·&nbsp; Source: Yahoo Finance / NSE &nbsp;·&nbsp; As of 2027-01-01
+        &nbsp;&nbsp;
+        <span class="legend green-leg">■ Near 52W High</span>
+        &nbsp;
+        <span class="legend red-leg">■ Near 52W Low</span>
+      </p>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Company</th>
+              <th class="num">Price (₹)</th>
+              <th class="num">Change %</th>
+              <th class="num">Change (₹)</th>
+              <th class="num">Prev Close</th>
+              <th class="num">Day High</th>
+              <th class="num">Day Low</th>
+              <th class="num">52W High</th>
+              <th class="num">52W Low</th>
+              <th class="num">Mkt Cap</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  
+        <div class="section" id="tab___BSE___NSE_Filings">
+          <h2>📊 BSE / NSE Filings <span class="count">8</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/45d61b29-8d01-419c-885d-873f90afe5db.pdf" target="_blank" rel="noopener">Sanofi India: Asian Paints Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/01/2027 ,inter alia, to consider and approve 1. Audited standalone financial ....</a>
+              <p class='card-summary'>Category: Board Meeting | Sub: Board Meeting | BSE Code: 500820</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/b6639dca-3519-4a68-992b-e09ae99dd16a.pdf" target="_blank" rel="noopener">Dr. Reddy's Laboratories: Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015</a>
+              <p class='card-summary'>Category: Company Update | Sub: General | BSE Code: 500124</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/4098bb66-c6b8-4fe1-8337-9a0e979a545c.pdf" target="_blank" rel="noopener">Cipla: Please find attached newspaper publication regarding opening of special window for re-lodgement of transfer and dematerialisation of physical shares.</a>
+              <p class='card-summary'>Category: Company Update | Sub: Newspaper Publication | BSE Code: 500087</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b0584ca-d7b4-4eea-b125-25912c28e7fd.pdf" target="_blank" rel="noopener">Lupin: Lupin Launches Vortioxetine Tablets in the United States.</a>
+              <p class='card-summary'>Category: Company Update | Sub: Press Release / Media Release | BSE Code: 500257</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/e02cbb0a-f6c0-4e68-b4fa-b64cbc3beec9.pdf" target="_blank" rel="noopener">Divis Lab: Intimation of closure of trading window.</a>
+              <p class='card-summary'>Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 532488</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/18628fe4-9964-4a74-943e-e79de19c915e.pdf" target="_blank" rel="noopener">Sanofi India: Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for ....</a>
+              <p class='card-summary'>Category: Company Update | Sub: Analyst / Investor Meet | BSE Code: 500820</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb003354-c7bb-4b29-8371-64b3da0f2aa1.pdf" target="_blank" rel="noopener">Sanofi India: Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity ....</a>
+              <p class='card-summary'>Category: Company Update | Sub: Newspaper Publication | BSE Code: 500820</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.bseindia.com/xml-data/corpfiling/AttachLive/d3809816-7d79-4dfe-8e49-a44758b96691.pdf" target="_blank" rel="noopener">Jubilant Pharmova: Intimation regarding Credit Rating</a>
+              <p class='card-summary'>Category: Company Update | Sub: Credit Rating | BSE Code: 532523</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#1a5276">BSE Filing</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Results___Financials">
+          <h2>💰 Results & Financials <span class="count">11</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms" target="_blank" rel="noopener">Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year</a>
+              <p class='card-summary'>PL Capital has named five Indian stocks as picks for 2027: Archean Chemicals, KEI Industries, Ramkrishna Industries, Sona Blw Precision Forgings and Zensar Technologies. The recommendations draw on chart patterns, support levels and indicators, and include targets and stop-losses. KEI needs to hold </p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html" target="_blank" rel="noopener">New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise</a>
+              <p class='card-summary'>YouTube is raising the bar for advertising revenue sharing in 2027, making it harder for new creators to monetise their content. With brand deals, affiliate links and shopping gaining importance, creators are looking for more ways to earn money.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms" target="_blank" rel="noopener">Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%</a>
+              <p class='card-summary'>Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utilities. Infosys fell 24%, BPCL 23% and Tata Consultancy Servic</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms" target="_blank" rel="noopener">2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore</a>
+              <p class='card-summary'>US earnings rose an estimated 34% in 2026, yet the S&amp;amp;P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/bajaj-auto-among-9-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137215732.cms" target="_blank" rel="noopener">Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?</a>
+              <p class='card-summary'>Nine Nifty500 stocks appeared on StockEdge's White Marubozu bullish scan, a candlestick pattern that signals strong buying momentum through the session. Black Box led with a 6.47% gain, followed by Narayana Hrudayalaya at 4.67% and BSE at 4.64%, while Bajaj Auto, Brigade Enterprises and Indiamart In</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-3-stocks-that-closed-above-vwap/slideshow/137214810.cms" target="_blank" rel="noopener">Patanjali Foods among 3 stocks that closed above VWAP</a>
+              <p class='card-summary'>Three Nifty500 stocks closed more than 3% above their respective volume-weighted average prices (VWAP) on December 31, indicating positive price momentum, according to StockEdge's technical scan data.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms" target="_blank" rel="noopener">SpiceJet delays overdue June-quarter results amid funding crisis</a>
+              <p class='card-summary'>SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31. Kalyaniwalla &amp;amp; Mistry LLP resigned on December 5, citing missing evidence and doubts</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html" target="_blank" rel="noopener">Zepto raises  ₹444 crore from existing backers in pre-IPO round, listing remains elusive</a>
+              <p class='card-summary'>Glade Brook led the placement, which also saw participation from Goodwater Capital, Avra Fund and other existing investors. Zepto has no immediate plans to revive its IPO.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/regulatory-data-protection-a-strategic-imperative-for-pharma-innovation-and-patient-access-in-india/" target="_blank" rel="noopener">Regulatory data protection: A strategic imperative for pharma innovation and patient access in India</a>
+              <p class='card-summary'>Ravi Bhola, Managing Partner, K&amp;#038;S Partners, explains how a time-bound regulatory data protection framework could strengthen pharmaceutical R&amp;#038;D investment, expand clinical research, encourage industry collaboration and improve Indian patients' access to innovative medicines The post</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/hero-motocorp-sales-jump-19-in-december-to-5-44-lakh-units-vida-dispatches-more-than-double-12538249#publisher=newsstand" target="_blank" rel="noopener">Hero MotoCorp Sales Jump 19% In December To 5.44 Lakh Units, VIDA Dispatches More Than Double</a>
+              <p class='card-summary'>Hero MotoCorp's electric mobility brand VIDA more than doubled its December dispatches.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand" target="_blank" rel="noopener">December Auto Sales Live Updates: Hero MotoCorp Total Sales Up 19%, Tata Motors PV Dispatches Rise 20% YoY</a>
+              <p class='card-summary'>December Auto Sales</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Deals__M_A___Partnerships">
+          <h2>🤝 Deals, M&A & Partnerships <span class="count">5</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html" target="_blank" rel="noopener">Exclusive: Nikhil Kamath never approached Goa govt for startup city land — sources | Why acquiring 2,000 acres is tough</a>
+              <p class='card-summary'>Sources close to the Goa Industries Department tell Livemint that Nikhil Kamath's ambitious startup city plan near Goa might have been derailed due to complex land ownership and acquisition regulations. However, the Zerodha co-founder never approached the state government, they say.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html" target="_blank" rel="noopener">JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate – Which are they?</a>
+              <p class='card-summary'>A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merger; financial terms have not been disclosed.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html" target="_blank" rel="noopener">Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?</a>
+              <p class='card-summary'>Tejas Networks signed an approximately $77 million international agreement to supply 4G base station equipment, software and services over three financial years starting FY28.&amp;amp;nbsp;</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/bhavish-aggarwal-ola-electric-sales-dealers-electric-twowheeler-11798707341520.html" target="_blank" rel="noopener">Ola Electric's dealer bet fails to buoy, sales hit new lows</a>
+              <p class='card-summary'>Once India’s largest electric two-wheeler maker, Ola Electric is losing ground in a booming market despite its optimism over a switch to a dealer-led sales model. With its market share shrinking, cash reserves dwindling and losses mounting, the pressure to turn around is growing.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html" target="_blank" rel="noopener">Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal</a>
+              <p class='card-summary'>Elon Musk confirms Tesla's long-term deal with Anthropic after reports that SpaceX used Claude AI to train Grok, sparking a dispute over data use.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Operations___Approvals">
+          <h2>🏭 Operations & Approvals <span class="count">1</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html" target="_blank" rel="noopener">Adani Power’s  ₹2 trillion expansion sparks bonanza for L&amp;amp;T, Bhel, other vendors</a>
+              <p class='card-summary'>Adani Power's ₹2 trillion expansion is bringing big orders for equipment makers, with Bhel and L&amp;amp;amp;T alone securing contracts worth around ₹50,000 crore.&amp;amp;nbsp;</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Analyst___Brokerage_Calls">
+          <h2>📉 Analyst & Brokerage Calls <span class="count">5</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms" target="_blank" rel="noopener">Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027</a>
+              <p class='card-summary'>Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms" target="_blank" rel="noopener">Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?</a>
+              <p class='card-summary'>Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group’s combined market capitalisation rose 12% during the year.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html" target="_blank" rel="noopener">Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%</a>
+              <p class='card-summary'>Employees who spent extended periods without project assignments make up a large share of those placed in the underperforming (UP) and needs improvement (NI) brackets.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html" target="_blank" rel="noopener">Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles</a>
+              <p class='card-summary'>Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/21960-jan-aushadhi-kendras-established-across-india-generating-%e2%82%b99000-crore-in-savings/" target="_blank" rel="noopener">21,960 Jan Aushadhi Kendras established across India, generating ₹9,000 crore in savings</a>
+              <p class='card-summary'>Under PMBJP, generic medicines are available at prices 50-80 per cent lower than equivalent branded medicines, while 379 Kendras have been opened in Chhattisgarh The post 21,960 Jan Aushadhi Kendras established across India, generating ₹9,000 crore in savings appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div></div>
+        </div>
+        <div class="section" id="tab___Industry___Policy_News">
+          <h2>📰 Industry & Policy News <span class="count">9</span></h2>
+          <div class="cards">
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms" target="_blank" rel="noopener">Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month</a>
+              <p class='card-summary'>Eight BSE 500 stocks, including Aegis Logistics, Force Motors and Glenmark Pharmaceuticals, touched fresh 52-week highs on Thursday, with two gaining nearly 29% over the past month.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2026-12-31</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/black-box-among-3-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137215503.cms" target="_blank" rel="noopener">Black Box among 3 stocks showing RSI Trending Up. Do you own any?</a>
+              <p class='card-summary'>Three Nifty500 stocks that gained over 6% featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below. KEI Industries showed the sharpest jump, with its RSI rising to 50.51 from 33.35, followed by Capri Global Capital and Black Box.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms" target="_blank" rel="noopener">Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026</a>
+              <p class='card-summary'>India’s SME IPO market recorded 215 listings in 2026, raising Rs 10,315 crore, but nearly 58% of shares declined. Still, 24 offerings doubled investors’ money by year-end. Grover Jewells led the gainers with a 484.7% return as of December 31, followed by Apsis Aerocom at 468.2%. Tipco Engineering In</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms" target="_blank" rel="noopener">Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3%</a>
+              
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Economic Times - Markets</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.livemint.com/companies/epiq-capital-rishi-navani-chinmay-katdare-indian-startups-venture-capital-growth-equity-lenskart-zepto-giva-ai-11798771730059.html" target="_blank" rel="noopener">Epiq Capital to begin raising its third fund later this year</a>
+              <p class='card-summary'>The growth investor, which has backed Lenskart and Zepto, has deployed two-thirds of its $225 million second fund and sees opportunities in AI and deep tech.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Mint - Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.expresspharma.in/govt-caps-trade-margins-of-137-non-scheduled-anti-cancer-drugs-at-30/" target="_blank" rel="noopener">Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30%</a>
+              <p class='card-summary'>The measure has been introduced under Paragraph 19 of DPCO, 2013 to regulate trade margins and ensure the availability of essential medicines at reasonable prices The post Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30% appeared first on Express Pharma .</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">Express Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-50-crude-oil-prices-gold-rate-today-silver-prices-rupee-dollar-1-january-2027-12537042#publisher=newsstand" target="_blank" rel="noopener">Stock Market Highlights: Sensex, Nifty End First Session Of 2027 In Red; SBI Life, Cipla, IndiGo Among Top Losers</a>
+              <p class='card-summary'>Broader markets ended mixed. The Nifty Smallcap 100 index ended 0.07% higher, while the Nifty Midcap 100 index fell 0.12%.</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">NDTV Profit</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHJSdjFwcEFkNHpld0d2Q05oZ2JrcEtXblZwbW1HbWdNalc4ZGt3S0x1Zjh0VnQ2X3JBM1pTTzlidE5McjBGQ1Jsd0I4cWhsc2tJYkY3eGxhWmRmTlkxMFladlpMcGt5Ni1pTmlsZTM4TUZjYXEwOTcycS13cktvZm43V1ZsdTFOaTZzaXpDdXlVNjh0eGFxeHAxaGE4aWt5?oc=5" target="_blank" rel="noopener">Sun Pharma Advanced Research Company Ltd. Share Price Live Today - CNBC TV18</a>
+              <p class='card-summary'>Sun Pharma Advanced Research Company Ltd. Share Price Live Today &amp;nbsp;&amp;nbsp; CNBC TV18</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - Sun Pharma</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div>
+            <div class="card">
+              <a class="card-title" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWVOUzkxTklyekwzY2JFd2ZEWWZZaGkzUkRuSEZDbVpkTlJOdnlpcTRNNXZJM3h4VVROUEVhQ1h2S3pGX3lic2xUTGFaRVoyaG1xaFVCUFdIUTQ0V3hGajRNcXFfT0VEeFRHS0UwMTd5ZkVkdnR3Y2VNZHlxcDItNUo4X1lmVDQzUXZ1TS1TN1pRUjdwM1R4dmdGenBTQ1dlOXZkSA?oc=5" target="_blank" rel="noopener">Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30% - Express Pharma</a>
+              <p class='card-summary'>Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30% &amp;nbsp;&amp;nbsp; Express Pharma</p>
+              <div class="card-meta">
+                <span class="badge" style="background:#546e7a">GNews - India Pharma Policy</span>
+                <span class='date'>2027-01-01</span>
+              </div>
+            </div></div>
+        </div>
+</div>
+<footer>
+  Auto-generated by india-pharma-digest &nbsp;·&nbsp;
+  2027-01-01 12:12 UTC &nbsp;·&nbsp;
+  Data: Yahoo Finance, BSE, NSE, Economic Times, Moneycontrol
+</footer>
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    var el  = document.getElementById(id);
+    var btn = document.getElementById('btn-' + id);
+    if (el)  el.style.display  = 'block';
+    if (btn) btn.classList.add('active');
+    // Scroll tab button into view
+    if (btn) btn.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+  }
+  document.addEventListener('DOMContentLoaded', function() { showTab('tab_stocks'); });
+</script>
+</body>
+</html>
