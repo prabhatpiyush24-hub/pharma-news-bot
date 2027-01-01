@@ -1,8 +1,8 @@
 # 🏥 India Pharma Investor Digest — 2027-01-01
 
-> 39 items · 2027-01-01 12:12 UTC
+> 43 items · 2027-01-01 19:29 UTC
 
-## 📊 BSE / NSE Filings (8)
+## 📊 BSE / NSE Filings (12)
 
 ### [Sanofi India: Asian Paints Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 19/01/2027 ,inter alia, to consider and approve 1. Audited standalone financial ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/45d61b29-8d01-419c-885d-873f90afe5db.pdf)
 Category: Board Meeting | Sub: Board Meeting | BSE Code: 500820
@@ -29,6 +29,16 @@ Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 53
 
 **Source:** BSE Filing  **Date:** 2026-12-31
 
+### [Ajanta Pharma: Intimation regarding change in Senior Management.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/2c82f772-1bdc-4ebd-99cb-d51091e65c55.pdf)
+Category: Company Update | Sub: Change in Management | BSE Code: 532955
+
+**Source:** BSE Filing  **Date:** 2027-01-01
+
+### [Ajanta Pharma: Intimation for closure of Trading Window](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b0f66b07-9d30-45c1-a155-da55f2ed6c7e.pdf)
+Category: Insider Trading / SAST | Sub: Closure of Trading Window | BSE Code: 532955
+
+**Source:** BSE Filing  **Date:** 2026-12-31
+
 ### [Sanofi India: Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for ....](https://www.bseindia.com/xml-data/corpfiling/AttachLive/18628fe4-9964-4a74-943e-e79de19c915e.pdf)
 Category: Company Update | Sub: Analyst / Investor Meet | BSE Code: 500820
 
@@ -44,6 +54,16 @@ Category: Company Update | Sub: Credit Rating | BSE Code: 532523
 
 **Source:** BSE Filing  **Date:** 2026-12-31
 
+### [Glaxosmithkline Pharma: As per the disclosure attached](https://www.bseindia.com/xml-data/corpfiling/AttachLive/979d9614-9bc1-44eb-abe9-0a8aac9827c9.pdf)
+Category: Company Update | Sub: General | BSE Code: 500271
+
+**Source:** BSE Filing  **Date:** 2026-12-31
+
+### [Fredun Pharmaceuticals Ltd: Fredun Pharmaceuticals Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 18/01/2027 ,inter alia, to consider and approve Prior Intimation for ....](https://www.bseindia.com/corporates/ann.html?scrip=539730)
+BSE Code: 539730
+
+**Source:** BSE Filing  **Date:** 2027-01-01
+
 ---
 
 ## 💰 Results & Financials (11)
@@ -52,11 +72,6 @@ Category: Company Update | Sub: Credit Rating | BSE Code: 532523
 PL Capital has named five Indian stocks as picks for 2027: Archean Chemicals, KEI Industries, Ramkrishna Industries, Sona Blw Precision Forgings and Zensar Technologies. The recommendations draw on chart patterns, support levels and indicators, and include targets and stop-losses. KEI needs to hold Rs 3,300, while Sona Blw is supported near its 20-day exponential moving average. Improving revenue growth, margin expansion and a stabilising rupee support India’s outlook.
 
 **Source:** Economic Times - Markets  **Date:** 2027-01-01
-
-### [New YouTube monetisation rules from January 2027: How creators can earn money as view and subscriber targets rise](https://www.livemint.com/companies/news/new-youtube-monetisation-rules-from-january-2027-how-creators-can-earn-money-as-view-and-subscriber-targets-rise-11798717252957.html)
-YouTube is raising the bar for advertising revenue sharing in 2027, making it harder for new creators to monetise their content. With brand deals, affiliate links and shopping gaining importance, creators are looking for more ways to earn money.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-31
 
 ### [Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%](https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms)
 Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utilities. Infosys fell 24%, BPCL 23% and Tata Consultancy Services 22%; ITC declined 16%, Hindustan Unilever about 9%, and NTPC 6%. Year-end closes were Rs 1,086.40, Rs 295 and Rs 2,518.90, respectively.
@@ -93,29 +108,29 @@ Ravi Bhola, Managing Partner, K&#038;S Partners, explains how a time-bound regul
 
 **Source:** Express Pharma  **Date:** 2027-01-01
 
-### [Hero MotoCorp Sales Jump 19% In December To 5.44 Lakh Units, VIDA Dispatches More Than Double](https://www.ndtvprofit.com/business/hero-motocorp-sales-jump-19-in-december-to-5-44-lakh-units-vida-dispatches-more-than-double-12538249#publisher=newsstand)
-Hero MotoCorp's electric mobility brand VIDA more than doubled its December dispatches.
+### [Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO](https://www.ndtvprofit.com/markets/chartered-speed-files-preliminary-papers-with-sebi-for-rs-600-crore-ipo-12539797#publisher=newsstand)
+Chartered Speed reported revenue from operations of Rs 755 crore in FY26.
 
 **Source:** NDTV Profit  **Date:** 2027-01-01
 
-### [December Auto Sales Live Updates: Hero MotoCorp Total Sales Up 19%, Tata Motors PV Dispatches Rise 20% YoY](https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand)
+### [December Auto Sales Updates: Hero MotoCorp Total Sales Up 19%, Tata Motors PV Dispatches Rise 20% YoY](https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand)
 December Auto Sales
+
+**Source:** NDTV Profit  **Date:** 2027-01-01
+
+### [India’s Coal Dispatches Jump 16.5% As Output Tops 111 MT In December: What It Means For Power Supply](https://www.ndtvprofit.com/markets/india-s-coal-dispatches-jump-16-5-as-output-tops-111-mt-in-december-what-it-means-for-power-supply-12539472#publisher=newsstand)
+India's coal production reached 748.80 MT during April-December FY27.
 
 **Source:** NDTV Profit  **Date:** 2027-01-01
 
 ---
 
-## 🤝 Deals, M&A & Partnerships (5)
+## 🤝 Deals, M&A & Partnerships (3)
 
-### [Exclusive: Nikhil Kamath never approached Goa govt for startup city land — sources | Why acquiring 2,000 acres is tough](https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html)
-Sources close to the Goa Industries Department tell Livemint that Nikhil Kamath's ambitious startup city plan near Goa might have been derailed due to complex land ownership and acquisition regulations. However, the Zerodha co-founder never approached the state government, they say.
+### [Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres](https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html)
+Cutting down runway requirements is central to LAT’s plan to launch regional flights to underserved towns from short airstrips, and the startup is already preparing to test fully autonomous flights next.
 
-**Source:** Mint - Pharma  **Date:** 2026-12-31
-
-### [JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate – Which are they?](https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html)
-A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merger; financial terms have not been disclosed.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-31
+**Source:** Mint - Pharma  **Date:** 2027-01-01
 
 ### [Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?](https://www.livemint.com/companies/news/down-37-in-6-months-up-1-147-in-5-years-tejas-networks-bags-77-million-international-deal-can-the-stock-bounce-bac-11798791907420.html)
 Tejas Networks signed an approximately $77 million international agreement to supply 4G base station equipment, software and services over three financial years starting FY28.&amp;nbsp;
@@ -127,14 +142,23 @@ Once India’s largest electric two-wheeler maker, Ola Electric is losing ground
 
 **Source:** Mint - Pharma  **Date:** 2027-01-01
 
-### [Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal](https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html)
-Elon Musk confirms Tesla's long-term deal with Anthropic after reports that SpaceX used Claude AI to train Grok, sparking a dispute over data use.
+---
 
-**Source:** Mint - Pharma  **Date:** 2026-12-31
+## 💸 Corporate Actions (1)
+
+### [YES Bank To Seek Shareholder Nod On Jan 23 For SMBC Board Control: What's On EGM Agenda?](https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand)
+YES Bank seeks shareholder approval for SMBC's proposed board control and capital infusion.
+
+**Source:** NDTV Profit  **Date:** 2027-01-01
 
 ---
 
-## 🏭 Operations & Approvals (1)
+## 🏭 Operations & Approvals (2)
+
+### [Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand](https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html)
+TBIF sells across India in over 680 cities and exports to about 45 countries, with top overseas markets including the US, New Zealand, Singapore, the Middle East, and Australia.
+
+**Source:** Mint - Pharma  **Date:** 2027-01-01
 
 ### [Adani Power’s  ₹2 trillion expansion sparks bonanza for L&amp;T, Bhel, other vendors](https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html)
 Adani Power's ₹2 trillion expansion is bringing big orders for equipment makers, with Bhel and L&amp;amp;T alone securing contracts worth around ₹50,000 crore.&amp;nbsp;
@@ -143,27 +167,17 @@ Adani Power's ₹2 trillion expansion is bringing big orders for equipment maker
 
 ---
 
-## 📉 Analyst & Brokerage Calls (5)
+## 📉 Analyst & Brokerage Calls (3)
 
 ### [Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027](https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms)
 Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.
 
 **Source:** Economic Times - Markets  **Date:** 2027-01-01
 
-### [Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?](https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms)
-Five Adani Group stocks gained in 2026, led by Adani Power and Adani Ports, while five others declined. The group’s combined market capitalisation rose 12% during the year.
-
-**Source:** Economic Times - Markets  **Date:** 2026-12-31
-
 ### [Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%](https://www.livemint.com/companies/news/long-bench-time-costs-infosys-staff-dearly-more-employees-hit-with-low-ratings-pip-risk-as-hikes-average-46-11798803353939.html)
 Employees who spent extended periods without project assignments make up a large share of those placed in the underperforming (UP) and needs improvement (NI) brackets.
 
 **Source:** Mint - Pharma  **Date:** 2027-01-01
-
-### [Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles](https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html)
-Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.
-
-**Source:** Mint - Pharma  **Date:** 2026-12-31
 
 ### [21,960 Jan Aushadhi Kendras established across India, generating ₹9,000 crore in savings](https://www.expresspharma.in/21960-jan-aushadhi-kendras-established-across-india-generating-%e2%82%b99000-crore-in-savings/)
 Under PMBJP, generic medicines are available at prices 50-80 per cent lower than equivalent branded medicines, while 379 Kendras have been opened in Chhattisgarh The post 21,960 Jan Aushadhi Kendras established across India, generating ₹9,000 crore in savings appeared first on Express Pharma .
@@ -172,12 +186,17 @@ Under PMBJP, generic medicines are available at prices 50-80 per cent lower than
 
 ---
 
-## 📰 Industry & Policy News (9)
+## 📰 Industry & Policy News (11)
 
-### [Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month](https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms)
-Eight BSE 500 stocks, including Aegis Logistics, Force Motors and Glenmark Pharmaceuticals, touched fresh 52-week highs on Thursday, with two gaining nearly 29% over the past month.
+### [How Nifty, Sensex and 12 other major global indices performed in 2026](https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms)
+Global markets delivered mixed returns in 2026, with Taiwan, South Korea and Japan leading gains while Indian, Chinese and Hong Kong indices declined. Here's how 14 indices performed.
 
-**Source:** Economic Times - Markets  **Date:** 2026-12-31
+**Source:** Economic Times - Markets  **Date:** 2027-01-01
+
+### [Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month](https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-5-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137224171.cms)
+Five BSE 200 stocks, including Eternal, Eicher Motors and Meesho, hit fresh 52-week lows. Eternal led the decline, falling over 11% in the past month.
+
+**Source:** Economic Times - Markets  **Date:** 2027-01-01
 
 ### [Black Box among 3 stocks showing RSI Trending Up. Do you own any?](https://economictimes.indiatimes.com/markets/stocks/news/black-box-among-3-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137215503.cms)
 Three Nifty500 stocks that gained over 6% featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below. KEI Industries showed the sharpest jump, with its RSI rising to 50.51 from 33.35, followed by Capri Global Capital and Black Box.
@@ -202,15 +221,20 @@ The measure has been introduced under Paragraph 19 of DPCO, 2013 to regulate tra
 
 **Source:** Express Pharma  **Date:** 2027-01-01
 
-### [Stock Market Highlights: Sensex, Nifty End First Session Of 2027 In Red; SBI Life, Cipla, IndiGo Among Top Losers](https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-50-crude-oil-prices-gold-rate-today-silver-prices-rupee-dollar-1-january-2027-12537042#publisher=newsstand)
-Broader markets ended mixed. The Nifty Smallcap 100 index ended 0.07% higher, while the Nifty Midcap 100 index fell 0.12%.
-
-**Source:** NDTV Profit  **Date:** 2027-01-01
-
 ### [Sun Pharma Advanced Research Company Ltd. Share Price Live Today - CNBC TV18](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHJSdjFwcEFkNHpld0d2Q05oZ2JrcEtXblZwbW1HbWdNalc4ZGt3S0x1Zjh0VnQ2X3JBM1pTTzlidE5McjBGQ1Jsd0I4cWhsc2tJYkY3eGxhWmRmTlkxMFladlpMcGt5Ni1pTmlsZTM4TUZjYXEwOTcycS13cktvZm43V1ZsdTFOaTZzaXpDdXlVNjh0eGFxeHAxaGE4aWt5?oc=5)
 Sun Pharma Advanced Research Company Ltd. Share Price Live Today &nbsp;&nbsp; CNBC TV18
 
 **Source:** GNews - Sun Pharma  **Date:** 2027-01-01
+
+### [Elon Musk's $953.2 Billion Year-End Tally Nearly Matches Walmart's Market Cap-Here's What Drove The 31% Surge](https://www.ndtvprofit.com/world/elon-musk-s-953-2-billion-year-end-tally-nearly-matches-walmart-s-market-cap-here-s-what-drove-the-31-surge-12539833#publisher=newsstand)
+SpaceX's record-breaking IPO played a major role in Musk's wealth surge, taking his estimated fortune to $953.2 billion.
+
+**Source:** NDTV Profit  **Date:** 2027-01-01
+
+### ['Do You Love Me Like A Dog': Netizens React To Alia's Bhow Bhow Chiki Laka' Song From Love & War](https://www.ndtvprofit.com/entertainment/alia-bhatt-vicky-kaushal-love-and-war-song-do-you-love-me-like-a-dog-bhow-bhow-chiki-laka-video-12539733#publisher=newsstand)
+The film marks another collaboration between Bhansali and Alia after Gangubai Kathiawadi.
+
+**Source:** NDTV Profit  **Date:** 2027-01-01
 
 ### [Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30% - Express Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWVOUzkxTklyekwzY2JFd2ZEWWZZaGkzUkRuSEZDbVpkTlJOdnlpcTRNNXZJM3h4VVROUEVhQ1h2S3pGX3lic2xUTGFaRVoyaG1xaFVCUFdIUTQ0V3hGajRNcXFfT0VEeFRHS0UwMTd5ZkVkdnR3Y2VNZHlxcDItNUo4X1lmVDQzUXZ1TS1TN1pRUjdwM1R4dmdGenBTQ1dlOXZkSA?oc=5)
 Govt caps trade margins of 137 non-scheduled anti-cancer drugs at 30% &nbsp;&nbsp; Express Pharma
